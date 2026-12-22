@@ -14,8 +14,8 @@ YOUTUBE_CACHE = os.path.join(CACHE_DIR, "tiers-youtube.csv")
 
 
 def _fetch_csv(url, cache_path):
-    if not url:
-        logger.warning("No CSV URL configured for %s, using cache", cache_path)
+    if not url or not url.startswith("https://"):
+        logger.warning("No valid CSV URL configured for %s, using cache", cache_path)
         return _read_cache(cache_path)
 
     try:

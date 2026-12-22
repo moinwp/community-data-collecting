@@ -28,7 +28,7 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           TIER_PEOPLE_CSV_URL: ${{ vars.TIER_PEOPLE_CSV_URL }}
           TIER_YOUTUBE_CSV_URL: ${{ vars.TIER_YOUTUBE_CSV_URL }}
-        run: python -I -m collector.main
+        run: PYTHONPATH=. python -m collector.main
 
       - name: Commit changes
         run: |
