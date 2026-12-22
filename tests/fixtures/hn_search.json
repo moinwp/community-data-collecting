@@ -1,0 +1,54 @@
+{
+  "hits": [
+    {
+      "objectID": "42001234",
+      "title": "Show HN: AI-powered SaaS tool for workflow automation",
+      "url": "https://example.com/ai-workflow-launch?utm_source=hn",
+      "author": "testuser",
+      "points": 85,
+      "num_comments": 42,
+      "created_at": "2026-12-21T10:30:00Z",
+      "created_at_i": 1797939000
+    },
+    {
+      "objectID": "42001235",
+      "title": "Claude API: Building LLM agents with tool use",
+      "url": "https://example.com/claude-agents",
+      "author": "aidev",
+      "points": 120,
+      "num_comments": 67,
+      "created_at": "2026-12-20T08:15:00Z",
+      "created_at_i": 1797844500
+    },
+    {
+      "objectID": "42001236",
+      "title": "Crypto airdrop giveaway NFT",
+      "url": "https://scam.example.com",
+      "author": "spammer",
+      "points": 200,
+      "num_comments": 50,
+      "created_at": "2026-12-21T14:00:00Z",
+      "created_at_i": 1797951600
+    },
+    {
+      "objectID": "42001237",
+      "title": "Some unrelated post about cooking",
+      "url": "https://recipes.example.com",
+      "author": "chef",
+      "points": 90,
+      "num_comments": 30,
+      "created_at": "2026-12-21T09:00:00Z",
+      "created_at_i": 1797933600
+    },
+    {
+      "objectID": "42001238",
+      "title": "ProductHunt alternative launch platform",
+      "url": "https://producthunt.com/posts/something",
+      "author": "launcher",
+      "points": 100,
+      "num_comments": 40,
+      "created_at": "2026-12-21T11:00:00Z",
+      "created_at_i": 1797940800
+    }
+  ]
+}

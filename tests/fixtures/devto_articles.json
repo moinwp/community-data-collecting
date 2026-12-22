@@ -1,0 +1,66 @@
+[
+  {
+    "id": 100001,
+    "title": "Building AI Agents for SaaS Automation",
+    "description": "A deep dive into creating autonomous AI agents that can automate complex SaaS workflows using LLMs and tool use patterns.",
+    "url": "https://dev.to/aiauthor/building-ai-agents-for-saas-automation-abc",
+    "published_at": "2026-12-19T14:00:00Z",
+    "positive_reactions_count": 85,
+    "public_reactions_count": 85,
+    "comments_count": 12,
+    "reading_time_minutes": 8,
+    "tag_list": ["ai", "saas", "agents", "automation"],
+    "user": {
+      "name": "AI Author",
+      "username": "aiauthor"
+    }
+  },
+  {
+    "id": 100002,
+    "title": "Top 10 AI Tools for Developers in 2027",
+    "description": "The best AI tools every developer should know about.",
+    "url": "https://dev.to/listicler/top-10-ai-tools-xyz",
+    "published_at": "2026-12-18T10:00:00Z",
+    "positive_reactions_count": 45,
+    "public_reactions_count": 45,
+    "comments_count": 8,
+    "reading_time_minutes": 5,
+    "tag_list": ["ai", "tools", "productivity"],
+    "user": {
+      "name": "List Author",
+      "username": "listicler"
+    }
+  },
+  {
+    "id": 100003,
+    "title": "RAG Pipeline with LangChain and Pinecone",
+    "description": "How to build a production-ready RAG pipeline using LangChain and Pinecone vector database for your AI SaaS product.",
+    "url": "https://dev.to/ragdev/rag-pipeline-langchain-pinecone-def",
+    "published_at": "2026-12-17T16:30:00Z",
+    "positive_reactions_count": 120,
+    "public_reactions_count": 120,
+    "comments_count": 25,
+    "reading_time_minutes": 12,
+    "tag_list": ["ai", "llm", "saas"],
+    "user": {
+      "name": "RAG Developer",
+      "username": "ragdev"
+    }
+  },
+  {
+    "id": 100004,
+    "title": "Short AI post",
+    "description": "Quick note about AI.",
+    "url": "https://dev.to/shortpost/short-ai-post-ghi",
+    "published_at": "2026-12-20T12:00:00Z",
+    "positive_reactions_count": 50,
+    "public_reactions_count": 50,
+    "comments_count": 10,
+    "reading_time_minutes": 1,
+    "tag_list": ["ai"],
+    "user": {
+      "name": "Short Poster",
+      "username": "shortpost"
+    }
+  }
+]

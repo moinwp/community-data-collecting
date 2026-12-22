@@ -1,0 +1,4 @@
+name,category,x_handle,linkedin_url,bluesky_handle,approve
+Alice,AI Creator,@alice,,alice.bsky.social,Yes
+Bob,SaaS Founder,@bob,,bob.bsky.social,No
+Carol,AI Researcher,@carol,,carol.bsky.social,Yes

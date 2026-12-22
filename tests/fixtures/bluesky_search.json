@@ -1,0 +1,20 @@
+{
+  "posts": [
+    {
+      "uri": "at://did:plc:ghi789/app.bsky.feed.post/rec4",
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "text": "The new GPT-based SaaS tools are incredible for startup automation. Tried three this week and they all deliver.",
+        "createdAt": "2026-12-20T10:00:00Z"
+      },
+      "author": {
+        "did": "did:plc:ghi789",
+        "handle": "saasreviewer.bsky.social",
+        "displayName": "SaaS Reviewer"
+      },
+      "likeCount": 160,
+      "repostCount": 20,
+      "replyCount": 15
+    }
+  ]
+}

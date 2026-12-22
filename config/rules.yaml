@@ -1,0 +1,53 @@
+hackernews:
+  min_points_story: 50
+  min_points_show_hn: 20
+  min_comments: 15
+  max_age_days: 7
+  tier: "B"
+  primary_metric: "points"
+
+youtube:
+  quota_budget_per_run: 1500
+  discovery_searches: 6
+  max_age_days: 30
+  min_duration_seconds: 240
+  tier_a_min_views: 5000
+  tier_b_min_subscribers: 50000
+  tier_b_min_views: 20000
+  tier_c_min_views: 200000
+  min_like_ratio: 0.02
+  min_comments: 50
+  tier: "B"
+  primary_metric: "views"
+
+bluesky:
+  max_age_days: 7
+  tier_a_min_likes: 15
+  tier_b_min_followers: 2000
+  tier_b_min_likes: 40
+  tier_b_min_reposts: 8
+  tier_c_min_likes: 150
+  primary_metric: "likes"
+
+devto:
+  tags:
+    - "ai"
+    - "llm"
+    - "agents"
+    - "saas"
+    - "productivity"
+  required_tags:
+    - "ai"
+    - "llm"
+    - "agents"
+  min_reactions: 30
+  min_comments: 5
+  min_reading_time: 3
+  max_age_days: 14
+  listicle_min_reactions: 150
+  tier: "B"
+  primary_metric: "reactions"
+
+window_days:
+  default: 14
+  youtube: 30

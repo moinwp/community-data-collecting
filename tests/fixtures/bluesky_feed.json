@@ -1,0 +1,62 @@
+{
+  "feed": [
+    {
+      "post": {
+        "uri": "at://did:plc:abc123/app.bsky.feed.post/rec1",
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "text": "Just launched our new AI SaaS platform for workflow automation. Built with Claude and LangChain. Check it out!",
+          "createdAt": "2026-12-21T15:00:00Z"
+        },
+        "author": {
+          "did": "did:plc:abc123",
+          "handle": "aibuilder.bsky.social",
+          "displayName": "AI Builder"
+        },
+        "likeCount": 45,
+        "repostCount": 12,
+        "replyCount": 8
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:abc123/app.bsky.feed.post/rec2",
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "text": "Nice weather today!",
+          "createdAt": "2026-12-21T16:00:00Z"
+        },
+        "author": {
+          "did": "did:plc:abc123",
+          "handle": "aibuilder.bsky.social",
+          "displayName": "AI Builder"
+        },
+        "likeCount": 5,
+        "repostCount": 1,
+        "replyCount": 2
+      }
+    },
+    {
+      "post": {
+        "uri": "at://did:plc:def456/app.bsky.feed.post/rec3",
+        "record": {
+          "$type": "app.bsky.feed.post",
+          "text": "Crypto airdrop giveaway for AI tool",
+          "createdAt": "2026-12-21T12:00:00Z",
+          "reply": {
+            "root": {"uri": "at://other/post"},
+            "parent": {"uri": "at://other/post"}
+          }
+        },
+        "author": {
+          "did": "did:plc:def456",
+          "handle": "spammer.bsky.social",
+          "displayName": "Spammer"
+        },
+        "likeCount": 200,
+        "repostCount": 50,
+        "replyCount": 10
+      }
+    }
+  ]
+}
