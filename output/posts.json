@@ -1,0 +1,960 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-22T22:49:35.587933Z",
+  "run_id": "gh-51190494249",
+  "window_days": {
+    "default": 14,
+    "youtube": 30
+  },
+  "counts": {
+    "hackernews": 10,
+    "youtube": 9,
+    "bluesky": 8,
+    "devto": 9
+  },
+  "posts": [
+    {
+      "uid": "7d546a78b2a2c024616c8b5b4c44006ac500c6f6",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=51008586",
+      "canonical_url": "https://news.ycombinator.com/item?id=51008586",
+      "linked_url": "https://mistral.ai/news/mistral-discovery",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "snippet": "",
+      "author_name": "notfried",
+      "author_handle": "notfried",
+      "author_url": "https://news.ycombinator.com/user?id=notfried",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T15:58:09Z",
+      "engagement": {
+        "primary": 1154,
+        "comments": 234,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "5d43db380291ee836537254fcd96455e924619c6",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50984048",
+      "canonical_url": "https://news.ycombinator.com/item?id=50984048",
+      "linked_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "snippet": "",
+      "author_name": "pcvarmint",
+      "author_handle": "pcvarmint",
+      "author_url": "https://news.ycombinator.com/user?id=pcvarmint",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T01:30:52Z",
+      "engagement": {
+        "primary": 568,
+        "comments": 134,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "260880e38b0e705ae09b2478aa90584de35954e0",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50970379",
+      "canonical_url": "https://news.ycombinator.com/item?id=50970379",
+      "linked_url": "https://dumpclaude.com/",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "snippet": "",
+      "author_name": "xains",
+      "author_handle": "xains",
+      "author_url": "https://news.ycombinator.com/user?id=xains",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-19T21:29:21Z",
+      "engagement": {
+        "primary": 290,
+        "comments": 65,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "6adde37caf224e61f6884b7981d5370adcd137d7",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50984133",
+      "canonical_url": "https://news.ycombinator.com/item?id=50984133",
+      "linked_url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "snippet": "",
+      "author_name": "myth_drannon",
+      "author_handle": "myth_drannon",
+      "author_url": "https://news.ycombinator.com/user?id=myth_drannon",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T01:45:19Z",
+      "engagement": {
+        "primary": 191,
+        "comments": 137,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "11e0f63b105c3fa9365f42665a2ff23baada6241",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50996047",
+      "canonical_url": "https://news.ycombinator.com/item?id=50996047",
+      "linked_url": "https://commontraces.org/",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "snippet": "",
+      "author_name": "MonLiH",
+      "author_handle": "MonLiH",
+      "author_url": "https://news.ycombinator.com/user?id=MonLiH",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T19:52:37Z",
+      "engagement": {
+        "primary": 927,
+        "comments": 266,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "cc1c689f68b44c8124d502e6a9d4844e550eeefe",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50922254",
+      "canonical_url": "https://news.ycombinator.com/item?id=50922254",
+      "linked_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "snippet": "",
+      "author_name": "danvdb",
+      "author_handle": "danvdb",
+      "author_url": "https://news.ycombinator.com/user?id=danvdb",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-16T16:53:55Z",
+      "engagement": {
+        "primary": 239,
+        "comments": 100,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "c99c8f6341d3adefe4adec57dce12479dfc65d12",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50916885",
+      "canonical_url": "https://news.ycombinator.com/item?id=50916885",
+      "linked_url": "https://x.com/ArtificialAnlys/status/2133008110524805444",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "snippet": "",
+      "author_name": "chvid",
+      "author_handle": "chvid",
+      "author_url": "https://news.ycombinator.com/user?id=chvid",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-16T09:15:56Z",
+      "engagement": {
+        "primary": 116,
+        "comments": 66,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "077e8f63764adfa0dcd9f85fb8777b872c932ed2",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50967147",
+      "canonical_url": "https://news.ycombinator.com/item?id=50967147",
+      "linked_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "snippet": "",
+      "author_name": "preethamrangu",
+      "author_handle": "preethamrangu",
+      "author_url": "https://news.ycombinator.com/user?id=preethamrangu",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-19T16:58:16Z",
+      "engagement": {
+        "primary": 116,
+        "comments": 34,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "4df21df891e249af11148ee62adc858667c2a969",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=51002896",
+      "canonical_url": "https://news.ycombinator.com/item?id=51002896",
+      "linked_url": null,
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "snippet": "",
+      "author_name": "fnoef",
+      "author_handle": "fnoef",
+      "author_url": "https://news.ycombinator.com/user?id=fnoef",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T07:21:28Z",
+      "engagement": {
+        "primary": 1222,
+        "comments": 502,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "ae943c8f3d36a08c62f1bef00a00a5aab10f0daf",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50927814",
+      "canonical_url": "https://news.ycombinator.com/item?id=50927814",
+      "linked_url": null,
+      "title": "I don't want your Claude output",
+      "snippet": "",
+      "author_name": "pupppet",
+      "author_handle": "pupppet",
+      "author_url": "https://news.ycombinator.com/user?id=pupppet",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-16T23:28:40Z",
+      "engagement": {
+        "primary": 1924,
+        "comments": 853,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "b488a9def3af23828970e16c73009f021d684f43",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "canonical_url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "linked_url": null,
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "snippet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here…",
+      "author_name": "Two Minute Papers",
+      "author_handle": "@twominutepapers",
+      "author_url": "https://www.youtube.com/@twominutepapers",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T17:09:08Z",
+      "engagement": {
+        "primary": 42630,
+        "comments": 63,
+        "likes": 1045,
+        "shares": null,
+        "views": 42630
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "a815763063e68075faac4df84da3fea064f015a1",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "canonical_url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "linked_url": null,
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "snippet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper…",
+      "author_name": "Two Minute Papers",
+      "author_handle": "@twominutepapers",
+      "author_url": "https://www.youtube.com/@twominutepapers",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-14T08:23:10Z",
+      "engagement": {
+        "primary": 215279,
+        "comments": 217,
+        "likes": 4566,
+        "shares": null,
+        "views": 215279
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "be0c19c779e427360f94c1262687187afabc15a5",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "canonical_url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "linked_url": null,
+      "title": "Claude’s New Discovery Is Not What You Think",
+      "snippet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here…",
+      "author_name": "Two Minute Papers",
+      "author_handle": "@twominutepapers",
+      "author_url": "https://www.youtube.com/@twominutepapers",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-03T09:52:34Z",
+      "engagement": {
+        "primary": 255716,
+        "comments": 461,
+        "likes": 6324,
+        "shares": null,
+        "views": 255716
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "5491f0f0bd3b1f2b8676ddc6e691d723c829b954",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+      "canonical_url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+      "linked_url": null,
+      "title": "What the Hell Is Anthropic Doing?",
+      "snippet": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward…",
+      "author_name": "Matthew Berman",
+      "author_handle": "@matthew_berman",
+      "author_url": "https://www.youtube.com/@matthew_berman",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T19:24:21Z",
+      "engagement": {
+        "primary": 65898,
+        "comments": 1167,
+        "likes": 3785,
+        "shares": null,
+        "views": 65898
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "f7ff187811a40c541c4857e3fb101f239fffe196",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "canonical_url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "linked_url": null,
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "snippet": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list…",
+      "author_name": "Fireship",
+      "author_handle": "@fireship",
+      "author_url": "https://www.youtube.com/@fireship",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T20:12:56Z",
+      "engagement": {
+        "primary": 242711,
+        "comments": 599,
+        "likes": 8210,
+        "shares": null,
+        "views": 242711
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "aa835f3a6a03fa0e8fb1f8fb71443f4e94378b60",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=teKrzyyaEgU",
+      "canonical_url": "https://www.youtube.com/watch?v=teKrzyyaEgU",
+      "linked_url": null,
+      "title": "goodbye.",
+      "snippet": "Earlier this year I walked away from the companies I spent 3 years building.",
+      "author_name": "Liam Ottley",
+      "author_handle": "@liamottley",
+      "author_url": "https://www.youtube.com/@liamottley",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-18T16:00:10Z",
+      "engagement": {
+        "primary": 86107,
+        "comments": 286,
+        "likes": 2063,
+        "shares": null,
+        "views": 86107
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "0754956048b9e93148f25ea0d40de202f1e98ffa",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=TsbL0WCG9_U",
+      "canonical_url": "https://www.youtube.com/watch?v=TsbL0WCG9_U",
+      "linked_url": null,
+      "title": "Hi3D AI Platform Review – Create Stunning 3D Models with AI in Seconds",
+      "snippet": "Promo Code: TECHMAGNET12 Check it out here: https://www.hi3d.ai/?utm_source=koc_kol_YTB&utm_medium=sign_up&utm_campaign=TECHMAGNET12&redeemCodeType=CHANNEL_ACQUISITION ↓↓↓↓↓↓↓↓↓↓↓↓↓↓ open up for more…",
+      "author_name": "TechMagnet",
+      "author_handle": "",
+      "author_url": "",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-08T18:58:41Z",
+      "engagement": {
+        "primary": 63543,
+        "comments": 61,
+        "likes": 2360,
+        "shares": null,
+        "views": 63543
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "7f0443f88218e94a6ec26feb9d0930f8aae7bde7",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=Iy0RHClvp-E",
+      "canonical_url": "https://www.youtube.com/watch?v=Iy0RHClvp-E",
+      "linked_url": null,
+      "title": "STOP Paying for AI Video: This FREE Studio Does It All (Open Generative AI)",
+      "snippet": "Watch my free training (the more reliable way I mentioned): https://pauljames.com/NewTraining Download Open Generative AI on GitHub: https://github.com/Anil-matcha/Open-Generative-AI Someone built a…",
+      "author_name": "iampauljames",
+      "author_handle": "",
+      "author_url": "",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-12T17:40:26Z",
+      "engagement": {
+        "primary": 59407,
+        "comments": 132,
+        "likes": 1579,
+        "shares": null,
+        "views": 59407
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "f895463a70230ad054f0298a8cd6be2b3053f8d4",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=Yk_uNEg2_AI",
+      "canonical_url": "https://www.youtube.com/watch?v=Yk_uNEg2_AI",
+      "linked_url": null,
+      "title": "OmniRogue Review: The ONLY AI Video Tool You Need?",
+      "snippet": "Get your 200 bonus credits (code AIWITHNICOLE) → https://omnirogue.com/c/aiwithnicole to create cinematic AI videos, AI influencers, and viral edits with OmniRogue?",
+      "author_name": "AI with Nicole",
+      "author_handle": "",
+      "author_url": "",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-11-24T20:34:26Z",
+      "engagement": {
+        "primary": 59549,
+        "comments": 124,
+        "likes": 1391,
+        "shares": null,
+        "views": 59549
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "3ba131b945b2439502133dc09b0c2545c803a4c3",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5bqeyhjmk2t",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5bqeyhjmk2t",
+      "linked_url": null,
+      "title": "Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but not standard Kuhnian…",
+      "snippet": "Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but not standard Kuhnian normal science, either. I used the AI to map the shape of the jagged frontier by…",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T19:00:19.346Z",
+      "engagement": {
+        "primary": 31,
+        "comments": 4,
+        "likes": 31,
+        "shares": 0,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "faf10e45c48225cdb2a1c06c3b5e72d570b4a1ec",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
+      "linked_url": null,
+      "title": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long…",
+      "snippet": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in many ways, including replacing enterprise software…",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T05:59:40.978Z",
+      "engagement": {
+        "primary": 264,
+        "comments": 21,
+        "likes": 264,
+        "shares": 7,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "c0135311457e82b5bf7606ec3cf521a837f84821",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n57ges5ets2u",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n57ges5ets2u",
+      "linked_url": null,
+      "title": "Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.",
+      "snippet": "Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T20:55:55.827Z",
+      "engagement": {
+        "primary": 57,
+        "comments": 8,
+        "likes": 57,
+        "shares": 3,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "9d5f8861454856109af2d143d156a88ef38189a1",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r",
+      "linked_url": null,
+      "title": "One of the more unusual incident reports from OpenAI. openai.com/safety-align...",
+      "snippet": "One of the more unusual incident reports from OpenAI. openai.com/safety-align...",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T03:57:42.512Z",
+      "engagement": {
+        "primary": 96,
+        "comments": 15,
+        "likes": 96,
+        "shares": 25,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "608f923770752b068627c7ece087c166e6d535c9",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z",
+      "linked_url": null,
+      "title": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models. Yes, got it, thank you.",
+      "snippet": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models. Yes, got it, thank you.",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-20T06:09:21.386Z",
+      "engagement": {
+        "primary": 39,
+        "comments": 2,
+        "likes": 39,
+        "shares": 1,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "35a7fabf17011bbdcb17dd34a1b41fce66fba4e9",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
+      "linked_url": null,
+      "title": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video…",
+      "snippet": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake \"Piranesi City Builder\" and it one-shotted a little…",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-18T17:21:58.524Z",
+      "engagement": {
+        "primary": 57,
+        "comments": 4,
+        "likes": 57,
+        "shares": 3,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "a267ba98c6b0c7dec9d358a418104f6b2f16ff1f",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+      "linked_url": null,
+      "title": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the…",
+      "snippet": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage…",
+      "author_name": "Simon Willison",
+      "author_handle": "@simonwillison.net",
+      "author_url": "https://bsky.app/profile/simonwillison.net",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T23:50:37.414Z",
+      "engagement": {
+        "primary": 71,
+        "comments": 11,
+        "likes": 71,
+        "shares": 3,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "dfd8cf4a849a35bce3a25668087e7197f0113bbc",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
+      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
+      "linked_url": null,
+      "title": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a…",
+      "snippet": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo datasette.io/videos/day-1...",
+      "author_name": "Simon Willison",
+      "author_handle": "@simonwillison.net",
+      "author_url": "https://bsky.app/profile/simonwillison.net",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-16T02:28:45.850Z",
+      "engagement": {
+        "primary": 46,
+        "comments": 14,
+        "likes": 46,
+        "shares": 4,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "b0ec3722df13aff4a4ba0ace80150252e720ef3f",
+      "platform": "devto",
+      "post_url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "canonical_url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "linked_url": null,
+      "title": "Can you prove why your AI declined a customer?",
+      "snippet": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
+      "author_name": "Nnamdi Felix Ibe",
+      "author_handle": "@ndcodes",
+      "author_url": "https://dev.to/ndcodes",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-19T18:19:54Z",
+      "engagement": {
+        "primary": 130,
+        "comments": 194,
+        "likes": 130,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "product"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "e283d2e43e6acada3b01aa1298c7dc12d7b5e9ec",
+      "platform": "devto",
+      "post_url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "canonical_url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "linked_url": null,
+      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "snippet": "59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic's...",
+      "author_name": "Varshith V Hegde",
+      "author_handle": "@varshithvhegde",
+      "author_url": "https://dev.to/varshithvhegde",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T07:37:08Z",
+      "engagement": {
+        "primary": 44,
+        "comments": 33,
+        "likes": 44,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Anthropic"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "419b712f0716a0794093ac55f8cd407a62d3a765",
+      "platform": "devto",
+      "post_url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "canonical_url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "linked_url": null,
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "snippet": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI…",
+      "author_name": "Randal L. Schwartz",
+      "author_handle": "@randalschwartz",
+      "author_url": "https://dev.to/randalschwartz",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-20T00:19:07Z",
+      "engagement": {
+        "primary": 45,
+        "comments": 88,
+        "likes": 45,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Claude"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "4f7feb7db79646f8bcd6fc883538a90ca735fa51",
+      "platform": "devto",
+      "post_url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "canonical_url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "linked_url": null,
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "snippet": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...",
+      "author_name": "Athreya aka Maneshwar",
+      "author_handle": "@lovestaco",
+      "author_url": "https://dev.to/lovestaco",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-13T14:02:59Z",
+      "engagement": {
+        "primary": 56,
+        "comments": 15,
+        "likes": 56,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Claude"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "10bc3d4d7c4b9ce776a88b64cf027cc45b807c62",
+      "platform": "devto",
+      "post_url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
+      "canonical_url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
+      "linked_url": null,
+      "title": "What Actually Determines AI Agent Runtime",
+      "snippet": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
+      "author_name": "Daniel Nwaneri",
+      "author_handle": "@dannwaneri",
+      "author_url": "https://dev.to/dannwaneri",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-09T09:06:38Z",
+      "engagement": {
+        "primary": 59,
+        "comments": 49,
+        "likes": 59,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "open source"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "7c4917a785d95f74fbcc83a28b55cc19413369d5",
+      "platform": "devto",
+      "post_url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+      "canonical_url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+      "linked_url": null,
+      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+      "snippet": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
+      "author_name": "Shubham",
+      "author_handle": "@shubham399",
+      "author_url": "https://dev.to/shubham399",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-09T01:44:41Z",
+      "engagement": {
+        "primary": 30,
+        "comments": 151,
+        "likes": 30,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "agent",
+        "developer"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "d5720367db1a29bee353ba99bdec0ab41e9d8c66",
+      "platform": "devto",
+      "post_url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "canonical_url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "linked_url": null,
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "snippet": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+      "author_name": "Sarvar Nadaf",
+      "author_handle": "@sarvar_04",
+      "author_url": "https://dev.to/sarvar_04",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T13:28:59Z",
+      "engagement": {
+        "primary": 34,
+        "comments": 27,
+        "likes": 34,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "API"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "804e333aa8fd92601e72c72d9159ce90b87df434",
+      "platform": "devto",
+      "post_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+      "canonical_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+      "linked_url": null,
+      "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+      "snippet": "This is a submission for the Sentry Agent Tracing Challenge. I asked my agent a simple question:...",
+      "author_name": "Wageesha Tripathi",
+      "author_handle": "@wst2002rk",
+      "author_url": "https://dev.to/wst2002rk",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-18T10:18:55Z",
+      "engagement": {
+        "primary": 68,
+        "comments": 106,
+        "likes": 68,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "agent",
+        "tool"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "321c93954325c6637366fdb6fb5fccb12d3d19d7",
+      "platform": "devto",
+      "post_url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+      "canonical_url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+      "linked_url": null,
+      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
+      "snippet": "AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and...",
+      "author_name": "Aureldev - CodeKorico",
+      "author_handle": "@codekorico",
+      "author_url": "https://dev.to/codekorico",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T13:49:52Z",
+      "engagement": {
+        "primary": 34,
+        "comments": 14,
+        "likes": 34,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Claude"
+      ],
+      "extra": {}
+    }
+  ]
+}

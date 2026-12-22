@@ -1,0 +1,62 @@
+{
+  "run_id": "gh-51190494249",
+  "started_at": "2026-12-22T22:49:12.493262Z",
+  "finished_at": "2026-12-22T22:49:35.587933Z",
+  "duration_seconds": 23.1,
+  "total_posts": 36,
+  "sources": {
+    "hackernews": {
+      "fetched": 516,
+      "kept": 10,
+      "rejected": {
+        "not_relevant": 54,
+        "banned_content": 2,
+        "low_comments": 10,
+        "low_points": 440
+      },
+      "errors": []
+    },
+    "youtube": {
+      "fetched": 349,
+      "kept": 9,
+      "rejected": {
+        "low_like_ratio": 120,
+        "too_short": 94,
+        "low_views_tier_a": 9,
+        "low_views_tier_c": 94,
+        "banned_content": 2,
+        "low_views_tier_b": 16,
+        "low_comments": 2
+      },
+      "errors": [],
+      "quota_used": 664
+    },
+    "bluesky": {
+      "fetched": 199,
+      "kept": 8,
+      "rejected": {
+        "too_old": 176,
+        "not_relevant": 15
+      },
+      "errors": []
+    },
+    "devto": {
+      "fetched": 97,
+      "kept": 9,
+      "rejected": {
+        "not_relevant": 24,
+        "short_article": 3,
+        "low_comments": 2,
+        "low_reactions": 59
+      },
+      "errors": [
+        "tag:agents: 429 Client Error: Too Many Requests for url: https://dev.to/api/articles?tag=agents&top=14&per_page=50&page=1",
+        "tag:saas: 429 Client Error: Too Many Requests for url: https://dev.to/api/articles?tag=saas&top=14&per_page=50&page=1",
+        "tag:productivity: 429 Client Error: Too Many Requests for url: https://dev.to/api/articles?tag=productivity&top=14&per_page=50&page=1"
+      ]
+    }
+  },
+  "youtube_quota_used": 664,
+  "tier_a_people_count": 63,
+  "tier_a_youtube_count": 25
+}

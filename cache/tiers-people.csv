@@ -1,4 +1,64 @@
-name,category,x_handle,linkedin_url,bluesky_handle,approve
-Alice,AI Creator,@alice,,alice.bsky.social,Yes
-Bob,SaaS Founder,@bob,,bob.bsky.social,No
-Carol,AI Researcher,@carol,,carol.bsky.social,Yes
+id,name,who they are,category,x_handle,x_url,linkedin_url,bluesky_handle,confidence,approve,notes
+1,Sam Altman,"CEO, OpenAI",Founder,@sama,https://x.com/sama,,,High,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+2,Aravind Srinivas,"CEO, Perplexity",Founder,@AravSrinivas,https://x.com/AravSrinivas,https://www.linkedin.com/in/aravind-srinivas-16051987/,,High,Yes,Bluesky handle could not be verified via web search
+3,Amjad Masad,"CEO, Replit",Founder,@amasad,https://x.com/amasad,https://www.linkedin.com/in/amjadmasad/,,High,Yes,Bluesky handle could not be verified via web search
+4,Guillermo Rauch,"CEO, Vercel",Founder,@rauchg,https://x.com/rauchg,https://www.linkedin.com/in/rauchg,rauchg.blue,High,Yes,
+5,Aaron Levie,"CEO, Box",Founder,@levie,https://x.com/levie,https://www.linkedin.com/in/boxaaron/,,High,Yes,Bluesky handle could not be verified via web search
+6,Dharmesh Shah,"Co-founder and CTO, HubSpot",Founder,@dharmesh,https://x.com/dharmesh,https://www.linkedin.com/in/dharmesh/,dharmesh.com,High,Yes,
+7,Clem Delangue,"CEO, Hugging Face",Founder,@ClementDelangue,https://x.com/ClementDelangue,https://www.linkedin.com/in/clementdelangue,[link removed],High,Yes,
+8,Mustafa Suleyman,"CEO, Microsoft AI",Founder,@mustafasuleyman,https://x.com/mustafasuleyman,,mustafasuleymanai.bsky.social,High,Yes,LinkedIn profile URL was stripped by safety filter; please add manually
+9,Demis Hassabis,"CEO, Google DeepMind",Founder,@demishassabis,https://x.com/demishassabis,https://www.linkedin.com/in/demishassabis/,,High,Yes,Bluesky handle could not be verified via web search
+10,Satya Nadella,"CEO, Microsoft",Exec,@satyanadella,https://x.com/satyanadella,https://www.linkedin.com/in/satyanadella/,,High,Yes,Bluesky handle could not be verified via web search
+11,Sundar Pichai,"CEO, Google",Exec,@sundarpichai,https://x.com/sundarpichai,https://www.linkedin.com/in/sundarpichai,,High,Yes,Bluesky handle could not be verified via web search
+12,Marc Benioff,"CEO, Salesforce",Exec,@Benioff,https://x.com/Benioff,https://www.linkedin.com/in/marcbenioff/ ,,High,Yes,Bluesky handle could not be verified via web search
+13,Tobi Lutke,"CEO, Shopify",Exec,@tobi,https://x.com/tobi,https://www.linkedin.com/in/tobiaslutke/,,High,Yes,Bluesky handle could not be verified via web search
+14,Dylan Field,"CEO, Figma",Founder,@zoink,https://x.com/zoink,https://www.linkedin.com/in/dylanfield/ ,zoink.bsky.social,High,Yes,
+15,Harrison Chase,"CEO, LangChain",Founder,@hwchase17,https://x.com/hwchase17,https://www.linkedin.com/in/harrison-chase-961287118,,High,Yes,Bluesky handle could not be verified via web search
+16,Jerry Liu,"CEO, LlamaIndex",Founder,@jerryjliu0,https://x.com/jerryjliu0,https://www.linkedin.com/in/jerry-liu,,High,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+17,Bindu Reddy,"CEO, Abacus.AI",Founder,@bindureddy,https://x.com/bindureddy,https://www.linkedin.com/in/bindureddy,,Medium,Yes,Bluesky handle could not be verified via web search
+18,Matt Shumer,"CEO, HyperWrite",Founder,@mattshumer_,https://x.com/mattshumer_,https://www.linkedin.com/in/mattshumer/,mattshumer.bsky.social,Medium,Yes,
+19,Kevin Weil,"Product and science lead, OpenAI",Exec,@kevinweil,https://x.com/kevinweil,https://www.linkedin.com/in/kevinweil/,,Medium,Yes,Bluesky handle could not be verified via web search
+20,Logan Kilpatrick,"Product lead, Google AI Studio",Exec,@OfficialLoganK,https://x.com/OfficialLoganK,https://www.linkedin.com/in/logankilpatrick,,High,Yes,Bluesky handle could not be verified via web search
+21,Sahil Lavingia,"Founder, Gumroad",Founder,@shl,https://x.com/shl,https://www.linkedin.com/in/sahillavingia/,,High,Yes,Bluesky handle could not be verified via web search
+22,Andrej Karpathy,AI researcher and educator,Researcher,@karpathy,https://x.com/karpathy,https://www.linkedin.com/in/andrej-karpathy-9a650716/,,High,Yes,Bluesky handle could not be verified via web search
+23,Andrew Ng,"Founder, DeepLearning.AI",Researcher,@AndrewYNg,https://x.com/AndrewYNg,https://www.linkedin.com/in/andrewyng/,,High,Yes,Bluesky handle could not be verified via web search
+24,Yann LeCun,AI scientist,Researcher,@ylecun,https://x.com/ylecun,https://www.linkedin.com/in/yann-lecun-0b999/,yann-lecun.bsky.social,High,Yes,
+25,Jim Fan,"AI research lead, NVIDIA",Researcher,@DrJimFan,https://x.com/DrJimFan,https://www.linkedin.com/in/drjimfan/,,High,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+26,Jeremy Howard,"Founder, fast.ai and Answer.AI",Researcher,@jeremyphoward,https://x.com/jeremyphoward,https://www.linkedin.com/in/howardjeremy/,howard.fm,High,Yes,
+27,Ethan Mollick,"Wharton professor, author of Co-Intelligence",Researcher,@emollick,https://x.com/emollick,https://www.linkedin.com/in/emollick/,emollick.bsky.social,Medium,Yes,
+28,Chip Huyen,"Author, AI Engineering",Researcher,@chipro,https://x.com/chipro,https://www.linkedin.com/in/chiphuyen/,,High,Yes,Bluesky handle could not be verified via web search
+29,Simon Willison,LLM tools developer and blogger,Builder,@simonw,https://x.com/simonw,https://www.linkedin.com/in/simonwillison,simonwillison.net,High,Yes,
+30,Hamel Husain,AI evals consultant,Builder,@HamelHusain,https://x.com/HamelHusain,https://www.linkedin.com/in/hamelhusain/,,Medium,Yes,Bluesky handle could not be verified via web search
+31,Eugene Yan,Applied ML writer,Builder,@eugeneyan,https://x.com/eugeneyan,https://www.linkedin.com/in/eugeneyan/,eugeneyan.com,Medium,Yes,LinkedIn profile URL could not be verified via web search
+32,Riley Goodside,Prompt engineer,Builder,@goodside,https://x.com/goodside,https://www.linkedin.com/in/goodside/,,Medium,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+33,swyx,"Host, Latent Space",Builder,@swyx,https://x.com/swyx,https://www.linkedin.com/in/shawnswyxwang,,High,Yes,Bluesky handle could not be verified via web search
+34,Mckay Wrigley,AI app builder and educator,Builder,@mckaywrigley,https://x.com/mckaywrigley,,,Medium,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+35,Gary Marcus,AI critic and author,Critic,@GaryMarcus,https://x.com/GaryMarcus,https://www.linkedin.com/in/gary-marcus-b6384b4/,garymarcus.bsky.social,Medium,Yes,
+36,Arvind Narayanan,"Princeton professor, co-author of AI Snake Oil",Critic,@random_walker,https://x.com/random_walker,https://www.linkedin.com/in/randomwalker/,randomwalker.bsky.social,Medium,Yes,
+37,Paul Graham,"Co-founder, Y Combinator",Investor,@paulg,https://x.com/paulg,,,High,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+38,Garry Tan,"CEO, Y Combinator",Investor,@garrytan,https://x.com/garrytan,https://www.linkedin.com/in/garrytan,,High,Yes,Bluesky handle could not be verified via web search
+39,Elad Gil,Investor and author,Investor,@eladgil,https://x.com/eladgil,https://www.linkedin.com/in/eladgil/,,High,Yes,Bluesky handle could not be verified via web search
+40,Sarah Guo,"Founder, Conviction; host, No Priors",Investor,@saranormous,https://x.com/saranormous,,,High,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+41,Benedict Evans,Tech analyst,Analyst,@benedictevans,https://x.com/benedictevans,https://www.linkedin.com/in/benedictevans,,High,Yes,Bluesky handle could not be verified via web search
+42,Ben Thompson,Stratechery,Analyst,@benthompson,https://x.com/benthompson,,,High,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+43,Tomasz Tunguz,"Theory Ventures, SaaS data",Analyst,@ttunguz,https://x.com/ttunguz,https://www.linkedin.com/in/tomasztunguz/,,High,Yes,Bluesky handle could not be verified via web search
+44,Packy McCormick,Not Boring,Analyst,@packyM,https://x.com/packyM,https://www.linkedin.com/in/packym/,,Medium,Yes,Bluesky handle could not be verified via web search
+45,Jason Lemkin,"Founder, SaaStr",SaaS operator,@jasonlk,https://x.com/jasonlk,https://www.linkedin.com/in/jasonmlemkin/,,Medium,Yes,Bluesky handle could not be verified via web search
+46,Lenny Rachitsky,Lenny's Newsletter and Podcast,Product,@lennysan,https://x.com/lennysan,https://www.linkedin.com/in/lennyrachitsky/,,High,Yes,Bluesky handle could not be verified via web search
+47,Shreyas Doshi,Product leader,Product,@shreyas,https://x.com/shreyas,https://www.linkedin.com/in/shreyasdoshi/,,High,Yes,Bluesky handle could not be verified via web search
+48,Peter Yang,Product lead and AI creator,Product,@petergyang,https://x.com/petergyang,,,Medium,Yes,LinkedIn profile URL was stripped by safety filter; please add manually; Bluesky handle could not be verified via web search
+49,Hiten Shah,SaaS founder,SaaS operator,@hnshah,https://x.com/hnshah,,,High,Yes,LinkedIn profile URL was stripped by safety filter; please add manually; Bluesky handle could not be verified via web search
+50,Dan Shipper,"CEO, Every",Founder,@danshipper,https://x.com/danshipper,https://www.linkedin.com/in/danshipper/,,High,Yes,Bluesky handle could not be verified via web search
+51,Rob Walling,"Founder, MicroConf and TinySeed",SaaS operator,@robwalling,https://x.com/robwalling,https://www.linkedin.com/in/robwalling/,,High,Yes,Bluesky handle could not be verified via web search
+52,Allie K. Miller,AI advisor and creator,Creator,@alliekmiller,https://x.com/alliekmiller,https://www.linkedin.com/in/alliekmiller/,,High,Yes,Bluesky handle could not be verified via web search
+53,Greg Isenberg,"CEO, Late Checkout",Creator,@gregisenberg,https://x.com/gregisenberg,https://www.linkedin.com/in/gisenberg/,,High,Yes,Bluesky handle could not be verified via web search
+54,Rowan Cheung,"Founder, The Rundown AI",Media,@rowancheung,https://x.com/rowancheung,https://www.linkedin.com/in/rowancheung/,,High,Yes,Bluesky handle could not be verified via web search
+55,Ben Tossell,"Founder, Ben's Bites",Media,@bentossell,https://x.com/bentossell,,,High,Yes,LinkedIn profile URL was stripped by safety filter; please add manually; Bluesky handle could not be verified via web search
+56,Zain Kahn,Superhuman AI newsletter,Media,@heykahn,https://x.com/heykahn,https://www.linkedin.com/in/zainkahn/,,Medium,Yes,Bluesky handle could not be verified via web search
+57,Linus Ekenstam,Designer and AI creator,Creator,@LinusEkenstam,https://x.com/LinusEkenstam,,,Medium,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+58,Pieter Levels,Indie AI SaaS builder (Photo AI),Indie,@levelsio,https://x.com/levelsio,,levels.io,High,Yes,LinkedIn profile URL could not be verified via web search
+59,Marc Lou,Indie SaaS builder (ShipFast),Indie,@marc_louvion,https://x.com/marc_louvion,https://www.linkedin.com/in/marclouvion,,High,Yes,Bluesky handle could not be verified via web search
+60,Tony Dinh,Indie AI SaaS builder (TypingMind),Indie,@tdinh_me,https://x.com/tdinh_me,,,Medium,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+61,Danny Postma,Indie AI SaaS builder (HeadshotPro),Indie,@dannypostmaa,https://x.com/dannypostmaa,,,Medium,Yes,LinkedIn profile URL could not be verified via web search; Bluesky handle could not be verified via web search
+62,Arvid Kahl,Bootstrapped SaaS writer,Indie,@arvidkahl,https://x.com/arvidkahl,,arvidkahl.bsky.social,High,Yes,LinkedIn profile URL could not be verified via web search
+63,Courtland Allen,"Founder, Indie Hackers",Indie,@csallen,https://x.com/csallen,,,High,Yes,LinkedIn profile URL was stripped by safety filter; please add manually; Bluesky handle could not be verified via web search
