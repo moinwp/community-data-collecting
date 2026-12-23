@@ -13,7 +13,10 @@ ai_terms:
   - "RAG"
   - "Claude"
   - "Gemini"
-  - "ChatGPT"
+  - "OpenAI"
+  - "DeepMind"
+  - "Anthropic"
+  - "DeepSeek"
   - "machine learning"
   - "deep learning"
   - "neural network"
@@ -59,8 +62,7 @@ product_terms:
 
 known_tools:
   - "ChatGPT"
-  - "Claude"
-  - "Gemini"
+  - "Claude Code"
   - "Copilot"
   - "Cursor"
   - "Windsurf"
@@ -72,7 +74,6 @@ known_tools:
   - "Pinecone"
   - "Weaviate"
   - "Hugging Face"
-  - "Stability AI"
   - "Midjourney"
   - "DALL-E"
   - "Runway"
@@ -89,15 +90,7 @@ known_tools:
   - "n8n"
   - "Dify"
   - "Flowise"
-  - "OpenAI"
-  - "Anthropic"
   - "Perplexity"
-  - "Mistral"
-  - "Groq"
-  - "Together AI"
-  - "Fireworks AI"
-  - "Cohere"
-  - "DeepSeek"
   - "Ollama"
   - "Vapi"
   - "ElevenLabs"
@@ -150,3 +143,18 @@ youtube_search_queries:
   - "AI startup product demo"
   - "generative AI platform review"
   - "AI developer tools"
+
+youtube_clickbait_caps:
+  - "STOP"
+  - "NEVER"
+  - "FREE"
+
+youtube_clickbait_phrases:
+  - "The ONLY"
+  - "You Need?"
+  - "in Seconds"
+  - "Stunning"
+  - "Insane"
+  - "Game Changer"
+
+youtube_review_reject_max_subs: 100000

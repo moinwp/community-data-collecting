@@ -71,7 +71,7 @@ def collect(rules, keywords, tier_a_youtube_channels):
             report["rejected"][reason] = report["rejected"].get(reason, 0) + 1
             continue
 
-        post = _to_post(video, tier_a_handles)
+        post = _to_post(video, tier_a_handles, platform_rules, keywords)
         if post:
             posts.append(post)
             report["kept"] += 1
@@ -275,6 +275,23 @@ def _parse_duration(iso_duration):
     return hours * 3600 + minutes * 60 + seconds
 
 
+def _is_clickbait_title(title, keywords, subscriber_count):
+    for word in keywords.get("youtube_clickbait_caps", []):
+        if re.search(r"\b" + re.escape(word) + r"\b", title):
+            return True
+
+    title_lower = title.lower()
+    for phrase in keywords.get("youtube_clickbait_phrases", []):
+        if phrase.lower() in title_lower:
+            return True
+
+    max_subs = keywords.get("youtube_review_reject_max_subs", 100000)
+    if subscriber_count < max_subs and re.search(r"\bReview\s*$", title, re.IGNORECASE):
+        return True
+
+    return False
+
+
 def _filter_video(video, rules, keywords, tier_a_handles):
     duration_secs = _parse_duration(video.get("duration_iso", ""))
     min_duration = rules.get("min_duration_seconds", 240)
@@ -288,23 +305,33 @@ def _filter_video(video, rules, keywords, tier_a_handles):
     if is_blocked_url(f"https://www.youtube.com/watch?v={video['video_id']}", keywords):
         return "blocked_domain"
 
+    relevance_text = f"{title} {video.get('description', '')[:300]}"
+    relevant, _ = passes_relevance_gate(relevance_text, keywords)
+    if not relevant:
+        return "not_relevant"
+
     views = video.get("views", 0)
     likes = video.get("likes", 0)
     comments = video.get("comments")
     subs = video.get("subscriber_count", 0)
     handle = video.get("channel_handle", "").lower()
 
-    if video.get("is_tier_a") or handle in tier_a_handles:
+    is_tier_a = video.get("is_tier_a") or handle in tier_a_handles
+
+    if not is_tier_a and _is_clickbait_title(title, keywords, subs):
+        return "clickbait_title"
+
+    if is_tier_a:
         if views < rules.get("tier_a_min_views", 5000):
             return "low_views_tier_a"
-    elif subs >= rules.get("tier_b_min_subscribers", 50000):
+    elif subs >= rules.get("tier_b_min_subscribers", 100000):
         if views < rules.get("tier_b_min_views", 20000):
             return "low_views_tier_b"
     else:
         if views < rules.get("tier_c_min_views", 200000):
             return "low_views_tier_c"
 
-    min_like_ratio = rules.get("min_like_ratio", 0.02)
+    min_like_ratio = rules.get("min_like_ratio", 0.03)
     if views > 0 and (likes / views) < min_like_ratio:
         return "low_like_ratio"
 
@@ -326,7 +353,7 @@ def _filter_video(video, rules, keywords, tier_a_handles):
     return None
 
 
-def _to_post(video, tier_a_handles):
+def _to_post(video, tier_a_handles, rules=None, keywords=None):
     video_id = video["video_id"]
     post_url = f"https://www.youtube.com/watch?v={video_id}"
     canonical_url = canonicalize_url(post_url)
@@ -334,15 +361,20 @@ def _to_post(video, tier_a_handles):
 
     is_tier_a = video.get("is_tier_a") or handle.lower() in tier_a_handles
     subs = video.get("subscriber_count", 0)
+    tier_b_subs = (rules or {}).get("tier_b_min_subscribers", 100000)
 
     if is_tier_a:
         tier = "A"
-    elif subs >= 50000:
+    elif subs >= tier_b_subs:
         tier = "B"
     else:
         tier = "C"
 
     snippet = first_sentence(video.get("description", ""))
+
+    relevance_text = f"{video.get('title', '')} {video.get('description', '')[:300]}"
+    kw = keywords or {"ai_terms": [], "product_terms": [], "known_tools": []}
+    _, matched = passes_relevance_gate(relevance_text, kw)
 
     return make_post(
         platform="youtube",
@@ -363,6 +395,7 @@ def _to_post(video, tier_a_handles):
             "shares": None,
             "views": video.get("views"),
         },
+        matched_keywords=matched,
     )
 
 

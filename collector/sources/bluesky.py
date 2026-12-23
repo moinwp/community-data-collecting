@@ -37,11 +37,11 @@ def collect(rules, keywords, tier_a_people):
             author_posts = _get_author_feed(handle, session)
             report["fetched"] += len(author_posts)
             for item in author_posts:
-                reason = _filter_post(item, cutoff, keywords, platform_rules, tier_a_people)
+                reason = _filter_post(item, cutoff, keywords, platform_rules, tier_a_people, session)
                 if reason:
                     report["rejected"][reason] = report["rejected"].get(reason, 0) + 1
                     continue
-                post = _to_post(item, tier_a_people)
+                post = _to_post(item, tier_a_people, keywords, platform_rules)
                 if post:
                     posts.append(post)
                     report["kept"] += 1
@@ -53,11 +53,11 @@ def collect(rules, keywords, tier_a_people):
         search_posts = _search(keywords, session)
         report["fetched"] += len(search_posts)
         for item in search_posts:
-            reason = _filter_post(item, cutoff, keywords, platform_rules, tier_a_people)
+            reason = _filter_post(item, cutoff, keywords, platform_rules, tier_a_people, session)
             if reason:
                 report["rejected"][reason] = report["rejected"].get(reason, 0) + 1
                 continue
-            post = _to_post(item, tier_a_people)
+            post = _to_post(item, tier_a_people, keywords, platform_rules)
             if post:
                 posts.append(post)
                 report["kept"] += 1
@@ -244,7 +244,7 @@ def _get_follower_count(handle, session):
         return 0
 
 
-def _filter_post(item, cutoff, keywords, rules, tier_a_people):
+def _filter_post(item, cutoff, keywords, rules, tier_a_people, session=None):
     text = item.get("text", "")
     created = item.get("created_at", "")
 
@@ -275,10 +275,10 @@ def _filter_post(item, cutoff, keywords, rules, tier_a_people):
     reposts = item.get("reposts", 0)
 
     if is_tier_a_bluesky(handle, tier_a_people):
-        if likes < rules.get("tier_a_min_likes", 15):
-            return "low_engagement_tier_a"
+        item["_follower_count"] = 0
     else:
-        followers = _get_follower_count(handle, None)
+        followers = _get_follower_count(handle, session)
+        item["_follower_count"] = followers
         if followers >= rules.get("tier_b_min_followers", 2000):
             if likes < rules.get("tier_b_min_likes", 40) or reposts < rules.get("tier_b_min_reposts", 8):
                 return "low_engagement_tier_b"
@@ -289,16 +289,24 @@ def _filter_post(item, cutoff, keywords, rules, tier_a_people):
     return None
 
 
-def _to_post(item, tier_a_people):
+def _to_post(item, tier_a_people, keywords=None, rules=None):
     handle = item.get("author_handle", "")
     text = item.get("text", "")
     post_url = item.get("post_url", "")
     canonical_url = canonicalize_url(post_url)
 
     is_tier_a = is_tier_a_bluesky(handle, tier_a_people)
-    tier = "A" if is_tier_a else "B"
+    if is_tier_a:
+        tier = "A"
+    else:
+        follower_min = (rules or {}).get("tier_b_min_followers", 2000)
+        if item.get("_follower_count", 0) >= follower_min:
+            tier = "B"
+        else:
+            tier = "C"
 
-    _, matched = passes_relevance_gate(text, {"ai_terms": [], "product_terms": [], "known_tools": []})
+    kw = keywords or {"ai_terms": [], "product_terms": [], "known_tools": []}
+    _, matched = passes_relevance_gate(text, kw)
 
     return make_post(
         platform="bluesky",

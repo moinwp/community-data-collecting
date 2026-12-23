@@ -2,6 +2,7 @@ import json
 import logging
 import os
 import sys
+from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 
 from collector.common import load_keywords, load_rules
@@ -98,6 +99,10 @@ def run():
     window_youtube = rules.get("window_days", {}).get("youtube", 30)
     unique_posts = _apply_window(unique_posts, window_default, window_youtube)
 
+    # Apply per-author cap
+    max_per_author = rules.get("max_per_author", 2)
+    unique_posts = _apply_author_cap(unique_posts, max_per_author)
+
     # Count per platform
     counts = {}
     for post in unique_posts:
@@ -143,6 +148,26 @@ def run():
     logger.info("Run report written to %s (%.1fs)", REPORT_PATH, duration_secs)
 
     return unique_posts, report
+
+
+def _apply_author_cap(posts, max_per_author):
+    if max_per_author <= 0:
+        return posts
+    groups = defaultdict(list)
+    no_handle = []
+    for post in posts:
+        handle = (post.get("author_handle") or "").strip().lower()
+        if not handle:
+            no_handle.append(post)
+            continue
+        key = (handle, post["platform"])
+        groups[key].append(post)
+
+    result = list(no_handle)
+    for key, group in groups.items():
+        ranked = sorted(group, key=lambda p: p["engagement"].get("primary") or 0, reverse=True)
+        result.extend(ranked[:max_per_author])
+    return result
 
 
 def _apply_window(posts, default_days, youtube_days):

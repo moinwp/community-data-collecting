@@ -1,4 +1,5 @@
 import logging
+import time
 from datetime import datetime, timezone, timedelta
 
 import requests
@@ -31,7 +32,9 @@ def collect(rules, keywords):
     all_articles = []
     seen_ids = set()
 
-    for tag in tags:
+    for i, tag in enumerate(tags):
+        if i > 0:
+            time.sleep(1.5)
         try:
             articles = _fetch_tag(tag)
             for a in articles:
@@ -60,21 +63,24 @@ def collect(rules, keywords):
 
 
 def _fetch_tag(tag, page=1, per_page=50):
-    articles = []
+    params = {
+        "tag": tag,
+        "top": 14,
+        "per_page": per_page,
+        "page": page,
+    }
     try:
-        params = {
-            "tag": tag,
-            "top": 14,
-            "per_page": per_page,
-            "page": page,
-        }
         resp = requests.get(f"{DEVTO_API}/articles", params=params, timeout=15)
+        if resp.status_code == 429:
+            retry_after = int(resp.headers.get("Retry-After", 10))
+            logger.info("Dev.to 429 for tag '%s', waiting %ds", tag, retry_after)
+            time.sleep(retry_after)
+            resp = requests.get(f"{DEVTO_API}/articles", params=params, timeout=15)
         resp.raise_for_status()
-        articles = resp.json()
+        return resp.json()
     except Exception as e:
         logger.warning("Dev.to API failed for tag '%s': %s", tag, e)
         raise
-    return articles
 
 
 def _filter_article(article, cutoff, rules, keywords, required_tags):

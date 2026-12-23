@@ -47,7 +47,7 @@ def collect(rules, keywords):
                 report["rejected"][reason] = report["rejected"].get(reason, 0) + 1
                 continue
 
-            post = _to_post(item, query_tag)
+            post = _to_post(item, query_tag, keywords)
             if post:
                 posts.append(post)
                 report["kept"] += 1
@@ -121,7 +121,7 @@ def _filter_item(item, min_points, min_comments, cutoff, keywords):
     return None
 
 
-def _to_post(item, query_tag):
+def _to_post(item, query_tag, keywords=None):
     object_id = item.get("objectID", "")
     title = item.get("title", "")
     author = item.get("author", "")
@@ -138,9 +138,8 @@ def _to_post(item, query_tag):
 
     story_type = "show_hn" if query_tag == "show_hn" else "story"
 
-    _, matched = passes_relevance_gate(title, {
-        "ai_terms": [], "product_terms": [], "known_tools": []
-    })
+    kw = keywords or {"ai_terms": [], "product_terms": [], "known_tools": []}
+    _, matched = passes_relevance_gate(title, kw)
 
     return make_post(
         platform="hackernews",

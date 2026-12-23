@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "id": "vid_ai_saas",
+      "snippet": {
+        "title": "How to Build an AI SaaS Product with LangChain",
+        "description": "In this tutorial we build an AI-powered SaaS application using LangChain and OpenAI. Learn step by step how to deploy your first AI agent workflow with a production-ready stack.",
+        "publishedAt": "2026-12-15T10:00:00Z",
+        "channelId": "ch_ai_edu",
+        "channelTitle": "AI Education",
+        "customUrl": "@aieducation"
+      },
+      "statistics": {
+        "viewCount": "250000",
+        "likeCount": "12000",
+        "commentCount": "180"
+      },
+      "contentDetails": {
+        "duration": "PT22M15S"
+      }
+    },
+    {
+      "id": "vid_goodbye",
+      "snippet": {
+        "title": "goodbye.",
+        "description": "I have an important announcement to make about the future of our community and what comes next.",
+        "publishedAt": "2026-12-18T14:00:00Z",
+        "channelId": "ch_liam",
+        "channelTitle": "Liam Ottley",
+        "customUrl": "@liamottley"
+      },
+      "statistics": {
+        "viewCount": "85000",
+        "likeCount": "4000",
+        "commentCount": "620"
+      },
+      "contentDetails": {
+        "duration": "PT18M30S"
+      }
+    },
+    {
+      "id": "vid_clickbait",
+      "snippet": {
+        "title": "STOP Using ChatGPT Wrong! The ONLY AI Tool You Need?",
+        "description": "In this video I show you the best AI SaaS tool for automation that will change everything about how you work.",
+        "publishedAt": "2026-12-19T08:00:00Z",
+        "channelId": "ch_clickbait",
+        "channelTitle": "AI Clickbait Channel",
+        "customUrl": "@aiclickbait"
+      },
+      "statistics": {
+        "viewCount": "500000",
+        "likeCount": "20000",
+        "commentCount": "300"
+      },
+      "contentDetails": {
+        "duration": "PT12M00S"
+      }
+    },
+    {
+      "id": "vid_review",
+      "snippet": {
+        "title": "Claude AI Detailed Review",
+        "description": "A deep dive into Claude AI and its features for SaaS development. Full review and comparison with other AI tools.",
+        "publishedAt": "2026-12-17T11:00:00Z",
+        "channelId": "ch_small",
+        "channelTitle": "Small Channel",
+        "customUrl": "@smallchannel"
+      },
+      "statistics": {
+        "viewCount": "350000",
+        "likeCount": "15000",
+        "commentCount": "200"
+      },
+      "contentDetails": {
+        "duration": "PT15M00S"
+      }
+    },
+    {
+      "id": "vid_insane",
+      "snippet": {
+        "title": "This Insane AI Agent Builds Apps in Seconds",
+        "description": "An insane new AI tool for SaaS automation that builds full apps in seconds using GPT agents.",
+        "publishedAt": "2026-12-20T09:00:00Z",
+        "channelId": "ch_hype",
+        "channelTitle": "Hype Tech",
+        "customUrl": "@hypetech"
+      },
+      "statistics": {
+        "viewCount": "400000",
+        "likeCount": "18000",
+        "commentCount": "250"
+      },
+      "contentDetails": {
+        "duration": "PT10M00S"
+      }
+    }
+  ]
+}
