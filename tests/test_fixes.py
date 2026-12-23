@@ -426,6 +426,53 @@ class TestTierARelaxedRelevance:
         assert reason is None
 
 
+class TestYouTubeTieredLikeRatio:
+    def test_tier_a_uses_lower_like_ratio(self):
+        from collector.sources.youtube import _filter_video
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("youtube", {})
+
+        video = {
+            "video_id": "vid_tier_a_ratio",
+            "title": "My deep dive into OpenAI's latest model",
+            "description": "OpenAI released a new model and I tested it.",
+            "published_at": "2026-12-18T14:00:00Z",
+            "duration_iso": "PT25M00S",
+            "views": 200000,
+            "likes": 3500,
+            "comments": 300,
+            "subscriber_count": 1000000,
+            "channel_handle": "tier_a_channel",
+            "is_tier_a": True,
+        }
+        assert video["likes"] / video["views"] == 0.0175
+        reason = _filter_video(video, rules, keywords, set())
+        assert reason is None
+
+    def test_discovery_uses_higher_like_ratio(self):
+        from collector.sources.youtube import _filter_video
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("youtube", {})
+
+        video = {
+            "video_id": "vid_disc_ratio",
+            "title": "New AI SaaS tool for automation",
+            "description": "AI SaaS product launch review.",
+            "published_at": "2026-12-18T14:00:00Z",
+            "duration_iso": "PT20M00S",
+            "views": 50000,
+            "likes": 900,
+            "comments": 60,
+            "subscriber_count": 200000,
+            "channel_handle": "discovery_channel",
+        }
+        assert video["likes"] / video["views"] == 0.018
+        reason = _filter_video(video, rules, keywords, set())
+        assert reason == "low_like_ratio"
+
+
 class TestBlueskyTierC:
     def test_low_follower_gets_tier_c(self):
         from collector.sources.bluesky import _to_post

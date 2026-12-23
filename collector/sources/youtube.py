@@ -331,7 +331,10 @@ def _filter_video(video, rules, keywords, tier_a_handles):
         if views < rules.get("tier_c_min_views", 200000):
             return "low_views_tier_c"
 
-    min_like_ratio = rules.get("min_like_ratio", 0.03)
+    if is_tier_a:
+        min_like_ratio = rules.get("tier_a_min_like_ratio", 0.015)
+    else:
+        min_like_ratio = rules.get("min_like_ratio", 0.02)
     if views > 0 and (likes / views) < min_like_ratio:
         return "low_like_ratio"
 

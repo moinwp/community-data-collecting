@@ -17,7 +17,8 @@ youtube:
   tier_b_min_subscribers: 100000
   tier_b_min_views: 20000
   tier_c_min_views: 200000
-  min_like_ratio: 0.03
+  tier_a_min_like_ratio: 0.015
+  min_like_ratio: 0.02
   min_comments: 50
   tier: "B"
   primary_metric: "views"
