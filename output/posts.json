@@ -1,45 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T16:06:33.331385Z",
-  "run_id": "gh-51376936064",
+  "generated_at": "2026-12-23T19:00:23.308478Z",
+  "run_id": "gh-51413177474",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 14,
     "hackernews": 3,
+    "youtube": 13,
     "bluesky": 4,
     "devto": 8
   },
   "posts": [
-    {
-      "uid": "fe316b7e8041063af02e45ce89283428cd0a3aed",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=HWIIaH8tvfM",
-      "canonical_url": "https://www.youtube.com/watch?v=HWIIaH8tvfM",
-      "linked_url": null,
-      "title": "Claude ILIMITADO (10.000 MILLONES de Tokens GRATIS)",
-      "snippet": "⚠️Consigue tu primer hackeo en 7 días: https://www.skool.com/ciberseguridad-pro-2536/about Cómo conseguir más de 10.000 millones de tokens gratis al mes para usar Claude Code con FreeLLMAPI.",
-      "author_name": "TheGoodHacker",
-      "author_handle": "",
-      "author_url": "",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-11-27T14:53:33Z",
-      "engagement": {
-        "primary": 152153,
-        "comments": 204,
-        "likes": 3065,
-        "shares": null,
-        "views": 152153
-      },
-      "language": "en",
-      "matched_keywords": [
-        "Claude Code"
-      ],
-      "extra": {}
-    },
     {
       "uid": "11e0f63b105c3fa9365f42665a2ff23baada6241",
       "platform": "hackernews",
@@ -55,7 +28,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:52:37Z",
       "engagement": {
-        "primary": 938,
+        "primary": 940,
         "comments": 267,
         "likes": null,
         "shares": null,
@@ -115,8 +88,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1346,
-        "comments": 539,
+        "primary": 1352,
+        "comments": 541,
         "likes": null,
         "shares": null,
         "views": null
@@ -144,11 +117,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 146408,
+        "primary": 146460,
         "comments": 395,
         "likes": 2314,
         "shares": null,
-        "views": 146408
+        "views": 146460
       },
       "language": "en",
       "matched_keywords": [
@@ -171,11 +144,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 404082,
+        "primary": 404161,
         "comments": 606,
         "likes": 7495,
         "shares": null,
-        "views": 404082
+        "views": 404161
       },
       "language": "en",
       "matched_keywords": [
@@ -198,11 +171,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 341617,
+        "primary": 341865,
         "comments": 379,
-        "likes": 6231,
+        "likes": 6233,
         "shares": null,
-        "views": 341617
+        "views": 341865
       },
       "language": "en",
       "matched_keywords": [
@@ -225,11 +198,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T19:09:21Z",
       "engagement": {
-        "primary": 154945,
-        "comments": 158,
-        "likes": 2384,
+        "primary": 155534,
+        "comments": 159,
+        "likes": 2391,
         "shares": null,
-        "views": 154945
+        "views": 155534
       },
       "language": "en",
       "matched_keywords": [
@@ -252,11 +225,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 117199,
-        "comments": 221,
-        "likes": 1958,
+        "primary": 117417,
+        "comments": 223,
+        "likes": 1961,
         "shares": null,
-        "views": 117199
+        "views": 117417
       },
       "language": "en",
       "matched_keywords": [
@@ -279,11 +252,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:56:42Z",
       "engagement": {
-        "primary": 349170,
-        "comments": 950,
-        "likes": 5442,
+        "primary": 351182,
+        "comments": 954,
+        "likes": 5462,
         "shares": null,
-        "views": 349170
+        "views": 351182
       },
       "language": "en",
       "matched_keywords": [
@@ -306,11 +279,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T19:24:21Z",
       "engagement": {
-        "primary": 240255,
-        "comments": 2193,
-        "likes": 7787,
+        "primary": 250832,
+        "comments": 2271,
+        "likes": 8026,
         "shares": null,
-        "views": 240255
+        "views": 250832
       },
       "language": "en",
       "matched_keywords": [
@@ -333,11 +306,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 59280,
+        "primary": 59312,
         "comments": 103,
         "likes": 980,
         "shares": null,
-        "views": 59280
+        "views": 59312
       },
       "language": "en",
       "matched_keywords": [
@@ -361,11 +334,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 131364,
-        "comments": 106,
-        "likes": 2078,
+        "primary": 133460,
+        "comments": 107,
+        "likes": 2098,
         "shares": null,
-        "views": 131364
+        "views": 133460
       },
       "language": "en",
       "matched_keywords": [
@@ -389,11 +362,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T21:21:04Z",
       "engagement": {
-        "primary": 53402,
-        "comments": 57,
-        "likes": 820,
+        "primary": 54936,
+        "comments": 61,
+        "likes": 841,
         "shares": null,
-        "views": 53402
+        "views": 54936
       },
       "language": "en",
       "matched_keywords": [
@@ -417,11 +390,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T05:21:35Z",
       "engagement": {
-        "primary": 45688,
-        "comments": 100,
-        "likes": 722,
+        "primary": 46139,
+        "comments": 102,
+        "likes": 736,
         "shares": null,
-        "views": 45688
+        "views": 46139
       },
       "language": "en",
       "matched_keywords": [
@@ -445,11 +418,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 389317,
-        "comments": 872,
-        "likes": 6502,
+        "primary": 393261,
+        "comments": 874,
+        "likes": 6551,
         "shares": null,
-        "views": 389317
+        "views": 393261
       },
       "language": "en",
       "matched_keywords": [
@@ -472,11 +445,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 65138,
+        "primary": 65180,
         "comments": 79,
         "likes": 1080,
         "shares": null,
-        "views": 65138
+        "views": 65180
       },
       "language": "en",
       "matched_keywords": [
@@ -608,9 +581,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
-        "primary": 146,
-        "comments": 238,
-        "likes": 146,
+        "primary": 147,
+        "comments": 241,
+        "likes": 147,
         "shares": null,
         "views": null
       },
@@ -636,9 +609,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-20T00:19:07Z",
       "engagement": {
-        "primary": 51,
+        "primary": 53,
         "comments": 91,
-        "likes": 51,
+        "likes": 53,
         "shares": null,
         "views": null
       },
@@ -691,9 +664,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 49,
-        "comments": 65,
-        "likes": 49,
+        "primary": 52,
+        "comments": 74,
+        "likes": 52,
         "shares": null,
         "views": null
       },
@@ -701,6 +674,34 @@
       "matched_keywords": [
         "AI",
         "API"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "58211a72a8732effbcc3ea6d74c525de45b3605e",
+      "platform": "devto",
+      "post_url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+      "canonical_url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+      "linked_url": null,
+      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+      "snippet": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...",
+      "author_name": "Emmanuel Mumba",
+      "author_handle": "@therealmrmumba",
+      "author_url": "https://dev.to/therealmrmumba",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T07:34:50Z",
+      "engagement": {
+        "primary": 80,
+        "comments": 44,
+        "likes": 80,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "feature"
       ],
       "extra": {}
     },
@@ -784,34 +785,6 @@
       "language": "en",
       "matched_keywords": [
         "Claude Code"
-      ],
-      "extra": {}
-    },
-    {
-      "uid": "58211a72a8732effbcc3ea6d74c525de45b3605e",
-      "platform": "devto",
-      "post_url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
-      "canonical_url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
-      "linked_url": null,
-      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
-      "snippet": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...",
-      "author_name": "Emmanuel Mumba",
-      "author_handle": "@therealmrmumba",
-      "author_url": "https://dev.to/therealmrmumba",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-22T07:34:50Z",
-      "engagement": {
-        "primary": 37,
-        "comments": 19,
-        "likes": 37,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "feature"
       ],
       "extra": {}
     }
