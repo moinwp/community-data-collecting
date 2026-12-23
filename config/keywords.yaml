@@ -114,6 +114,12 @@ banned_words:
   - "casino"
   - "forex"
   - "binary options"
+  - "product hunt"
+  - "producthunt"
+  - "remove guardrails"
+  - "remove all guardrails"
+  - "jailbreak"
+  - "uncensored"
 
 bait_phrases:
   - "like if"

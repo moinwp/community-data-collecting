@@ -647,6 +647,282 @@ class TestYouTubeTierThresholds:
         assert post_120k["author_tier"] == "B"
 
 
+class TestYouTubeSnippetCleaning:
+    def test_sponsor_lines_removed(self):
+        from collector.sources.youtube import _clean_description
+
+        desc = (
+            "Try Grok Bot, the sponsor of this video \U0001f449 https://tinyurl.com/2enztd3d\n"
+            "Join My Newsletter for Regular AI Updates: https://thematthewberman.com\n"
+            "\n"
+            "In this video I break down what Anthropic is doing and why it matters."
+        )
+        cleaned = _clean_description(desc)
+        assert "sponsor" not in cleaned.lower()
+        assert "https://" not in cleaned
+        assert "Anthropic" in cleaned
+
+    def test_lambda_sponsor_removed(self):
+        from collector.sources.youtube import _clean_description
+
+        desc = (
+            "\u2764\ufe0f Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n"
+            "\U0001f4dd Qwen 4 35B is a great model for local use."
+        )
+        cleaned = _clean_description(desc)
+        assert "Lambda" not in cleaned
+        assert "Qwen 4" in cleaned
+
+    def test_all_promo_returns_empty(self):
+        from collector.sources.youtube import _clean_description
+
+        desc = (
+            "Subscribe to my channel!\n"
+            "Check out https://example.com for more\n"
+            "\U0001f449 Patreon link below"
+        )
+        cleaned = _clean_description(desc)
+        assert cleaned == ""
+
+    def test_clean_snippet_in_to_post(self):
+        from collector.sources.youtube import _to_post
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("youtube", {})
+
+        video = {
+            "video_id": "vid_sponsor",
+            "title": "What the Hell Is Anthropic Doing?",
+            "description": (
+                "Try Grok Bot, the sponsor of this video \U0001f449 https://tinyurl.com/2enztd3d\n"
+                "Join My Newsletter: https://thematthewberman.com\n"
+                "\n"
+                "In this video I break down what Anthropic is doing and why it matters.\n"
+                "They've been making some wild moves lately."
+            ),
+            "published_at": "2026-12-18T14:00:00Z",
+            "channel_title": "Matthew Berman",
+            "channel_handle": "matthewberman",
+            "is_tier_a": True,
+            "views": 150000,
+            "likes": 8000,
+            "comments": 400,
+            "subscriber_count": 800000,
+        }
+
+        post = _to_post(video, set(), rules, keywords)
+        assert "https://" not in post["snippet"]
+        assert "sponsor" not in post["snippet"].lower()
+        assert "Anthropic" in post["snippet"]
+
+
+class TestBlueskySnippetAfterTitle:
+    def test_snippet_does_not_duplicate_title(self):
+        from collector.sources.bluesky import _to_post
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("bluesky", {})
+
+        item = {
+            "text": (
+                "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with "
+                "GPT-6.3 Astra on video captioning. The improvements in multimodal reasoning "
+                "are impressive across the board."
+            ),
+            "post_url": "https://bsky.app/profile/reviewer.bsky.social/post/abc",
+            "author_handle": "reviewer.bsky.social",
+            "author_name": "Reviewer",
+            "author_did": "did:plc:rev",
+            "created_at": "2026-12-20T10:00:00Z",
+            "likes": 20,
+            "reposts": 5,
+            "replies": 3,
+            "_follower_count": 5000,
+        }
+
+        post = _to_post(item, [], keywords, rules)
+        title_base = post["title"].rstrip("\u2026").rstrip()
+        if post["snippet"]:
+            assert not post["snippet"].startswith(title_base[:30])
+
+    def test_short_post_empty_snippet(self):
+        from collector.sources.bluesky import _to_post
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("bluesky", {})
+
+        item = {
+            "text": "Claude Opus 5.6 is incredible.",
+            "post_url": "https://bsky.app/profile/short.bsky.social/post/xyz",
+            "author_handle": "short.bsky.social",
+            "author_name": "Short",
+            "author_did": "did:plc:short",
+            "created_at": "2026-12-20T10:00:00Z",
+            "likes": 20,
+            "reposts": 5,
+            "replies": 3,
+            "_follower_count": 5000,
+        }
+
+        post = _to_post(item, [], keywords, rules)
+        assert post["title"]
+        assert post["snippet"] == ""
+
+
+class TestBannedWordsExpanded:
+    def test_product_hunt_in_title_banned(self):
+        from collector.common import has_banned_content
+
+        keywords = _default_keywords()
+        assert has_banned_content("Our Product Hunt Demo Was Amazing", keywords)
+
+    def test_producthunt_in_text_banned(self):
+        from collector.common import has_banned_content
+
+        keywords = _default_keywords()
+        assert has_banned_content("We launched on producthunt last week", keywords)
+
+    def test_remove_guardrails_banned(self):
+        from collector.common import has_banned_content
+
+        keywords = _default_keywords()
+        assert has_banned_content("here's how to remove guardrails from any AI", keywords)
+
+    def test_jailbreak_banned(self):
+        from collector.common import has_banned_content
+
+        keywords = _default_keywords()
+        assert has_banned_content("New jailbreak technique for LLMs", keywords)
+
+    def test_uncensored_banned(self):
+        from collector.common import has_banned_content
+
+        keywords = _default_keywords()
+        assert has_banned_content("Run uncensored models locally", keywords)
+
+    def test_remove_guardrails_youtube_filter(self):
+        from collector.sources.youtube import _filter_video
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("youtube", {})
+
+        video = {
+            "video_id": "vid_guardrails",
+            "title": "here's how to remove ALL guardrails...",
+            "description": "Launch your own 24/7 private Hermes Agent",
+            "published_at": "2026-12-18T14:00:00Z",
+            "duration_iso": "PT20M00S",
+            "views": 150000,
+            "likes": 8000,
+            "comments": 400,
+            "subscriber_count": 800000,
+            "channel_handle": "somechannel",
+            "is_tier_a": True,
+        }
+
+        reason = _filter_video(video, rules, keywords, set())
+        assert reason == "banned_content"
+
+    def test_product_hunt_devto_filter(self):
+        from collector.sources.devto import _filter_article
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("devto", {})
+
+        article = {
+            "title": "Our Product Hunt Demo Took Blender and Claude",
+            "description": "How we built our demo",
+            "published_at": "2026-12-20T10:00:00Z",
+            "positive_reactions_count": 50,
+            "comments_count": 10,
+            "reading_time_minutes": 5,
+            "tag_list": ["ai", "startup"],
+            "url": "https://dev.to/test/product-hunt-demo",
+        }
+
+        from datetime import datetime, timezone, timedelta
+        cutoff = datetime.now(timezone.utc) - timedelta(days=14)
+
+        reason = _filter_article(article, cutoff, rules, keywords, ["ai", "llm", "agents"])
+        assert reason == "banned_content"
+
+
+class TestTierARelevanceScoping:
+    def test_youtube_tier_a_uses_200_chars(self):
+        from collector.sources.youtube import _filter_video
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("youtube", {})
+
+        video = {
+            "video_id": "vid_scope",
+            "title": "The future of game development",
+            "description": (
+                "x" * 200
+                + " Anthropic is changing the game with their latest AI model."
+            ),
+            "published_at": "2026-12-18T14:00:00Z",
+            "duration_iso": "PT25M00S",
+            "views": 200000,
+            "likes": 10000,
+            "comments": 300,
+            "subscriber_count": 1000000,
+            "channel_handle": "tier_a_chan",
+            "is_tier_a": True,
+        }
+
+        reason = _filter_video(video, rules, keywords, set())
+        assert reason == "not_relevant"
+
+    def test_youtube_tier_a_within_200_chars_passes(self):
+        from collector.sources.youtube import _filter_video
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("youtube", {})
+
+        video = {
+            "video_id": "vid_scope_ok",
+            "title": "The future of game development",
+            "description": "OpenAI Voyager is a new AI model for game NPCs. " + "x" * 300,
+            "published_at": "2026-12-18T14:00:00Z",
+            "duration_iso": "PT25M00S",
+            "views": 200000,
+            "likes": 10000,
+            "comments": 300,
+            "subscriber_count": 1000000,
+            "channel_handle": "tier_a_chan",
+            "is_tier_a": True,
+        }
+
+        reason = _filter_video(video, rules, keywords, set())
+        assert reason is None
+
+    def test_bluesky_tier_a_200_char_scope(self):
+        from collector.sources.bluesky import _filter_post
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("bluesky", {})
+
+        tier_a_people = [
+            {"name": "Long Post", "bluesky_handle": "longpost.bsky.social"},
+        ]
+
+        item = {
+            "text": "x" * 200 + " Anthropic just announced something huge today.",
+            "post_url": "https://bsky.app/profile/longpost.bsky.social/post/abc",
+            "author_handle": "longpost.bsky.social",
+            "created_at": "2026-12-22T10:00:00Z",
+            "likes": 20,
+            "reposts": 5,
+        }
+
+        from datetime import datetime, timezone, timedelta
+        cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+
+        reason = _filter_post(item, cutoff, keywords, rules, tier_a_people)
+        assert reason == "not_relevant"
+
+
 if __name__ == "__main__":
     import pytest
     pytest.main([__file__, "-v"])

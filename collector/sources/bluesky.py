@@ -1,5 +1,6 @@
 import logging
 import os
+import re
 from datetime import datetime, timezone, timedelta
 
 import requests
@@ -11,6 +12,7 @@ from collector.common import (
     is_english,
     make_post,
     passes_relevance_gate,
+    strip_html,
     trim_snippet,
 )
 from collector.tiers import is_tier_a_bluesky
@@ -269,7 +271,8 @@ def _filter_post(item, cutoff, keywords, rules, tier_a_people, session=None):
     handle = item.get("author_handle", "")
     is_tier_a = is_tier_a_bluesky(handle, tier_a_people)
 
-    relevant, _ = passes_relevance_gate(text, keywords, ai_only=is_tier_a)
+    relevance_text = text[:200] if is_tier_a else text
+    relevant, _ = passes_relevance_gate(relevance_text, keywords, ai_only=is_tier_a)
     if not relevant:
         return "not_relevant"
     likes = item.get("likes", 0)
@@ -309,12 +312,21 @@ def _to_post(item, tier_a_people, keywords=None, rules=None):
     kw = keywords or {"ai_terms": [], "product_terms": [], "known_tools": []}
     _, matched = passes_relevance_gate(text, kw)
 
+    title_text = trim_snippet(text, 120)
+
+    clean = strip_html(text).strip()
+    clean = re.sub(r"\s+", " ", clean)
+    title_base = title_text.rstrip("\u2026").rstrip()
+    rest = clean[len(title_base):].strip()
+    rest = re.sub(r"^[.!?,;:\s]+", "", rest)
+    snippet_text = trim_snippet(rest) if rest else ""
+
     return make_post(
         platform="bluesky",
         post_url=post_url,
         canonical_url=canonical_url,
-        title=trim_snippet(text, 120),
-        snippet=trim_snippet(text),
+        title=title_text,
+        snippet=snippet_text,
         author_name=item.get("author_name", handle),
         author_handle=f"@{handle}" if handle else "",
         author_url=f"https://bsky.app/profile/{handle}" if handle else "",

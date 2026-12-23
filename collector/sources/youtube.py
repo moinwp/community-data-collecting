@@ -275,6 +275,33 @@ def _parse_duration(iso_duration):
     return hours * 3600 + minutes * 60 + seconds
 
 
+_PROMO_MARKERS = [
+    "sponsor", "sponsored", "use code", "affiliate", "discount",
+    "join my newsletter", "subscribe", "patreon", "merch",
+    "check out", "sign up", "coupon", "try it free",
+]
+
+
+def _clean_description(description):
+    if not description:
+        return ""
+    lines = description.split("\n")
+    clean = []
+    for line in lines:
+        stripped = line.strip()
+        if not stripped:
+            continue
+        if re.search(r"https?://", stripped):
+            continue
+        if "\U0001f449" in stripped:
+            continue
+        lower = stripped.lower()
+        if any(m in lower for m in _PROMO_MARKERS):
+            continue
+        clean.append(stripped)
+    return " ".join(clean)
+
+
 def _is_clickbait_title(title, keywords, subscriber_count):
     for word in keywords.get("youtube_clickbait_caps", []):
         if re.search(r"\b" + re.escape(word) + r"\b", title):
@@ -299,16 +326,20 @@ def _filter_video(video, rules, keywords, tier_a_handles):
         return "too_short"
 
     title = video.get("title", "")
+    description = video.get("description", "")
     handle = video.get("channel_handle", "").lower()
     is_tier_a = video.get("is_tier_a") or handle in tier_a_handles
 
-    if has_banned_content(title, keywords):
+    if has_banned_content(f"{title} {description[:300]}", keywords):
         return "banned_content"
 
     if is_blocked_url(f"https://www.youtube.com/watch?v={video['video_id']}", keywords):
         return "blocked_domain"
 
-    relevance_text = f"{title} {video.get('description', '')[:300]}"
+    if is_tier_a:
+        relevance_text = f"{title} {description[:200]}"
+    else:
+        relevance_text = f"{title} {description[:300]}"
     relevant, _ = passes_relevance_gate(relevance_text, keywords, ai_only=is_tier_a)
     if not relevant:
         return "not_relevant"
@@ -373,9 +404,11 @@ def _to_post(video, tier_a_handles, rules=None, keywords=None):
     else:
         tier = "C"
 
-    snippet = first_sentence(video.get("description", ""))
+    cleaned_desc = _clean_description(video.get("description", ""))
+    snippet = first_sentence(cleaned_desc) if cleaned_desc else ""
 
-    relevance_text = f"{video.get('title', '')} {video.get('description', '')[:300]}"
+    desc_raw = video.get("description", "")
+    relevance_text = f"{video.get('title', '')} {desc_raw[:300]}"
     kw = keywords or {"ai_terms": [], "product_terms": [], "known_tools": []}
     _, matched = passes_relevance_gate(relevance_text, kw)
 

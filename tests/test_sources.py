@@ -189,8 +189,8 @@ class TestBluesky:
         # The low-engagement non-AI post should also be filtered
 
         # At minimum the tier A AI post and the high-engagement search post should pass
-        kept_snippets = [p["snippet"] for p in posts]
-        assert any("AI SaaS platform" in s for s in kept_snippets)
+        kept_titles = [p["title"] for p in posts]
+        assert any("AI SaaS platform" in t for t in kept_titles)
 
     def test_no_x_reddit_linkedin_calls(self):
         from collector.sources import bluesky
