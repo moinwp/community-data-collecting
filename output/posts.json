@@ -1,18 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:04:22.960510Z",
-  "run_id": "gh-51363596983",
+  "generated_at": "2026-12-23T16:06:33.331385Z",
+  "run_id": "gh-51376936064",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
+    "youtube": 14,
     "hackernews": 3,
-    "youtube": 1,
     "bluesky": 4,
     "devto": 8
   },
   "posts": [
+    {
+      "uid": "fe316b7e8041063af02e45ce89283428cd0a3aed",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=HWIIaH8tvfM",
+      "canonical_url": "https://www.youtube.com/watch?v=HWIIaH8tvfM",
+      "linked_url": null,
+      "title": "Claude ILIMITADO (10.000 MILLONES de Tokens GRATIS)",
+      "snippet": "⚠️Consigue tu primer hackeo en 7 días: https://www.skool.com/ciberseguridad-pro-2536/about Cómo conseguir más de 10.000 millones de tokens gratis al mes para usar Claude Code con FreeLLMAPI.",
+      "author_name": "TheGoodHacker",
+      "author_handle": "",
+      "author_url": "",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-11-27T14:53:33Z",
+      "engagement": {
+        "primary": 152153,
+        "comments": 204,
+        "likes": 3065,
+        "shares": null,
+        "views": 152153
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Claude Code"
+      ],
+      "extra": {}
+    },
     {
       "uid": "11e0f63b105c3fa9365f42665a2ff23baada6241",
       "platform": "hackernews",
@@ -28,7 +55,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:52:37Z",
       "engagement": {
-        "primary": 937,
+        "primary": 938,
         "comments": 267,
         "likes": null,
         "shares": null,
@@ -88,8 +115,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1339,
-        "comments": 537,
+        "primary": 1346,
+        "comments": 539,
         "likes": null,
         "shares": null,
         "views": null
@@ -101,6 +128,168 @@
       "extra": {
         "story_type": "story"
       }
+    },
+    {
+      "uid": "0deced105bc88fbfc1d0ce4a9677436648415ac2",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "canonical_url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "linked_url": null,
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "snippet": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future.",
+      "author_name": "AI Explained",
+      "author_handle": "@aiexplained-official",
+      "author_url": "https://www.youtube.com/@aiexplained-official",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-07T15:40:40Z",
+      "engagement": {
+        "primary": 146408,
+        "comments": 395,
+        "likes": 2314,
+        "shares": null,
+        "views": 146408
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "3daf081ee6dc28ce39973e5ec47aa36d72971e12",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "canonical_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "linked_url": null,
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "snippet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources…",
+      "author_name": "Two Minute Papers",
+      "author_handle": "@twominutepapers",
+      "author_url": "https://www.youtube.com/@twominutepapers",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-08T14:23:44Z",
+      "engagement": {
+        "primary": 404082,
+        "comments": 606,
+        "likes": 7495,
+        "shares": null,
+        "views": 404082
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "69143df621485da437af9966381c7c6ac0ba54a7",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "canonical_url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "linked_url": null,
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "snippet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen…",
+      "author_name": "Two Minute Papers",
+      "author_handle": "@twominutepapers",
+      "author_url": "https://www.youtube.com/@twominutepapers",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-10T09:22:15Z",
+      "engagement": {
+        "primary": 341617,
+        "comments": 379,
+        "likes": 6231,
+        "shares": null,
+        "views": 341617
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "76bb9a7c79b819b73429d308f9d59d86aa03e923",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=shv234jzvXY",
+      "canonical_url": "https://www.youtube.com/watch?v=shv234jzvXY",
+      "linked_url": null,
+      "title": "AI News: We Got A Flood of New AI This Week!",
+      "snippet": "Here's the AI News you probably missed this week.",
+      "author_name": "Matt Wolfe",
+      "author_handle": "@mreflow",
+      "author_url": "https://www.youtube.com/@mreflow",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-18T19:09:21Z",
+      "engagement": {
+        "primary": 154945,
+        "comments": 158,
+        "likes": 2384,
+        "shares": null,
+        "views": 154945
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Retool"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "defaec9ec5c378e38970ced218739a0dc335961e",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
+      "canonical_url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
+      "linked_url": null,
+      "title": "ChatGPT Just Changed How I Use My Computer",
+      "snippet": "Skydive actually blew me away.",
+      "author_name": "Matt Wolfe",
+      "author_handle": "@mreflow",
+      "author_url": "https://www.youtube.com/@mreflow",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-16T19:58:28Z",
+      "engagement": {
+        "primary": 117199,
+        "comments": 221,
+        "likes": 1958,
+        "shares": null,
+        "views": 117199
+      },
+      "language": "en",
+      "matched_keywords": [
+        "ChatGPT"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "7b0ea7816df60743e495a8181d84d9a193e2fa72",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+      "canonical_url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+      "linked_url": null,
+      "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+      "snippet": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks 👉 https://jb.gg/f8l6l6 Thanks to JetBrains for sponsoring this video.",
+      "author_name": "Matthew Berman",
+      "author_handle": "@matthew_berman",
+      "author_url": "https://www.youtube.com/@matthew_berman",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T19:56:42Z",
+      "engagement": {
+        "primary": 349170,
+        "comments": 950,
+        "likes": 5442,
+        "shares": null,
+        "views": 349170
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {}
     },
     {
       "uid": "5491f0f0bd3b1f2b8676ddc6e691d723c829b954",
@@ -117,15 +306,181 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T19:24:21Z",
       "engagement": {
-        "primary": 237802,
-        "comments": 2156,
-        "likes": 7670,
+        "primary": 240255,
+        "comments": 2193,
+        "likes": 7787,
         "shares": null,
-        "views": 237802
+        "views": 240255
       },
       "language": "en",
       "matched_keywords": [
         "AI"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "9f93020fb080bcc4b1f4d5b147e45485968fc403",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=cj1KIJu9-LI",
+      "canonical_url": "https://www.youtube.com/watch?v=cj1KIJu9-LI",
+      "linked_url": null,
+      "title": "I Put All My AI Agents into One App... I'm Never Going Back",
+      "snippet": "I built Windo, a private social feed where my AI agents post updates and comment on each other’s posts.",
+      "author_name": "Riley Brown",
+      "author_handle": "@rileybrownai",
+      "author_url": "https://www.youtube.com/@rileybrownai",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-07T19:58:42Z",
+      "engagement": {
+        "primary": 59280,
+        "comments": 103,
+        "likes": 980,
+        "shares": null,
+        "views": 59280
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "app"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "c3521700aa11d9cbb308998e44f8adb4fc628d8d",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=d-M1mV0rUmc",
+      "canonical_url": "https://www.youtube.com/watch?v=d-M1mV0rUmc",
+      "linked_url": null,
+      "title": "Grok Bot is scary good at marketing",
+      "snippet": "Nano Banana 3, Google's most advanced image model is LIVE, try them for yourself: https://startup-ideas-pod.link/nano-banana-3 James Dickerson, the Boring Marketer, joins me to show how he turns Grok…",
+      "author_name": "Greg Isenberg",
+      "author_handle": "@gregisenberg",
+      "author_url": "https://www.youtube.com/@gregisenberg",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-18T22:35:32Z",
+      "engagement": {
+        "primary": 131364,
+        "comments": 106,
+        "likes": 2078,
+        "shares": null,
+        "views": 131364
+      },
+      "language": "en",
+      "matched_keywords": [
+        "agent",
+        "tool"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "9983ee57031828363656098c5b01eb51894a0815",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+      "canonical_url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+      "linked_url": null,
+      "title": "GitHub: The Free App Store for Your AI Agents",
+      "snippet": "Get your Smart CRM at https://clickhubspot.com/35f105 I sit down with Louise de Sadeleer, to break down how marketers, salespeople, and anyone else who works with AI agents can leverage GitHub.",
+      "author_name": "Greg Isenberg",
+      "author_handle": "@gregisenberg",
+      "author_url": "https://www.youtube.com/@gregisenberg",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T21:21:04Z",
+      "engagement": {
+        "primary": 53402,
+        "comments": 57,
+        "likes": 820,
+        "shares": null,
+        "views": 53402
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "app"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "101d3614904b287f5c6e6de4be5e8f10815fb337",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=uBql_pSw8q8",
+      "canonical_url": "https://www.youtube.com/watch?v=uBql_pSw8q8",
+      "linked_url": null,
+      "title": "here's how to remove ALL guardrails...",
+      "snippet": "Launch your own 24/7 private Hermes Agent on Hostinger in under 60 seconds: https://hostinger.com/hermeswesroth (use code WESROTH at checkout for an extra discount).",
+      "author_name": "Wes Roth",
+      "author_handle": "@wesroth",
+      "author_url": "https://www.youtube.com/@wesroth",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T05:21:35Z",
+      "engagement": {
+        "primary": 45688,
+        "comments": 100,
+        "likes": 722,
+        "shares": null,
+        "views": 45688
+      },
+      "language": "en",
+      "matched_keywords": [
+        "agent",
+        "launch"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "cf418f10f2c02070717ae250a7ef08873a54e931",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "canonical_url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "linked_url": null,
+      "title": "The future of game development",
+      "snippet": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager.",
+      "author_name": "OpenAI",
+      "author_handle": "@openai",
+      "author_url": "https://www.youtube.com/@openai",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T14:12:43Z",
+      "engagement": {
+        "primary": 389317,
+        "comments": 872,
+        "likes": 6502,
+        "shares": null,
+        "views": 389317
+      },
+      "language": "en",
+      "matched_keywords": [
+        "GPT"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "a36a9395b1a0c374d105153d1ffc31a7bd5a9720",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+      "canonical_url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+      "linked_url": null,
+      "title": "Welcome to Anthropic",
+      "snippet": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark.",
+      "author_name": "Anthropic",
+      "author_handle": "@anthropic-ai",
+      "author_url": "https://www.youtube.com/@anthropic-ai",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-11T14:43:36Z",
+      "engagement": {
+        "primary": 65138,
+        "comments": 79,
+        "likes": 1080,
+        "shares": null,
+        "views": 65138
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Anthropic"
       ],
       "extra": {}
     },
@@ -253,9 +608,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
-        "primary": 144,
-        "comments": 234,
-        "likes": 144,
+        "primary": 146,
+        "comments": 238,
+        "likes": 146,
         "shares": null,
         "views": null
       },
@@ -336,9 +691,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 47,
-        "comments": 63,
-        "likes": 47,
+        "primary": 49,
+        "comments": 65,
+        "likes": 49,
         "shares": null,
         "views": null
       },
@@ -421,7 +776,7 @@
       "posted_at": "2026-12-21T13:49:52Z",
       "engagement": {
         "primary": 34,
-        "comments": 19,
+        "comments": 20,
         "likes": 34,
         "shares": null,
         "views": null
