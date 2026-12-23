@@ -1,18 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:00:23.308478Z",
-  "run_id": "gh-51413177474",
+  "generated_at": "2026-12-23T19:42:10.668382Z",
+  "run_id": "gh-51421636185",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "hackernews": 3,
     "youtube": 13,
+    "hackernews": 3,
     "bluesky": 4,
     "devto": 8
   },
   "posts": [
+    {
+      "uid": "fe316b7e8041063af02e45ce89283428cd0a3aed",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=HWIIaH8tvfM",
+      "canonical_url": "https://www.youtube.com/watch?v=HWIIaH8tvfM",
+      "linked_url": null,
+      "title": "Claude ILIMITADO (10.000 MILLONES de Tokens GRATIS)",
+      "snippet": "Cómo conseguir más de 10.000 millones de tokens gratis al mes para usar Claude Code con FreeLLMAPI.",
+      "author_name": "TheGoodHacker",
+      "author_handle": "",
+      "author_url": "",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-11-27T14:53:33Z",
+      "engagement": {
+        "primary": 152536,
+        "comments": 204,
+        "likes": 3070,
+        "shares": null,
+        "views": 152536
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Claude Code"
+      ],
+      "extra": {}
+    },
     {
       "uid": "11e0f63b105c3fa9365f42665a2ff23baada6241",
       "platform": "hackernews",
@@ -88,7 +115,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1352,
+        "primary": 1354,
         "comments": 541,
         "likes": null,
         "shares": null,
@@ -136,7 +163,7 @@
       "canonical_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
       "linked_url": null,
       "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "snippet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources…",
+      "snippet": "📝 Qwen 4 35B is available here: Sources: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker…",
       "author_name": "Two Minute Papers",
       "author_handle": "@twominutepapers",
       "author_url": "https://www.youtube.com/@twominutepapers",
@@ -144,11 +171,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 404161,
+        "primary": 404203,
         "comments": 606,
         "likes": 7495,
         "shares": null,
-        "views": 404161
+        "views": 404203
       },
       "language": "en",
       "matched_keywords": [
@@ -163,7 +190,7 @@
       "canonical_url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
       "linked_url": null,
       "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
-      "snippet": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen…",
+      "snippet": "📝 The paper is available here: Blender Addon: Sources: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye…",
       "author_name": "Two Minute Papers",
       "author_handle": "@twominutepapers",
       "author_url": "https://www.youtube.com/@twominutepapers",
@@ -171,11 +198,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 341865,
+        "primary": 341923,
         "comments": 379,
         "likes": 6233,
         "shares": null,
-        "views": 341865
+        "views": 341923
       },
       "language": "en",
       "matched_keywords": [
@@ -190,7 +217,7 @@
       "canonical_url": "https://www.youtube.com/watch?v=shv234jzvXY",
       "linked_url": null,
       "title": "AI News: We Got A Flood of New AI This Week!",
-      "snippet": "Here's the AI News you probably missed this week.",
+      "snippet": "Discover More: Socials: Resources From Today's Video: Let’s work together!",
       "author_name": "Matt Wolfe",
       "author_handle": "@mreflow",
       "author_url": "https://www.youtube.com/@mreflow",
@@ -198,11 +225,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T19:09:21Z",
       "engagement": {
-        "primary": 155534,
+        "primary": 155725,
         "comments": 159,
-        "likes": 2391,
+        "likes": 2395,
         "shares": null,
-        "views": 155534
+        "views": 155725
       },
       "language": "en",
       "matched_keywords": [
@@ -217,7 +244,7 @@
       "canonical_url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
       "linked_url": null,
       "title": "ChatGPT Just Changed How I Use My Computer",
-      "snippet": "Skydive actually blew me away.",
+      "snippet": "Discover More: Socials: Resources From Today's Video: Let’s work together!",
       "author_name": "Matt Wolfe",
       "author_handle": "@mreflow",
       "author_url": "https://www.youtube.com/@mreflow",
@@ -225,11 +252,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 117417,
+        "primary": 117478,
         "comments": 223,
         "likes": 1961,
         "shares": null,
-        "views": 117417
+        "views": 117478
       },
       "language": "en",
       "matched_keywords": [
@@ -244,7 +271,7 @@
       "canonical_url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
       "linked_url": null,
       "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-      "snippet": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks 👉 https://jb.gg/f8l6l6 Thanks to JetBrains for sponsoring this video.",
+      "snippet": "Claude Opus 5.6 built a 3-on-3 arena game in three prompts.",
       "author_name": "Matthew Berman",
       "author_handle": "@matthew_berman",
       "author_url": "https://www.youtube.com/@matthew_berman",
@@ -252,11 +279,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:56:42Z",
       "engagement": {
-        "primary": 351182,
+        "primary": 351593,
         "comments": 954,
-        "likes": 5462,
+        "likes": 5468,
         "shares": null,
-        "views": 351182
+        "views": 351593
       },
       "language": "en",
       "matched_keywords": [
@@ -271,7 +298,7 @@
       "canonical_url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
       "linked_url": null,
       "title": "What the Hell Is Anthropic Doing?",
-      "snippet": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward…",
+      "snippet": "My Links 🔗",
       "author_name": "Matthew Berman",
       "author_handle": "@matthew_berman",
       "author_url": "https://www.youtube.com/@matthew_berman",
@@ -279,11 +306,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T19:24:21Z",
       "engagement": {
-        "primary": 250832,
-        "comments": 2271,
-        "likes": 8026,
+        "primary": 253273,
+        "comments": 2286,
+        "likes": 8071,
         "shares": null,
-        "views": 250832
+        "views": 253273
       },
       "language": "en",
       "matched_keywords": [
@@ -306,11 +333,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 59312,
+        "primary": 59318,
         "comments": 103,
         "likes": 980,
         "shares": null,
-        "views": 59312
+        "views": 59318
       },
       "language": "en",
       "matched_keywords": [
@@ -326,7 +353,7 @@
       "canonical_url": "https://www.youtube.com/watch?v=d-M1mV0rUmc",
       "linked_url": null,
       "title": "Grok Bot is scary good at marketing",
-      "snippet": "Nano Banana 3, Google's most advanced image model is LIVE, try them for yourself: https://startup-ideas-pod.link/nano-banana-3 James Dickerson, the Boring Marketer, joins me to show how he turns Grok…",
+      "snippet": "James Dickerson, the Boring Marketer, joins me to show how he turns Grok Bot into a full growth team with Treg, a tool that gives an agent one key to marketing and sales APIs.",
       "author_name": "Greg Isenberg",
       "author_handle": "@gregisenberg",
       "author_url": "https://www.youtube.com/@gregisenberg",
@@ -334,11 +361,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 133460,
+        "primary": 133954,
         "comments": 107,
-        "likes": 2098,
+        "likes": 2107,
         "shares": null,
-        "views": 133460
+        "views": 133954
       },
       "language": "en",
       "matched_keywords": [
@@ -354,7 +381,7 @@
       "canonical_url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
       "linked_url": null,
       "title": "GitHub: The Free App Store for Your AI Agents",
-      "snippet": "Get your Smart CRM at https://clickhubspot.com/35f105 I sit down with Louise de Sadeleer, to break down how marketers, salespeople, and anyone else who works with AI agents can leverage GitHub.",
+      "snippet": "I sit down with Louise de Sadeleer, to break down how marketers, salespeople, and anyone else who works with AI agents can leverage GitHub.",
       "author_name": "Greg Isenberg",
       "author_handle": "@gregisenberg",
       "author_url": "https://www.youtube.com/@gregisenberg",
@@ -362,44 +389,16 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T21:21:04Z",
       "engagement": {
-        "primary": 54936,
+        "primary": 55342,
         "comments": 61,
-        "likes": 841,
+        "likes": 844,
         "shares": null,
-        "views": 54936
+        "views": 55342
       },
       "language": "en",
       "matched_keywords": [
         "AI",
         "app"
-      ],
-      "extra": {}
-    },
-    {
-      "uid": "101d3614904b287f5c6e6de4be5e8f10815fb337",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=uBql_pSw8q8",
-      "canonical_url": "https://www.youtube.com/watch?v=uBql_pSw8q8",
-      "linked_url": null,
-      "title": "here's how to remove ALL guardrails...",
-      "snippet": "Launch your own 24/7 private Hermes Agent on Hostinger in under 60 seconds: https://hostinger.com/hermeswesroth (use code WESROTH at checkout for an extra discount).",
-      "author_name": "Wes Roth",
-      "author_handle": "@wesroth",
-      "author_url": "https://www.youtube.com/@wesroth",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-22T05:21:35Z",
-      "engagement": {
-        "primary": 46139,
-        "comments": 102,
-        "likes": 736,
-        "shares": null,
-        "views": 46139
-      },
-      "language": "en",
-      "matched_keywords": [
-        "agent",
-        "launch"
       ],
       "extra": {}
     },
@@ -418,11 +417,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 393261,
-        "comments": 874,
-        "likes": 6551,
+        "primary": 394062,
+        "comments": 875,
+        "likes": 6563,
         "shares": null,
-        "views": 393261
+        "views": 394062
       },
       "language": "en",
       "matched_keywords": [
@@ -464,7 +463,7 @@
       "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
       "linked_url": null,
       "title": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long…",
-      "snippet": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in many ways, including replacing enterprise software…",
+      "snippet": "piece about how I used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the ones around 3D models and games.",
       "author_name": "Ethan Mollick",
       "author_handle": "@emollick.bsky.social",
       "author_url": "https://bsky.app/profile/emollick.bsky.social",
@@ -492,7 +491,7 @@
       "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
       "linked_url": null,
       "title": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind…",
-      "snippet": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows…",
+      "snippet": "problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.",
       "author_name": "Ethan Mollick",
       "author_handle": "@emollick.bsky.social",
       "author_url": "https://bsky.app/profile/emollick.bsky.social",
@@ -519,7 +518,7 @@
       "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
       "linked_url": null,
       "title": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the…",
-      "snippet": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage…",
+      "snippet": "pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/Dec/21/...",
       "author_name": "Simon Willison",
       "author_handle": "@simonwillison.net",
       "author_url": "https://bsky.app/profile/simonwillison.net",
@@ -546,7 +545,7 @@
       "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m",
       "linked_url": null,
       "title": "If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I…",
-      "snippet": "If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now have an answer for you, courtesy of a burst of vibe coding with GPT-6.3 Astra…",
+      "snippet": "now have an answer for you, courtesy of a burst of vibe coding with GPT-6.3 Astra: tools.simonwillison.net/fits-in-gran...",
       "author_name": "Simon Willison",
       "author_handle": "@simonwillison.net",
       "author_url": "https://bsky.app/profile/simonwillison.net",
@@ -581,9 +580,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
-        "primary": 147,
-        "comments": 241,
-        "likes": 147,
+        "primary": 146,
+        "comments": 242,
+        "likes": 146,
         "shares": null,
         "views": null
       },
@@ -610,7 +609,7 @@
       "posted_at": "2026-12-20T00:19:07Z",
       "engagement": {
         "primary": 53,
-        "comments": 91,
+        "comments": 92,
         "likes": 53,
         "shares": null,
         "views": null
@@ -618,34 +617,6 @@
       "language": "en",
       "matched_keywords": [
         "Claude Code"
-      ],
-      "extra": {}
-    },
-    {
-      "uid": "4f7feb7db79646f8bcd6fc883538a90ca735fa51",
-      "platform": "devto",
-      "post_url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
-      "canonical_url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
-      "linked_url": null,
-      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
-      "snippet": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...",
-      "author_name": "Athreya aka Maneshwar",
-      "author_handle": "@lovestaco",
-      "author_url": "https://dev.to/lovestaco",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-13T14:02:59Z",
-      "engagement": {
-        "primary": 56,
-        "comments": 15,
-        "likes": 56,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "product"
       ],
       "extra": {}
     },
@@ -665,7 +636,7 @@
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
         "primary": 52,
-        "comments": 74,
+        "comments": 78,
         "likes": 52,
         "shares": null,
         "views": null
@@ -692,9 +663,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 80,
-        "comments": 44,
-        "likes": 80,
+        "primary": 81,
+        "comments": 46,
+        "likes": 81,
         "shares": null,
         "views": null
       },
@@ -720,9 +691,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
-        "primary": 73,
-        "comments": 112,
-        "likes": 73,
+        "primary": 74,
+        "comments": 113,
+        "likes": 74,
         "shares": null,
         "views": null
       },
@@ -730,6 +701,34 @@
       "matched_keywords": [
         "agent",
         "tool"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "6882d3a18f199759a98a9536d969768bda14ccc9",
+      "platform": "devto",
+      "post_url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+      "canonical_url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+      "linked_url": null,
+      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
+      "snippet": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.",
+      "author_name": "𝗝𝗼𝗵𝗻",
+      "author_handle": "@johnnylemonny",
+      "author_url": "https://dev.to/johnnylemonny",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T17:30:00Z",
+      "engagement": {
+        "primary": 30,
+        "comments": 39,
+        "likes": 30,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "product"
       ],
       "extra": {}
     },
@@ -749,7 +748,7 @@
       "posted_at": "2026-12-18T07:56:41Z",
       "engagement": {
         "primary": 30,
-        "comments": 105,
+        "comments": 106,
         "likes": 30,
         "shares": null,
         "views": null
