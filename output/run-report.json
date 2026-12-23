@@ -1,57 +1,58 @@
 {
-  "run_id": "gh-51261487615",
-  "started_at": "2026-12-23T06:00:48.494340Z",
-  "finished_at": "2026-12-23T06:03:26.837975Z",
-  "duration_seconds": 158.3,
-  "total_posts": 30,
+  "run_id": "gh-51357730455",
+  "started_at": "2026-12-23T14:35:54.248986Z",
+  "finished_at": "2026-12-23T14:36:44.610083Z",
+  "duration_seconds": 50.4,
+  "total_posts": 13,
   "sources": {
     "hackernews": {
-      "fetched": 417,
-      "kept": 6,
+      "fetched": 513,
+      "kept": 3,
       "rejected": {
-        "not_relevant": 22,
-        "low_points": 382,
-        "low_comments": 7
+        "not_relevant": 64,
+        "banned_content": 2,
+        "low_comments": 13,
+        "low_points": 431
       },
       "errors": []
     },
     "youtube": {
       "fetched": 349,
-      "kept": 8,
+      "kept": 0,
       "rejected": {
-        "low_like_ratio": 127,
-        "too_short": 93,
-        "low_views_tier_a": 10,
-        "low_views_tier_c": 91,
-        "low_views_tier_b": 16,
-        "low_comments": 2
+        "not_relevant": 95,
+        "low_like_ratio": 50,
+        "too_short": 92,
+        "low_views_tier_a": 1,
+        "low_views_tier_c": 77,
+        "low_views_tier_b": 15,
+        "banned_content": 2,
+        "clickbait_title": 14,
+        "low_comments": 1
       },
       "errors": [],
       "quota_used": 639
     },
     "bluesky": {
       "fetched": 199,
-      "kept": 8,
+      "kept": 3,
       "rejected": {
-        "too_old": 176,
-        "not_relevant": 15
+        "too_old": 175,
+        "not_relevant": 21
       },
       "errors": []
     },
     "devto": {
-      "fetched": 97,
+      "fetched": 222,
       "kept": 8,
       "rejected": {
-        "not_relevant": 23,
+        "not_relevant": 28,
         "short_article": 3,
-        "low_reactions": 62,
-        "low_comments": 1
+        "low_reactions": 132,
+        "low_comments": 2,
+        "missing_required_tag": 49
       },
-      "errors": [
-        "tag:agents: 429 Client Error: Too Many Requests for url: https://dev.to/api/articles?tag=agents&top=14&per_page=50&page=1",
-        "tag:saas: 429 Client Error: Too Many Requests for url: https://dev.to/api/articles?tag=saas&top=14&per_page=50&page=1",
-        "tag:productivity: 429 Client Error: Too Many Requests for url: https://dev.to/api/articles?tag=productivity&top=14&per_page=50&page=1"
-      ]
+      "errors": []
     }
   },
   "youtube_quota_used": 639,
