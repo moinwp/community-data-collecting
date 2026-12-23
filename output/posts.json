@@ -1,89 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T22:49:35.587933Z",
-  "run_id": "gh-51190494249",
+  "generated_at": "2026-12-23T06:03:26.837975Z",
+  "run_id": "gh-51261487615",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "hackernews": 10,
-    "youtube": 9,
+    "hackernews": 6,
+    "youtube": 8,
     "bluesky": 8,
-    "devto": 9
+    "devto": 8
   },
   "posts": [
     {
-      "uid": "7d546a78b2a2c024616c8b5b4c44006ac500c6f6",
+      "uid": "11e0f63b105c3fa9365f42665a2ff23baada6241",
       "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=51008586",
-      "canonical_url": "https://news.ycombinator.com/item?id=51008586",
-      "linked_url": "https://mistral.ai/news/mistral-discovery",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "post_url": "https://news.ycombinator.com/item?id=50996047",
+      "canonical_url": "https://news.ycombinator.com/item?id=50996047",
+      "linked_url": "https://commontraces.org/",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
       "snippet": "",
-      "author_name": "notfried",
-      "author_handle": "notfried",
-      "author_url": "https://news.ycombinator.com/user?id=notfried",
+      "author_name": "MonLiH",
+      "author_handle": "MonLiH",
+      "author_url": "https://news.ycombinator.com/user?id=MonLiH",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-22T15:58:09Z",
+      "posted_at": "2026-12-21T19:52:37Z",
       "engagement": {
-        "primary": 1154,
-        "comments": 234,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [],
-      "extra": {
-        "story_type": "story"
-      }
-    },
-    {
-      "uid": "5d43db380291ee836537254fcd96455e924619c6",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50984048",
-      "canonical_url": "https://news.ycombinator.com/item?id=50984048",
-      "linked_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "snippet": "",
-      "author_name": "pcvarmint",
-      "author_handle": "pcvarmint",
-      "author_url": "https://news.ycombinator.com/user?id=pcvarmint",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-21T01:30:52Z",
-      "engagement": {
-        "primary": 568,
-        "comments": 134,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [],
-      "extra": {
-        "story_type": "story"
-      }
-    },
-    {
-      "uid": "260880e38b0e705ae09b2478aa90584de35954e0",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50970379",
-      "canonical_url": "https://news.ycombinator.com/item?id=50970379",
-      "linked_url": "https://dumpclaude.com/",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "snippet": "",
-      "author_name": "xains",
-      "author_handle": "xains",
-      "author_url": "https://news.ycombinator.com/user?id=xains",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-19T21:29:21Z",
-      "engagement": {
-        "primary": 290,
-        "comments": 65,
+        "primary": 932,
+        "comments": 267,
         "likes": null,
         "shares": null,
         "views": null
@@ -109,7 +55,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T01:45:19Z",
       "engagement": {
-        "primary": 191,
+        "primary": 192,
         "comments": 137,
         "likes": null,
         "shares": null,
@@ -122,49 +68,22 @@
       }
     },
     {
-      "uid": "11e0f63b105c3fa9365f42665a2ff23baada6241",
+      "uid": "077e8f63764adfa0dcd9f85fb8777b872c932ed2",
       "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50996047",
-      "canonical_url": "https://news.ycombinator.com/item?id=50996047",
-      "linked_url": "https://commontraces.org/",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "post_url": "https://news.ycombinator.com/item?id=50967147",
+      "canonical_url": "https://news.ycombinator.com/item?id=50967147",
+      "linked_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
       "snippet": "",
-      "author_name": "MonLiH",
-      "author_handle": "MonLiH",
-      "author_url": "https://news.ycombinator.com/user?id=MonLiH",
+      "author_name": "preethamrangu",
+      "author_handle": "preethamrangu",
+      "author_url": "https://news.ycombinator.com/user?id=preethamrangu",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-21T19:52:37Z",
+      "posted_at": "2026-12-19T16:58:16Z",
       "engagement": {
-        "primary": 927,
-        "comments": 266,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [],
-      "extra": {
-        "story_type": "story"
-      }
-    },
-    {
-      "uid": "cc1c689f68b44c8124d502e6a9d4844e550eeefe",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50922254",
-      "canonical_url": "https://news.ycombinator.com/item?id=50922254",
-      "linked_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "snippet": "",
-      "author_name": "danvdb",
-      "author_handle": "danvdb",
-      "author_url": "https://news.ycombinator.com/user?id=danvdb",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-16T16:53:55Z",
-      "engagement": {
-        "primary": 239,
-        "comments": 100,
+        "primary": 117,
+        "comments": 34,
         "likes": null,
         "shares": null,
         "views": null
@@ -203,33 +122,6 @@
       }
     },
     {
-      "uid": "077e8f63764adfa0dcd9f85fb8777b872c932ed2",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50967147",
-      "canonical_url": "https://news.ycombinator.com/item?id=50967147",
-      "linked_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "snippet": "",
-      "author_name": "preethamrangu",
-      "author_handle": "preethamrangu",
-      "author_url": "https://news.ycombinator.com/user?id=preethamrangu",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-19T16:58:16Z",
-      "engagement": {
-        "primary": 116,
-        "comments": 34,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [],
-      "extra": {
-        "story_type": "story"
-      }
-    },
-    {
       "uid": "4df21df891e249af11148ee62adc858667c2a969",
       "platform": "hackernews",
       "post_url": "https://news.ycombinator.com/item?id=51002896",
@@ -244,8 +136,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1222,
-        "comments": 502,
+        "primary": 1308,
+        "comments": 526,
         "likes": null,
         "shares": null,
         "views": null
@@ -271,7 +163,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T23:28:40Z",
       "engagement": {
-        "primary": 1924,
+        "primary": 1926,
         "comments": 853,
         "likes": null,
         "shares": null,
@@ -298,11 +190,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T17:09:08Z",
       "engagement": {
-        "primary": 42630,
-        "comments": 63,
-        "likes": 1045,
+        "primary": 67529,
+        "comments": 89,
+        "likes": 1450,
         "shares": null,
-        "views": 42630
+        "views": 67529
       },
       "language": "en",
       "matched_keywords": [],
@@ -323,11 +215,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-14T08:23:10Z",
       "engagement": {
-        "primary": 215279,
+        "primary": 215421,
         "comments": 217,
-        "likes": 4566,
+        "likes": 4568,
         "shares": null,
-        "views": 215279
+        "views": 215421
       },
       "language": "en",
       "matched_keywords": [],
@@ -348,11 +240,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-03T09:52:34Z",
       "engagement": {
-        "primary": 255716,
+        "primary": 255754,
         "comments": 461,
-        "likes": 6324,
+        "likes": 6325,
         "shares": null,
-        "views": 255716
+        "views": 255754
       },
       "language": "en",
       "matched_keywords": [],
@@ -373,36 +265,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T19:24:21Z",
       "engagement": {
-        "primary": 65898,
-        "comments": 1167,
-        "likes": 3785,
+        "primary": 185944,
+        "comments": 1792,
+        "likes": 6306,
         "shares": null,
-        "views": 65898
-      },
-      "language": "en",
-      "matched_keywords": [],
-      "extra": {}
-    },
-    {
-      "uid": "f7ff187811a40c541c4857e3fb101f239fffe196",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
-      "canonical_url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
-      "linked_url": null,
-      "title": "Anthropic's best model now comes with a very long naughty list...",
-      "snippet": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list…",
-      "author_name": "Fireship",
-      "author_handle": "@fireship",
-      "author_url": "https://www.youtube.com/@fireship",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-22T20:12:56Z",
-      "engagement": {
-        "primary": 242711,
-        "comments": 599,
-        "likes": 8210,
-        "shares": null,
-        "views": 242711
+        "views": 185944
       },
       "language": "en",
       "matched_keywords": [],
@@ -423,11 +290,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T16:00:10Z",
       "engagement": {
-        "primary": 86107,
-        "comments": 286,
-        "likes": 2063,
+        "primary": 87502,
+        "comments": 288,
+        "likes": 2082,
         "shares": null,
-        "views": 86107
+        "views": 87502
       },
       "language": "en",
       "matched_keywords": [],
@@ -448,11 +315,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T18:58:41Z",
       "engagement": {
-        "primary": 63543,
+        "primary": 63554,
         "comments": 61,
         "likes": 2360,
         "shares": null,
-        "views": 63543
+        "views": 63554
       },
       "language": "en",
       "matched_keywords": [],
@@ -473,11 +340,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-12T17:40:26Z",
       "engagement": {
-        "primary": 59407,
-        "comments": 132,
-        "likes": 1579,
+        "primary": 60664,
+        "comments": 136,
+        "likes": 1607,
         "shares": null,
-        "views": 59407
+        "views": 60664
       },
       "language": "en",
       "matched_keywords": [],
@@ -498,11 +365,36 @@
       "author_kind": "person",
       "posted_at": "2026-11-24T20:34:26Z",
       "engagement": {
-        "primary": 59549,
+        "primary": 59553,
         "comments": 124,
         "likes": 1391,
         "shares": null,
-        "views": 59549
+        "views": 59553
+      },
+      "language": "en",
+      "matched_keywords": [],
+      "extra": {}
+    },
+    {
+      "uid": "024ad4e4370b8c82d919d2775160b63355738592",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
+      "linked_url": null,
+      "title": "The METR report on AI safety at Anthropic has a central tension. On one hand, they found no new major safety incident…",
+      "snippet": "The METR report on AI safety at Anthropic has a central tension. On one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of…",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-23T03:39:16.735Z",
+      "engagement": {
+        "primary": 35,
+        "comments": 3,
+        "likes": 35,
+        "shares": 5,
+        "views": null
       },
       "language": "en",
       "matched_keywords": [],
@@ -523,10 +415,10 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T19:00:19.346Z",
       "engagement": {
-        "primary": 31,
+        "primary": 42,
         "comments": 4,
-        "likes": 31,
-        "shares": 0,
+        "likes": 42,
+        "shares": 2,
         "views": null
       },
       "language": "en",
@@ -548,10 +440,10 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T05:59:40.978Z",
       "engagement": {
-        "primary": 264,
-        "comments": 21,
-        "likes": 264,
-        "shares": 7,
+        "primary": 277,
+        "comments": 23,
+        "likes": 277,
+        "shares": 8,
         "views": null
       },
       "language": "en",
@@ -673,35 +565,10 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T23:50:37.414Z",
       "engagement": {
-        "primary": 71,
-        "comments": 11,
-        "likes": 71,
-        "shares": 3,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [],
-      "extra": {}
-    },
-    {
-      "uid": "dfd8cf4a849a35bce3a25668087e7197f0113bbc",
-      "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
-      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
-      "linked_url": null,
-      "title": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a…",
-      "snippet": "I used @fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo datasette.io/videos/day-1...",
-      "author_name": "Simon Willison",
-      "author_handle": "@simonwillison.net",
-      "author_url": "https://bsky.app/profile/simonwillison.net",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-16T02:28:45.850Z",
-      "engagement": {
-        "primary": 46,
-        "comments": 14,
-        "likes": 46,
-        "shares": 4,
+        "primary": 77,
+        "comments": 13,
+        "likes": 77,
+        "shares": 5,
         "views": null
       },
       "language": "en",
@@ -723,9 +590,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
-        "primary": 130,
-        "comments": 194,
-        "likes": 130,
+        "primary": 133,
+        "comments": 204,
+        "likes": 133,
         "shares": null,
         "views": null
       },
@@ -751,9 +618,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T07:37:08Z",
       "engagement": {
-        "primary": 44,
-        "comments": 33,
-        "likes": 44,
+        "primary": 45,
+        "comments": 38,
+        "likes": 45,
         "shares": null,
         "views": null
       },
@@ -778,9 +645,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-20T00:19:07Z",
       "engagement": {
-        "primary": 45,
+        "primary": 46,
         "comments": 88,
-        "likes": 45,
+        "likes": 46,
         "shares": null,
         "views": null
       },
@@ -846,34 +713,6 @@
       "extra": {}
     },
     {
-      "uid": "7c4917a785d95f74fbcc83a28b55cc19413369d5",
-      "platform": "devto",
-      "post_url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
-      "canonical_url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
-      "linked_url": null,
-      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
-      "snippet": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
-      "author_name": "Shubham",
-      "author_handle": "@shubham399",
-      "author_url": "https://dev.to/shubham399",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-09T01:44:41Z",
-      "engagement": {
-        "primary": 30,
-        "comments": 151,
-        "likes": 30,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "agent",
-        "developer"
-      ],
-      "extra": {}
-    },
-    {
       "uid": "d5720367db1a29bee353ba99bdec0ab41e9d8c66",
       "platform": "devto",
       "post_url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
@@ -888,9 +727,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 34,
-        "comments": 27,
-        "likes": 34,
+        "primary": 37,
+        "comments": 40,
+        "likes": 37,
         "shares": null,
         "views": null
       },
@@ -917,7 +756,7 @@
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
         "primary": 68,
-        "comments": 106,
+        "comments": 107,
         "likes": 68,
         "shares": null,
         "views": null
@@ -945,7 +784,7 @@
       "posted_at": "2026-12-21T13:49:52Z",
       "engagement": {
         "primary": 34,
-        "comments": 14,
+        "comments": 16,
         "likes": 34,
         "shares": null,
         "views": null
