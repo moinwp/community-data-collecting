@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:36:44.610083Z",
-  "run_id": "gh-51357730455",
+  "generated_at": "2026-12-23T15:04:22.960510Z",
+  "run_id": "gh-51363596983",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
     "hackernews": 3,
-    "bluesky": 2,
+    "youtube": 1,
+    "bluesky": 4,
     "devto": 8
   },
   "posts": [
@@ -27,7 +28,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:52:37Z",
       "engagement": {
-        "primary": 936,
+        "primary": 937,
         "comments": 267,
         "likes": null,
         "shares": null,
@@ -87,7 +88,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1337,
+        "primary": 1339,
         "comments": 537,
         "likes": null,
         "shares": null,
@@ -100,6 +101,33 @@
       "extra": {
         "story_type": "story"
       }
+    },
+    {
+      "uid": "5491f0f0bd3b1f2b8676ddc6e691d723c829b954",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+      "canonical_url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+      "linked_url": null,
+      "title": "What the Hell Is Anthropic Doing?",
+      "snippet": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward…",
+      "author_name": "Matthew Berman",
+      "author_handle": "@matthew_berman",
+      "author_url": "https://www.youtube.com/@matthew_berman",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T19:24:21Z",
+      "engagement": {
+        "primary": 237802,
+        "comments": 2156,
+        "likes": 7670,
+        "shares": null,
+        "views": 237802
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {}
     },
     {
       "uid": "faf10e45c48225cdb2a1c06c3b5e72d570b4a1ec",
@@ -117,7 +145,7 @@
       "posted_at": "2026-12-22T05:59:40.978Z",
       "engagement": {
         "primary": 278,
-        "comments": 26,
+        "comments": 27,
         "likes": 278,
         "shares": 9,
         "views": null
@@ -130,30 +158,83 @@
       "extra": {}
     },
     {
-      "uid": "35a7fabf17011bbdcb17dd34a1b41fce66fba4e9",
+      "uid": "64078678f93584c249e5ee7428fc5ba787b33ab4",
       "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
-      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
       "linked_url": null,
-      "title": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video…",
-      "snippet": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake \"Piranesi City Builder\" and it one-shotted a little…",
+      "title": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind…",
+      "snippet": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows…",
       "author_name": "Ethan Mollick",
       "author_handle": "@emollick.bsky.social",
       "author_url": "https://bsky.app/profile/emollick.bsky.social",
       "author_tier": "A",
       "author_kind": "person",
-      "posted_at": "2026-12-18T17:21:58.524Z",
+      "posted_at": "2026-12-21T22:22:50.468Z",
       "engagement": {
-        "primary": 57,
-        "comments": 4,
-        "likes": 57,
-        "shares": 3,
+        "primary": 238,
+        "comments": 22,
+        "likes": 238,
+        "shares": 15,
         "views": null
       },
       "language": "en",
       "matched_keywords": [
-        "Gemini",
-        "app"
+        "AI"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "a267ba98c6b0c7dec9d358a418104f6b2f16ff1f",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+      "linked_url": null,
+      "title": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the…",
+      "snippet": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelicans are great, but the new models are overshadowed by Anthropic's new usage…",
+      "author_name": "Simon Willison",
+      "author_handle": "@simonwillison.net",
+      "author_url": "https://bsky.app/profile/simonwillison.net",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T23:50:37.414Z",
+      "engagement": {
+        "primary": 79,
+        "comments": 13,
+        "likes": 79,
+        "shares": 5,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "GPT"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "b19553440bf51e9dca89d602346b9f808ce7a877",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m",
+      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m",
+      "linked_url": null,
+      "title": "If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I…",
+      "snippet": "If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now have an answer for you, courtesy of a burst of vibe coding with GPT-6.3 Astra…",
+      "author_name": "Simon Willison",
+      "author_handle": "@simonwillison.net",
+      "author_url": "https://bsky.app/profile/simonwillison.net",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-17T23:14:53.500Z",
+      "engagement": {
+        "primary": 64,
+        "comments": 10,
+        "likes": 64,
+        "shares": 4,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "GPT"
       ],
       "extra": {}
     },
@@ -256,7 +337,7 @@
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
         "primary": 47,
-        "comments": 60,
+        "comments": 63,
         "likes": 47,
         "shares": null,
         "views": null
