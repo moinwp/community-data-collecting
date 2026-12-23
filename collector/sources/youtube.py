@@ -299,6 +299,9 @@ def _filter_video(video, rules, keywords, tier_a_handles):
         return "too_short"
 
     title = video.get("title", "")
+    handle = video.get("channel_handle", "").lower()
+    is_tier_a = video.get("is_tier_a") or handle in tier_a_handles
+
     if has_banned_content(title, keywords):
         return "banned_content"
 
@@ -306,7 +309,7 @@ def _filter_video(video, rules, keywords, tier_a_handles):
         return "blocked_domain"
 
     relevance_text = f"{title} {video.get('description', '')[:300]}"
-    relevant, _ = passes_relevance_gate(relevance_text, keywords)
+    relevant, _ = passes_relevance_gate(relevance_text, keywords, ai_only=is_tier_a)
     if not relevant:
         return "not_relevant"
 
@@ -314,9 +317,6 @@ def _filter_video(video, rules, keywords, tier_a_handles):
     likes = video.get("likes", 0)
     comments = video.get("comments")
     subs = video.get("subscriber_count", 0)
-    handle = video.get("channel_handle", "").lower()
-
-    is_tier_a = video.get("is_tier_a") or handle in tier_a_handles
 
     if not is_tier_a and _is_clickbait_title(title, keywords, subs):
         return "clickbait_title"

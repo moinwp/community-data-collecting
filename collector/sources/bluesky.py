@@ -266,15 +266,16 @@ def _filter_post(item, cutoff, keywords, rules, tier_a_people, session=None):
     if is_blocked_url(post_url, keywords):
         return "blocked_domain"
 
-    relevant, _ = passes_relevance_gate(text, keywords)
+    handle = item.get("author_handle", "")
+    is_tier_a = is_tier_a_bluesky(handle, tier_a_people)
+
+    relevant, _ = passes_relevance_gate(text, keywords, ai_only=is_tier_a)
     if not relevant:
         return "not_relevant"
-
-    handle = item.get("author_handle", "")
     likes = item.get("likes", 0)
     reposts = item.get("reposts", 0)
 
-    if is_tier_a_bluesky(handle, tier_a_people):
+    if is_tier_a:
         item["_follower_count"] = 0
     else:
         followers = _get_follower_count(handle, session)

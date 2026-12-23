@@ -332,6 +332,100 @@ class TestDevToRetry:
         mock_sleep.assert_called_once_with(1.5)
 
 
+class TestTierARelaxedRelevance:
+    def test_tier_a_needs_only_ai_term(self):
+        keywords = _default_keywords()
+        relevant, matched = passes_relevance_gate(
+            "What the Hell Is Anthropic Doing?", keywords, ai_only=True
+        )
+        assert relevant is True
+        assert "Anthropic" in matched
+
+    def test_tier_a_still_rejects_no_ai_term(self):
+        keywords = _default_keywords()
+        relevant, _ = passes_relevance_gate("goodbye.", keywords, ai_only=True)
+        assert relevant is False
+
+    def test_non_tier_a_still_needs_product_term(self):
+        keywords = _default_keywords()
+        relevant, _ = passes_relevance_gate(
+            "What the Hell Is Anthropic Doing?", keywords, ai_only=False
+        )
+        assert relevant is False
+
+    def test_matthew_berman_tier_a_youtube(self):
+        from collector.sources.youtube import _filter_video
+
+        keywords = _default_keywords()
+        rules = _default_rules()
+
+        video = {
+            "video_id": "vid_berman",
+            "title": "What the Hell Is Anthropic Doing?",
+            "description": "Let's talk about Anthropic and their latest moves in AI.",
+            "published_at": "2026-12-18T14:00:00Z",
+            "duration_iso": "PT20M00S",
+            "views": 150000,
+            "likes": 8000,
+            "comments": 400,
+            "subscriber_count": 800000,
+            "channel_handle": "matthewberman",
+            "is_tier_a": True,
+        }
+
+        reason = _filter_video(video, rules.get("youtube", {}), keywords, set())
+        assert reason is None
+
+    def test_liam_ottley_goodbye_still_rejected(self):
+        from collector.sources.youtube import _filter_video
+
+        keywords = _default_keywords()
+        rules = _default_rules()
+
+        video = {
+            "video_id": "vid_goodbye",
+            "title": "goodbye.",
+            "description": "I have an important announcement about the future.",
+            "published_at": "2026-12-18T14:00:00Z",
+            "duration_iso": "PT18M30S",
+            "views": 85000,
+            "likes": 4000,
+            "comments": 620,
+            "subscriber_count": 500000,
+            "channel_handle": "liamottley",
+            "is_tier_a": True,
+        }
+
+        reason = _filter_video(video, rules.get("youtube", {}), keywords, set())
+        assert reason == "not_relevant"
+
+    def test_bluesky_tier_a_relaxed(self):
+        from collector.sources.bluesky import _filter_post
+        from collector.tiers import is_tier_a_bluesky
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("bluesky", {})
+
+        tier_a_people = [
+            {"name": "AI Builder", "bluesky_handle": "aibuilder.bsky.social"},
+        ]
+
+        item = {
+            "text": "Anthropic just announced something huge",
+            "post_url": "https://bsky.app/profile/aibuilder.bsky.social/post/abc",
+            "author_handle": "aibuilder.bsky.social",
+            "created_at": "2026-12-22T10:00:00Z",
+            "likes": 20,
+            "reposts": 5,
+        }
+
+        from datetime import datetime, timezone, timedelta
+        cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+
+        reason = _filter_post(item, cutoff, keywords, rules, tier_a_people)
+        assert reason is None
+
+
 class TestBlueskyTierC:
     def test_low_follower_gets_tier_c(self):
         from collector.sources.bluesky import _to_post

@@ -109,7 +109,7 @@ def _compile_word_pattern(words):
     return re.compile(r"\b(" + "|".join(escaped) + r")\b", re.IGNORECASE)
 
 
-def passes_relevance_gate(text, keywords):
+def passes_relevance_gate(text, keywords, ai_only=False):
     if not text:
         return False, []
     text_lower = text.lower()
@@ -133,6 +133,9 @@ def passes_relevance_gate(text, keywords):
             has_ai = True
             matched.append(term)
             break
+
+    if ai_only and has_ai:
+        return True, matched
 
     for term in product_terms:
         pattern = re.compile(r"\b" + re.escape(term) + r"\b", re.IGNORECASE)
