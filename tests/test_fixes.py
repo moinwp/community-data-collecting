@@ -647,6 +647,96 @@ class TestYouTubeTierThresholds:
         assert post_120k["author_tier"] == "B"
 
 
+class TestYouTubeThumbnail:
+    def test_thumbnail_in_extra(self):
+        from collector.sources.youtube import _to_post
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("youtube", {})
+
+        video = {
+            "video_id": "vid_thumb",
+            "title": "AI SaaS tool automation demo",
+            "description": "AI SaaS product launch review.",
+            "published_at": "2026-12-18T14:00:00Z",
+            "channel_title": "Test Channel",
+            "channel_handle": "testchannel",
+            "is_tier_a": False,
+            "views": 250000,
+            "likes": 12000,
+            "comments": 180,
+            "subscriber_count": 500000,
+            "thumbnail_url": "https://i.ytimg.com/vi/vid_thumb/mqdefault.jpg",
+        }
+
+        post = _to_post(video, set(), rules, keywords)
+        assert post["extra"]["thumbnail_url"] == "https://i.ytimg.com/vi/vid_thumb/mqdefault.jpg"
+
+    def test_non_ytimg_url_rejected(self):
+        from collector.sources.youtube import _enrich_videos
+        from unittest.mock import patch, MagicMock
+
+        api_response = {
+            "items": [{
+                "id": "vid_bad",
+                "snippet": {
+                    "title": "Test",
+                    "description": "",
+                    "publishedAt": "2026-12-18T14:00:00Z",
+                    "channelId": "ch1",
+                    "channelTitle": "Chan",
+                    "customUrl": "chan",
+                    "thumbnails": {
+                        "medium": {"url": "https://evil.com/img.jpg"},
+                    },
+                },
+                "statistics": {"viewCount": "1000", "likeCount": "50"},
+                "contentDetails": {"duration": "PT10M"},
+            }],
+        }
+        channel_response = {"items": [{"id": "ch1", "statistics": {"subscriberCount": "1000"}}]}
+
+        def mock_get(url, params=None, timeout=None):
+            resp = MagicMock()
+            resp.raise_for_status = MagicMock()
+            if "channels" in url:
+                resp.json.return_value = channel_response
+            else:
+                resp.json.return_value = api_response
+            return resp
+
+        videos = [{"video_id": "vid_bad", "channel_handle": "chan", "is_tier_a": False}]
+        quota = {"used": 0}
+
+        with patch("collector.sources.youtube.requests.get", side_effect=mock_get):
+            enriched = _enrich_videos("fake_key", videos, quota, 100)
+
+        assert enriched[0]["thumbnail_url"] == ""
+
+    def test_missing_thumbnail_empty_string(self):
+        from collector.sources.youtube import _to_post
+
+        keywords = _default_keywords()
+        rules = _default_rules().get("youtube", {})
+
+        video = {
+            "video_id": "vid_no_thumb",
+            "title": "AI SaaS tool test",
+            "description": "AI SaaS product demo.",
+            "published_at": "2026-12-18T14:00:00Z",
+            "channel_title": "Test",
+            "channel_handle": "test",
+            "is_tier_a": False,
+            "views": 250000,
+            "likes": 12000,
+            "comments": 180,
+            "subscriber_count": 500000,
+        }
+
+        post = _to_post(video, set(), rules, keywords)
+        assert post["extra"]["thumbnail_url"] == ""
+
+
 class TestYouTubeSnippetCleaning:
     def test_sponsor_lines_removed(self):
         from collector.sources.youtube import _clean_description

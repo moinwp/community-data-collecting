@@ -216,6 +216,11 @@ def _enrich_videos(api_key, videos, quota, budget):
                 channel_title = snippet.get("channelTitle", "")
                 custom_url = snippet.get("customUrl", "")
 
+                thumbs = snippet.get("thumbnails", {})
+                thumb_url = (thumbs.get("medium") or thumbs.get("high") or {}).get("url", "")
+                if thumb_url and not thumb_url.startswith("https://i.ytimg.com/"):
+                    thumb_url = ""
+
                 enriched.append({
                     "video_id": vid,
                     "title": snippet.get("title", ""),
@@ -231,6 +236,7 @@ def _enrich_videos(api_key, videos, quota, budget):
                     "duration_iso": content.get("duration", ""),
                     "subscriber_count": channel_subs.get(channel_id, 0),
                     "language": snippet.get("defaultLanguage") or snippet.get("defaultAudioLanguage", ""),
+                    "thumbnail_url": thumb_url,
                 })
         except Exception as e:
             logger.warning("Failed to enrich video batch: %s", e)
@@ -432,6 +438,7 @@ def _to_post(video, tier_a_handles, rules=None, keywords=None):
             "views": video.get("views"),
         },
         matched_keywords=matched,
+        extra={"thumbnail_url": video.get("thumbnail_url", "")},
     )
 
 
