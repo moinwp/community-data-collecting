@@ -1,72 +1,47 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:05:56.642713Z",
-  "run_id": "gh-51523259113",
+  "generated_at": "2026-12-24T18:45:28.389108Z",
+  "run_id": "gh-51646400587",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 15,
-    "hackernews": 3,
+    "youtube": 14,
+    "hackernews": 4,
     "bluesky": 4,
-    "devto": 8
+    "devto": 9
   },
   "posts": [
     {
-      "uid": "fe316b7e8041063af02e45ce89283428cd0a3aed",
+      "uid": "8cecba64a866584a49e46ec5efa0ee7b3498dbf7",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=HWIIaH8tvfM",
-      "canonical_url": "https://www.youtube.com/watch?v=HWIIaH8tvfM",
+      "post_url": "https://www.youtube.com/watch?v=AQVaWrU4jwE",
+      "canonical_url": "https://www.youtube.com/watch?v=AQVaWrU4jwE",
       "linked_url": null,
-      "title": "Claude ILIMITADO (10.000 MILLONES de Tokens GRATIS)",
-      "snippet": "Cómo conseguir más de 10.000 millones de tokens gratis al mes para usar Claude Code con FreeLLMAPI.",
-      "author_name": "TheGoodHacker",
-      "author_handle": "",
-      "author_url": "",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-11-27T14:53:33Z",
-      "engagement": {
-        "primary": 153589,
-        "comments": 204,
-        "likes": 3086,
-        "shares": null,
-        "views": 153589
-      },
-      "language": "en",
-      "matched_keywords": [
-        "Claude Code"
-      ],
-      "extra": {}
-    },
-    {
-      "uid": "e2833721fd84b4a9060e649acd94107aa937f53d",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=irUeDzK2L3s",
-      "canonical_url": "https://www.youtube.com/watch?v=irUeDzK2L3s",
-      "linked_url": null,
-      "title": "Turn Product Photos into AI Marketing Videos for Shopify | Dreamina AI & HappyWan Tutorial",
-      "snippet": "Transform ordinary product photos into professional marketing videos for Shopify without expensive studio shoots or complicated production workflows.",
+      "title": "Turn ONE Product Photo Into Cinematic AI Video Ads with RunningHub AI | Quick Create Tutorial",
+      "snippet": "Turn a single product photo into cinematic AI video ads without complicated software, expensive equipment, or complex workflows!",
       "author_name": "Mevesa",
       "author_handle": "",
       "author_url": "",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-23T16:38:43Z",
+      "posted_at": "2026-12-24T12:01:45Z",
       "engagement": {
-        "primary": 179619,
-        "comments": 180,
-        "likes": 4227,
+        "primary": 44065,
+        "comments": 142,
+        "likes": 4321,
         "shares": null,
-        "views": 179619
+        "views": 44065
       },
       "language": "en",
       "matched_keywords": [
         "AI",
-        "tool"
+        "product"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/AQVaWrU4jwE/mqdefault.jpg"
+      }
     },
     {
       "uid": "11e0f63b105c3fa9365f42665a2ff23baada6241",
@@ -84,7 +59,7 @@
       "posted_at": "2026-12-21T19:52:37Z",
       "engagement": {
         "primary": 943,
-        "comments": 267,
+        "comments": 269,
         "likes": null,
         "shares": null,
         "views": null
@@ -93,6 +68,36 @@
       "matched_keywords": [
         "LLM",
         "open-source"
+      ],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "34c62299a331fcb89d2fd720e71c76c4960db146",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50983734",
+      "canonical_url": "https://news.ycombinator.com/item?id=50983734",
+      "linked_url": "https://x.com/hanoverr56/status/2134663585133412667",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "snippet": "",
+      "author_name": "g42gregory",
+      "author_handle": "g42gregory",
+      "author_url": "https://news.ycombinator.com/user?id=g42gregory",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T00:50:08Z",
+      "engagement": {
+        "primary": 588,
+        "comments": 280,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Anthropic",
+        "developer"
       ],
       "extra": {
         "story_type": "story"
@@ -143,8 +148,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1373,
-        "comments": 548,
+        "primary": 1385,
+        "comments": 555,
         "likes": null,
         "shares": null,
         "views": null
@@ -172,17 +177,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 146640,
+        "primary": 146803,
         "comments": 395,
-        "likes": 2315,
+        "likes": 2319,
         "shares": null,
-        "views": 146640
+        "views": 146803
       },
       "language": "en",
       "matched_keywords": [
         "AI"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/S402tNrNeg4/mqdefault.jpg"
+      }
     },
     {
       "uid": "3daf081ee6dc28ce39973e5ec47aa36d72971e12",
@@ -199,17 +206,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 404325,
+        "primary": 404464,
         "comments": 606,
-        "likes": 7497,
+        "likes": 7502,
         "shares": null,
-        "views": 404325
+        "views": 404464
       },
       "language": "en",
       "matched_keywords": [
         "AI"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/9cAkSBXcPUk/mqdefault.jpg"
+      }
     },
     {
       "uid": "69143df621485da437af9966381c7c6ac0ba54a7",
@@ -226,17 +235,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 342320,
+        "primary": 342742,
         "comments": 380,
-        "likes": 6233,
+        "likes": 6237,
         "shares": null,
-        "views": 342320
+        "views": 342742
       },
       "language": "en",
       "matched_keywords": [
         "AI"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/BsfkD3cw1fU/mqdefault.jpg"
+      }
     },
     {
       "uid": "76bb9a7c79b819b73429d308f9d59d86aa03e923",
@@ -253,17 +264,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T19:09:21Z",
       "engagement": {
-        "primary": 157810,
-        "comments": 161,
-        "likes": 2406,
+        "primary": 159771,
+        "comments": 162,
+        "likes": 2416,
         "shares": null,
-        "views": 157810
+        "views": 159771
       },
       "language": "en",
       "matched_keywords": [
         "Retool"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/shv234jzvXY/mqdefault.jpg"
+      }
     },
     {
       "uid": "defaec9ec5c378e38970ced218739a0dc335961e",
@@ -280,17 +293,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 117975,
-        "comments": 224,
-        "likes": 1965,
+        "primary": 118447,
+        "comments": 226,
+        "likes": 1971,
         "shares": null,
-        "views": 117975
+        "views": 118447
       },
       "language": "en",
       "matched_keywords": [
         "ChatGPT"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/LMPo_oh-T1U/mqdefault.jpg"
+      }
     },
     {
       "uid": "7b0ea7816df60743e495a8181d84d9a193e2fa72",
@@ -307,17 +322,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:56:42Z",
       "engagement": {
-        "primary": 355472,
-        "comments": 964,
-        "likes": 5504,
+        "primary": 358524,
+        "comments": 968,
+        "likes": 5533,
         "shares": null,
-        "views": 355472
+        "views": 358524
       },
       "language": "en",
       "matched_keywords": [
         "AI"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/8uLH3ik23T0/mqdefault.jpg"
+      }
     },
     {
       "uid": "5491f0f0bd3b1f2b8676ddc6e691d723c829b954",
@@ -334,17 +351,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T19:24:21Z",
       "engagement": {
-        "primary": 269875,
-        "comments": 2412,
-        "likes": 8443,
+        "primary": 280564,
+        "comments": 2496,
+        "likes": 8684,
         "shares": null,
-        "views": 269875
+        "views": 280564
       },
       "language": "en",
       "matched_keywords": [
         "AI"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/eDYEtCdAZlA/mqdefault.jpg"
+      }
     },
     {
       "uid": "9f93020fb080bcc4b1f4d5b147e45485968fc403",
@@ -361,18 +380,20 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 59436,
+        "primary": 59635,
         "comments": 103,
-        "likes": 980,
+        "likes": 981,
         "shares": null,
-        "views": 59436
+        "views": 59635
       },
       "language": "en",
       "matched_keywords": [
         "AI",
         "app"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/cj1KIJu9-LI/mqdefault.jpg"
+      }
     },
     {
       "uid": "c3521700aa11d9cbb308998e44f8adb4fc628d8d",
@@ -389,46 +410,50 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 139224,
-        "comments": 109,
-        "likes": 2174,
+        "primary": 143636,
+        "comments": 110,
+        "likes": 2243,
         "shares": null,
-        "views": 139224
+        "views": 143636
       },
       "language": "en",
       "matched_keywords": [
         "agent",
         "tool"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/d-M1mV0rUmc/mqdefault.jpg"
+      }
     },
     {
-      "uid": "9983ee57031828363656098c5b01eb51894a0815",
+      "uid": "03ab3304871d31f1cebcea5ef18a51e6e5adc483",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
-      "canonical_url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+      "post_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+      "canonical_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
       "linked_url": null,
-      "title": "GitHub: The Free App Store for Your AI Agents",
-      "snippet": "I sit down with Louise de Sadeleer, to break down how marketers, salespeople, and anyone else who works with AI agents can leverage GitHub.",
+      "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+      "snippet": "In this solo masterclass, I cover the core parts of using AI agents, from your first brief to a loop that improves your setup overnight.",
       "author_name": "Greg Isenberg",
       "author_handle": "@gregisenberg",
       "author_url": "https://www.youtube.com/@gregisenberg",
       "author_tier": "A",
       "author_kind": "person",
-      "posted_at": "2026-12-21T21:21:04Z",
+      "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 58396,
-        "comments": 62,
-        "likes": 882,
+        "primary": 45641,
+        "comments": 51,
+        "likes": 1218,
         "shares": null,
-        "views": 58396
+        "views": 45641
       },
       "language": "en",
       "matched_keywords": [
         "AI",
-        "app"
+        "startup"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/UWYktifEeEc/mqdefault.jpg"
+      }
     },
     {
       "uid": "cf418f10f2c02070717ae250a7ef08873a54e931",
@@ -445,17 +470,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 400114,
-        "comments": 882,
-        "likes": 6627,
+        "primary": 405204,
+        "comments": 896,
+        "likes": 6709,
         "shares": null,
-        "views": 400114
+        "views": 405204
       },
       "language": "en",
       "matched_keywords": [
         "GPT"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/Fe1KhJWR-UI/mqdefault.jpg"
+      }
     },
     {
       "uid": "54c66e3af4362a1e3c8b4e21ea451432def35092",
@@ -472,17 +499,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 15674,
-        "comments": 96,
-        "likes": 349,
+        "primary": 24790,
+        "comments": 116,
+        "likes": 458,
         "shares": null,
-        "views": 15674
+        "views": 24790
       },
       "language": "en",
       "matched_keywords": [
         "ChatGPT"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/wEkJ3qe5adM/mqdefault.jpg"
+      }
     },
     {
       "uid": "a36a9395b1a0c374d105153d1ffc31a7bd5a9720",
@@ -499,17 +528,19 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 65305,
+        "primary": 65416,
         "comments": 79,
-        "likes": 1081,
+        "likes": 1083,
         "shares": null,
-        "views": 65305
+        "views": 65416
       },
       "language": "en",
       "matched_keywords": [
         "Anthropic"
       ],
-      "extra": {}
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/RgXOg5SzkWM/mqdefault.jpg"
+      }
     },
     {
       "uid": "faf10e45c48225cdb2a1c06c3b5e72d570b4a1ec",
@@ -555,7 +586,7 @@
       "posted_at": "2026-12-21T22:22:50.468Z",
       "engagement": {
         "primary": 239,
-        "comments": 22,
+        "comments": 23,
         "likes": 239,
         "shares": 15,
         "views": null
@@ -581,10 +612,10 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T23:50:37.414Z",
       "engagement": {
-        "primary": 80,
+        "primary": 82,
         "comments": 13,
-        "likes": 80,
-        "shares": 5,
+        "likes": 82,
+        "shares": 6,
         "views": null
       },
       "language": "en",
@@ -635,9 +666,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
-        "primary": 145,
-        "comments": 268,
-        "likes": 145,
+        "primary": 144,
+        "comments": 293,
+        "likes": 144,
         "shares": null,
         "views": null
       },
@@ -663,15 +694,42 @@
       "author_kind": "person",
       "posted_at": "2026-12-20T00:19:07Z",
       "engagement": {
-        "primary": 57,
-        "comments": 97,
-        "likes": 57,
+        "primary": 62,
+        "comments": 105,
+        "likes": 62,
         "shares": null,
         "views": null
       },
       "language": "en",
       "matched_keywords": [
         "Claude Code"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "e5388e3f523a4ecb27405b02b6306e10af4c3932",
+      "platform": "devto",
+      "post_url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "canonical_url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "linked_url": null,
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "snippet": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
+      "author_name": "Earl Grey",
+      "author_handle": "@earlgreyhot1701d",
+      "author_url": "https://dev.to/earlgreyhot1701d",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-24T00:32:37Z",
+      "engagement": {
+        "primary": 59,
+        "comments": 15,
+        "likes": 59,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Copilot"
       ],
       "extra": {}
     },
@@ -690,9 +748,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 61,
-        "comments": 89,
-        "likes": 61,
+        "primary": 68,
+        "comments": 109,
+        "likes": 68,
         "shares": null,
         "views": null
       },
@@ -718,9 +776,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 85,
-        "comments": 50,
-        "likes": 85,
+        "primary": 86,
+        "comments": 51,
+        "likes": 86,
         "shares": null,
         "views": null
       },
@@ -747,7 +805,7 @@
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
         "primary": 75,
-        "comments": 117,
+        "comments": 118,
         "likes": 75,
         "shares": null,
         "views": null
@@ -774,9 +832,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T17:30:00Z",
       "engagement": {
-        "primary": 37,
+        "primary": 40,
         "comments": 43,
-        "likes": 37,
+        "likes": 40,
         "shares": null,
         "views": null
       },
@@ -803,7 +861,7 @@
       "posted_at": "2026-12-18T07:56:41Z",
       "engagement": {
         "primary": 30,
-        "comments": 110,
+        "comments": 111,
         "likes": 30,
         "shares": null,
         "views": null
@@ -830,9 +888,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T13:49:52Z",
       "engagement": {
-        "primary": 34,
-        "comments": 20,
-        "likes": 34,
+        "primary": 35,
+        "comments": 21,
+        "likes": 35,
         "shares": null,
         "views": null
       },
