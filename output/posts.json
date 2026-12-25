@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:03:05.547779Z",
-  "run_id": "gh-51735935771",
+  "generated_at": "2026-12-25T18:44:10.218146Z",
+  "run_id": "gh-51831105555",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 14,
+    "youtube": 13,
     "hackernews": 5,
-    "bluesky": 3,
+    "bluesky": 4,
     "devto": 9
   },
   "posts": [
@@ -28,11 +28,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T12:01:45Z",
       "engagement": {
-        "primary": 163441,
+        "primary": 167757,
         "comments": 142,
-        "likes": 4326,
+        "likes": 4325,
         "shares": null,
-        "views": 163441
+        "views": 167757
       },
       "language": "en",
       "matched_keywords": [
@@ -41,36 +41,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/AQVaWrU4jwE/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "e2833721fd84b4a9060e649acd94107aa937f53d",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=irUeDzK2L3s",
-      "canonical_url": "https://www.youtube.com/watch?v=irUeDzK2L3s",
-      "linked_url": null,
-      "title": "Turn Product Photos into AI Marketing Videos for Shopify | Dreamina AI & HappyWan Tutorial",
-      "snippet": "Transform ordinary product photos into professional marketing videos for Shopify without expensive studio shoots or complicated production workflows.",
-      "author_name": "Mevesa",
-      "author_handle": "",
-      "author_url": "",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-23T16:38:43Z",
-      "engagement": {
-        "primary": 183199,
-        "comments": 182,
-        "likes": 4220,
-        "shares": null,
-        "views": 183199
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "tool"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/irUeDzK2L3s/mqdefault.jpg"
       }
     },
     {
@@ -88,8 +58,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T19:17:45Z",
       "engagement": {
-        "primary": 1319,
-        "comments": 454,
+        "primary": 1864,
+        "comments": 654,
         "likes": null,
         "shares": null,
         "views": null
@@ -208,8 +178,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1395,
-        "comments": 557,
+        "primary": 1409,
+        "comments": 559,
         "likes": null,
         "shares": null,
         "views": null
@@ -237,11 +207,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 146988,
-        "comments": 395,
-        "likes": 2320,
+        "primary": 147111,
+        "comments": 396,
+        "likes": 2319,
         "shares": null,
-        "views": 146988
+        "views": 147111
       },
       "language": "en",
       "matched_keywords": [
@@ -266,11 +236,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 404610,
+        "primary": 404725,
         "comments": 605,
-        "likes": 7502,
+        "likes": 7503,
         "shares": null,
-        "views": 404610
+        "views": 404725
       },
       "language": "en",
       "matched_keywords": [
@@ -295,11 +265,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 343205,
+        "primary": 343468,
         "comments": 379,
-        "likes": 6243,
+        "likes": 6246,
         "shares": null,
-        "views": 343205
+        "views": 343468
       },
       "language": "en",
       "matched_keywords": [
@@ -324,11 +294,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T19:09:21Z",
       "engagement": {
-        "primary": 160974,
+        "primary": 162259,
         "comments": 162,
-        "likes": 2430,
+        "likes": 2441,
         "shares": null,
-        "views": 160974
+        "views": 162259
       },
       "language": "en",
       "matched_keywords": [
@@ -353,11 +323,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 118925,
+        "primary": 119477,
         "comments": 226,
-        "likes": 1978,
+        "likes": 1982,
         "shares": null,
-        "views": 118925
+        "views": 119477
       },
       "language": "en",
       "matched_keywords": [
@@ -382,11 +352,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T19:24:21Z",
       "engagement": {
-        "primary": 286670,
-        "comments": 2517,
-        "likes": 8796,
+        "primary": 290798,
+        "comments": 2525,
+        "likes": 8880,
         "shares": null,
-        "views": 286670
+        "views": 290798
       },
       "language": "en",
       "matched_keywords": [
@@ -411,11 +381,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 59793,
+        "primary": 59930,
         "comments": 103,
-        "likes": 981,
+        "likes": 984,
         "shares": null,
-        "views": 59793
+        "views": 59930
       },
       "language": "en",
       "matched_keywords": [
@@ -441,11 +411,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 147314,
-        "comments": 111,
-        "likes": 2310,
+        "primary": 150584,
+        "comments": 114,
+        "likes": 2353,
         "shares": null,
-        "views": 147314
+        "views": 150584
       },
       "language": "en",
       "matched_keywords": [
@@ -471,11 +441,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 54700,
-        "comments": 60,
-        "likes": 1435,
+        "primary": 61751,
+        "comments": 68,
+        "likes": 1650,
         "shares": null,
-        "views": 54700
+        "views": 61751
       },
       "language": "en",
       "matched_keywords": [
@@ -501,11 +471,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 408338,
-        "comments": 897,
-        "likes": 6749,
+        "primary": 410974,
+        "comments": 898,
+        "likes": 6798,
         "shares": null,
-        "views": 408338
+        "views": 410974
       },
       "language": "en",
       "matched_keywords": [
@@ -530,11 +500,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 27691,
-        "comments": 123,
-        "likes": 474,
+        "primary": 29704,
+        "comments": 124,
+        "likes": 487,
         "shares": null,
-        "views": 27691
+        "views": 29704
       },
       "language": "en",
       "matched_keywords": [
@@ -559,11 +529,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 65589,
+        "primary": 65746,
         "comments": 79,
-        "likes": 1083,
+        "likes": 1084,
         "shares": null,
-        "views": 65589
+        "views": 65746
       },
       "language": "en",
       "matched_keywords": [
@@ -656,6 +626,33 @@
       "extra": {}
     },
     {
+      "uid": "bfc7caacfdbd389c9cca5626b7c64414a8936e92",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
+      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
+      "linked_url": null,
+      "title": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to…",
+      "snippet": "an audience of lollipopping harbor seals static.simonwillison.net/static/2026/...",
+      "author_name": "Simon Willison",
+      "author_handle": "@simonwillison.net",
+      "author_url": "https://bsky.app/profile/simonwillison.net",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-25T15:51:10.031Z",
+      "engagement": {
+        "primary": 39,
+        "comments": 4,
+        "likes": 39,
+        "shares": 4,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Claude"
+      ],
+      "extra": {}
+    },
+    {
       "uid": "b0ec3722df13aff4a4ba0ace80150252e720ef3f",
       "platform": "devto",
       "post_url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
@@ -671,7 +668,7 @@
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
         "primary": 145,
-        "comments": 304,
+        "comments": 306,
         "likes": 145,
         "shares": null,
         "views": null
@@ -699,7 +696,7 @@
       "posted_at": "2026-12-20T00:19:07Z",
       "engagement": {
         "primary": 67,
-        "comments": 110,
+        "comments": 113,
         "likes": 67,
         "shares": null,
         "views": null
@@ -725,9 +722,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
-        "primary": 66,
-        "comments": 16,
-        "likes": 66,
+        "primary": 72,
+        "comments": 17,
+        "likes": 72,
         "shares": null,
         "views": null
       },
@@ -752,9 +749,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 77,
-        "comments": 114,
-        "likes": 77,
+        "primary": 78,
+        "comments": 128,
+        "likes": 78,
         "shares": null,
         "views": null
       },
@@ -780,9 +777,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 87,
-        "comments": 54,
-        "likes": 87,
+        "primary": 90,
+        "comments": 55,
+        "likes": 90,
         "shares": null,
         "views": null
       },
@@ -808,9 +805,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T17:30:00Z",
       "engagement": {
-        "primary": 42,
-        "comments": 45,
-        "likes": 42,
+        "primary": 43,
+        "comments": 47,
+        "likes": 43,
         "shares": null,
         "views": null
       },
@@ -837,7 +834,7 @@
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
         "primary": 75,
-        "comments": 118,
+        "comments": 119,
         "likes": 75,
         "shares": null,
         "views": null
@@ -865,7 +862,7 @@
       "posted_at": "2026-12-18T07:56:41Z",
       "engagement": {
         "primary": 30,
-        "comments": 111,
+        "comments": 113,
         "likes": 30,
         "shares": null,
         "views": null
