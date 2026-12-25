@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:45:28.389108Z",
-  "run_id": "gh-51646400587",
+  "generated_at": "2026-12-25T06:03:05.547779Z",
+  "run_id": "gh-51735935771",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
     "youtube": 14,
-    "hackernews": 4,
-    "bluesky": 4,
+    "hackernews": 5,
+    "bluesky": 3,
     "devto": 9
   },
   "posts": [
@@ -28,11 +28,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T12:01:45Z",
       "engagement": {
-        "primary": 44065,
+        "primary": 163441,
         "comments": 142,
-        "likes": 4321,
+        "likes": 4326,
         "shares": null,
-        "views": 44065
+        "views": 163441
       },
       "language": "en",
       "matched_keywords": [
@@ -41,6 +41,66 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/AQVaWrU4jwE/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "e2833721fd84b4a9060e649acd94107aa937f53d",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=irUeDzK2L3s",
+      "canonical_url": "https://www.youtube.com/watch?v=irUeDzK2L3s",
+      "linked_url": null,
+      "title": "Turn Product Photos into AI Marketing Videos for Shopify | Dreamina AI & HappyWan Tutorial",
+      "snippet": "Transform ordinary product photos into professional marketing videos for Shopify without expensive studio shoots or complicated production workflows.",
+      "author_name": "Mevesa",
+      "author_handle": "",
+      "author_url": "",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-23T16:38:43Z",
+      "engagement": {
+        "primary": 183199,
+        "comments": 182,
+        "likes": 4220,
+        "shares": null,
+        "views": 183199
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "tool"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/irUeDzK2L3s/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "78582d350ba439ae95873a7e0d8028a10d5fb3f2",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=51027595",
+      "canonical_url": "https://news.ycombinator.com/item?id=51027595",
+      "linked_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "snippet": "",
+      "author_name": "jorispeeters",
+      "author_handle": "jorispeeters",
+      "author_url": "https://news.ycombinator.com/user?id=jorispeeters",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-23T19:17:45Z",
+      "engagement": {
+        "primary": 1319,
+        "comments": 454,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "open-source"
+      ],
+      "extra": {
+        "story_type": "story"
       }
     },
     {
@@ -58,7 +118,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:52:37Z",
       "engagement": {
-        "primary": 943,
+        "primary": 944,
         "comments": 269,
         "likes": null,
         "shares": null,
@@ -148,8 +208,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1385,
-        "comments": 555,
+        "primary": 1395,
+        "comments": 557,
         "likes": null,
         "shares": null,
         "views": null
@@ -177,11 +237,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 146803,
+        "primary": 146988,
         "comments": 395,
-        "likes": 2319,
+        "likes": 2320,
         "shares": null,
-        "views": 146803
+        "views": 146988
       },
       "language": "en",
       "matched_keywords": [
@@ -206,11 +266,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 404464,
-        "comments": 606,
+        "primary": 404610,
+        "comments": 605,
         "likes": 7502,
         "shares": null,
-        "views": 404464
+        "views": 404610
       },
       "language": "en",
       "matched_keywords": [
@@ -235,11 +295,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 342742,
-        "comments": 380,
-        "likes": 6237,
+        "primary": 343205,
+        "comments": 379,
+        "likes": 6243,
         "shares": null,
-        "views": 342742
+        "views": 343205
       },
       "language": "en",
       "matched_keywords": [
@@ -264,11 +324,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T19:09:21Z",
       "engagement": {
-        "primary": 159771,
+        "primary": 160974,
         "comments": 162,
-        "likes": 2416,
+        "likes": 2430,
         "shares": null,
-        "views": 159771
+        "views": 160974
       },
       "language": "en",
       "matched_keywords": [
@@ -293,11 +353,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 118447,
+        "primary": 118925,
         "comments": 226,
-        "likes": 1971,
+        "likes": 1978,
         "shares": null,
-        "views": 118447
+        "views": 118925
       },
       "language": "en",
       "matched_keywords": [
@@ -305,35 +365,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/LMPo_oh-T1U/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "7b0ea7816df60743e495a8181d84d9a193e2fa72",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-      "canonical_url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-      "linked_url": null,
-      "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-      "snippet": "Claude Opus 5.6 built a 3-on-3 arena game in three prompts.",
-      "author_name": "Matthew Berman",
-      "author_handle": "@matthew_berman",
-      "author_url": "https://www.youtube.com/@matthew_berman",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-21T19:56:42Z",
-      "engagement": {
-        "primary": 358524,
-        "comments": 968,
-        "likes": 5533,
-        "shares": null,
-        "views": 358524
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/8uLH3ik23T0/mqdefault.jpg"
       }
     },
     {
@@ -351,11 +382,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T19:24:21Z",
       "engagement": {
-        "primary": 280564,
-        "comments": 2496,
-        "likes": 8684,
+        "primary": 286670,
+        "comments": 2517,
+        "likes": 8796,
         "shares": null,
-        "views": 280564
+        "views": 286670
       },
       "language": "en",
       "matched_keywords": [
@@ -380,11 +411,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 59635,
+        "primary": 59793,
         "comments": 103,
         "likes": 981,
         "shares": null,
-        "views": 59635
+        "views": 59793
       },
       "language": "en",
       "matched_keywords": [
@@ -410,11 +441,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 143636,
-        "comments": 110,
-        "likes": 2243,
+        "primary": 147314,
+        "comments": 111,
+        "likes": 2310,
         "shares": null,
-        "views": 143636
+        "views": 147314
       },
       "language": "en",
       "matched_keywords": [
@@ -431,7 +462,7 @@
       "post_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
       "canonical_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
       "linked_url": null,
-      "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+      "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
       "snippet": "In this solo masterclass, I cover the core parts of using AI agents, from your first brief to a loop that improves your setup overnight.",
       "author_name": "Greg Isenberg",
       "author_handle": "@gregisenberg",
@@ -440,11 +471,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 45641,
-        "comments": 51,
-        "likes": 1218,
+        "primary": 54700,
+        "comments": 60,
+        "likes": 1435,
         "shares": null,
-        "views": 45641
+        "views": 54700
       },
       "language": "en",
       "matched_keywords": [
@@ -470,11 +501,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 405204,
-        "comments": 896,
-        "likes": 6709,
+        "primary": 408338,
+        "comments": 897,
+        "likes": 6749,
         "shares": null,
-        "views": 405204
+        "views": 408338
       },
       "language": "en",
       "matched_keywords": [
@@ -499,11 +530,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 24790,
-        "comments": 116,
-        "likes": 458,
+        "primary": 27691,
+        "comments": 123,
+        "likes": 474,
         "shares": null,
-        "views": 24790
+        "views": 27691
       },
       "language": "en",
       "matched_keywords": [
@@ -528,11 +559,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 65416,
+        "primary": 65589,
         "comments": 79,
         "likes": 1083,
         "shares": null,
-        "views": 65416
+        "views": 65589
       },
       "language": "en",
       "matched_keywords": [
@@ -557,9 +588,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T05:59:40.978Z",
       "engagement": {
-        "primary": 278,
+        "primary": 279,
         "comments": 27,
-        "likes": 278,
+        "likes": 279,
         "shares": 9,
         "views": null
       },
@@ -612,37 +643,10 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T23:50:37.414Z",
       "engagement": {
-        "primary": 82,
+        "primary": 83,
         "comments": 13,
-        "likes": 82,
+        "likes": 83,
         "shares": 6,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "GPT"
-      ],
-      "extra": {}
-    },
-    {
-      "uid": "b19553440bf51e9dca89d602346b9f808ce7a877",
-      "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m",
-      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m",
-      "linked_url": null,
-      "title": "If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I…",
-      "snippet": "now have an answer for you, courtesy of a burst of vibe coding with GPT-6.3 Astra: tools.simonwillison.net/fits-in-gran...",
-      "author_name": "Simon Willison",
-      "author_handle": "@simonwillison.net",
-      "author_url": "https://bsky.app/profile/simonwillison.net",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-17T23:14:53.500Z",
-      "engagement": {
-        "primary": 64,
-        "comments": 10,
-        "likes": 64,
-        "shares": 4,
         "views": null
       },
       "language": "en",
@@ -666,9 +670,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
-        "primary": 144,
-        "comments": 293,
-        "likes": 144,
+        "primary": 145,
+        "comments": 304,
+        "likes": 145,
         "shares": null,
         "views": null
       },
@@ -694,9 +698,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-20T00:19:07Z",
       "engagement": {
-        "primary": 62,
-        "comments": 105,
-        "likes": 62,
+        "primary": 67,
+        "comments": 110,
+        "likes": 67,
         "shares": null,
         "views": null
       },
@@ -721,9 +725,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
-        "primary": 59,
-        "comments": 15,
-        "likes": 59,
+        "primary": 66,
+        "comments": 16,
+        "likes": 66,
         "shares": null,
         "views": null
       },
@@ -748,9 +752,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 68,
-        "comments": 109,
-        "likes": 68,
+        "primary": 77,
+        "comments": 114,
+        "likes": 77,
         "shares": null,
         "views": null
       },
@@ -776,9 +780,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 86,
-        "comments": 51,
-        "likes": 86,
+        "primary": 87,
+        "comments": 54,
+        "likes": 87,
         "shares": null,
         "views": null
       },
@@ -786,6 +790,34 @@
       "matched_keywords": [
         "AI",
         "feature"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "6882d3a18f199759a98a9536d969768bda14ccc9",
+      "platform": "devto",
+      "post_url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+      "canonical_url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+      "linked_url": null,
+      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
+      "snippet": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.",
+      "author_name": "𝗝𝗼𝗵𝗻",
+      "author_handle": "@johnnylemonny",
+      "author_url": "https://dev.to/johnnylemonny",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T17:30:00Z",
+      "engagement": {
+        "primary": 42,
+        "comments": 45,
+        "likes": 42,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "product"
       ],
       "extra": {}
     },
@@ -814,34 +846,6 @@
       "matched_keywords": [
         "agent",
         "tool"
-      ],
-      "extra": {}
-    },
-    {
-      "uid": "6882d3a18f199759a98a9536d969768bda14ccc9",
-      "platform": "devto",
-      "post_url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
-      "canonical_url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
-      "linked_url": null,
-      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
-      "snippet": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.",
-      "author_name": "𝗝𝗼𝗵𝗻",
-      "author_handle": "@johnnylemonny",
-      "author_url": "https://dev.to/johnnylemonny",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-22T17:30:00Z",
-      "engagement": {
-        "primary": 40,
-        "comments": 43,
-        "likes": 40,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "product"
       ],
       "extra": {}
     },
