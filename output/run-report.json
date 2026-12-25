@@ -1,33 +1,33 @@
 {
-  "run_id": "gh-51831105555",
-  "started_at": "2026-12-25T18:43:38.864321Z",
-  "finished_at": "2026-12-25T18:44:10.218146Z",
-  "duration_seconds": 31.4,
-  "total_posts": 31,
+  "run_id": "gh-51836376074",
+  "started_at": "2026-12-25T19:27:23.577586Z",
+  "finished_at": "2026-12-25T19:27:51.671071Z",
+  "duration_seconds": 28.1,
+  "total_posts": 32,
   "sources": {
     "hackernews": {
-      "fetched": 506,
+      "fetched": 505,
       "kept": 5,
       "rejected": {
         "not_relevant": 74,
         "banned_content": 3,
-        "low_comments": 10,
-        "low_points": 414
+        "low_comments": 11,
+        "low_points": 412
       },
       "errors": []
     },
     "youtube": {
       "fetched": 346,
-      "kept": 17,
+      "kept": 18,
       "rejected": {
-        "low_like_ratio": 80,
+        "low_like_ratio": 78,
         "too_short": 92,
         "low_views_tier_a": 7,
-        "not_relevant": 40,
-        "banned_content": 9,
-        "low_views_tier_b": 12,
-        "low_views_tier_c": 75,
-        "clickbait_title": 9
+        "not_relevant": 36,
+        "banned_content": 8,
+        "low_views_tier_c": 77,
+        "clickbait_title": 12,
+        "low_views_tier_b": 13
       },
       "errors": [],
       "quota_used": 639
@@ -45,14 +45,23 @@
       "fetched": 220,
       "kept": 9,
       "rejected": {
-        "not_relevant": 26,
+        "not_relevant": 25,
         "short_article": 6,
         "banned_content": 1,
-        "low_reactions": 124,
+        "low_reactions": 125,
         "low_comments": 2,
         "missing_required_tag": 52
       },
       "errors": []
+    },
+    "reddit": {
+      "fetched": 0,
+      "kept": 0,
+      "rejected": {},
+      "errors": [
+        "r/artificial: 404 Client Error: Not Found for url: https://www.reddit.com/r/artificial/top/.rss?t=day",
+        "Reddit returned HTTP 429, skipped"
+      ]
     }
   },
   "youtube_quota_used": 639,
