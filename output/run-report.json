@@ -1,57 +1,56 @@
 {
-  "run_id": "gh-51523259113",
-  "started_at": "2026-12-24T06:05:03.073678Z",
-  "finished_at": "2026-12-24T06:05:56.642713Z",
-  "duration_seconds": 53.6,
-  "total_posts": 30,
+  "run_id": "gh-51831105555",
+  "started_at": "2026-12-25T18:43:38.864321Z",
+  "finished_at": "2026-12-25T18:44:10.218146Z",
+  "duration_seconds": 31.4,
+  "total_posts": 31,
   "sources": {
     "hackernews": {
-      "fetched": 512,
-      "kept": 3,
+      "fetched": 506,
+      "kept": 5,
       "rejected": {
-        "not_relevant": 68,
-        "banned_content": 2,
+        "not_relevant": 74,
+        "banned_content": 3,
         "low_comments": 10,
-        "low_points": 429
+        "low_points": 414
       },
       "errors": []
     },
     "youtube": {
-      "fetched": 348,
-      "kept": 21,
+      "fetched": 346,
+      "kept": 17,
       "rejected": {
-        "low_like_ratio": 79,
-        "too_short": 91,
-        "low_views_tier_a": 6,
-        "not_relevant": 39,
-        "low_comments": 2,
-        "banned_content": 7,
-        "low_views_tier_b": 13,
-        "low_views_tier_c": 71,
-        "clickbait_title": 14
+        "low_like_ratio": 80,
+        "too_short": 92,
+        "low_views_tier_a": 7,
+        "not_relevant": 40,
+        "banned_content": 9,
+        "low_views_tier_b": 12,
+        "low_views_tier_c": 75,
+        "clickbait_title": 9
       },
       "errors": [],
       "quota_used": 639
     },
     "bluesky": {
       "fetched": 199,
-      "kept": 14,
+      "kept": 13,
       "rejected": {
-        "too_old": 177,
-        "not_relevant": 8
+        "too_old": 175,
+        "not_relevant": 11
       },
       "errors": []
     },
     "devto": {
-      "fetched": 223,
-      "kept": 8,
+      "fetched": 220,
+      "kept": 9,
       "rejected": {
-        "not_relevant": 28,
-        "short_article": 3,
+        "not_relevant": 26,
+        "short_article": 6,
         "banned_content": 1,
-        "low_reactions": 127,
-        "low_comments": 3,
-        "missing_required_tag": 53
+        "low_reactions": 124,
+        "low_comments": 2,
+        "missing_required_tag": 52
       },
       "errors": []
     }
