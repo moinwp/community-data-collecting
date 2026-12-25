@@ -142,6 +142,34 @@ blocked_domains:
 
 listicle_pattern: "^(top|best|\\d+)\\s+.*(tools|apps|software|platforms|alternatives)"
 
+reddit_help_patterns:
+  - "^which\\b"
+  - "^what'?s the best\\b"
+  - "^any recommendations\\b"
+  - "^looking for\\b"
+  - "^need help\\b"
+  - "^help\\b"
+  - "^recommend\\b"
+  - "should i use"
+  - "alternatives to"
+
+reddit_selfpromo_patterns:
+  - "^i built\\b"
+  - "^i made\\b"
+  - "\\bmy startup\\b"
+  - "^check out my\\b"
+  - "^launching my\\b"
+
+reddit_drama_patterns:
+  - "\\brant\\b"
+  - "\\bscam\\b"
+  - "\\bworst\\b"
+  - "\\bhate\\b"
+  - "\\bavoid\\b"
+  - "\\bfurious\\b"
+  - "\\blawsuit\\b"
+  - "\\bfired\\b"
+
 youtube_search_queries:
   - "AI SaaS tool launch"
   - "AI agent workflow automation"

@@ -1013,6 +1013,250 @@ class TestTierARelevanceScoping:
         assert reason == "not_relevant"
 
 
+class TestRedditRSS:
+    """Tests for the Reddit RSS source."""
+
+    def _load_rss_fixture(self):
+        with open(os.path.join(FIXTURES, "reddit_rss.xml")) as f:
+            return f.read()
+
+    def test_parse_rss_extracts_items(self):
+        from collector.sources.reddit import _parse_rss
+        xml_text = self._load_rss_fixture()
+        items = _parse_rss(xml_text, "artificial")
+        assert len(items) == 5
+        assert items[0]["title"] == "OpenAI releases new API features for enterprise automation workflows"
+        assert items[0]["author"] == "AIResearcher"
+        assert items[0]["subreddit"] == "artificial"
+        assert items[0]["feed_rank"] == 1
+
+    def test_parse_rss_strips_u_prefix(self):
+        from collector.sources.reddit import _parse_rss
+        xml_text = self._load_rss_fixture()
+        items = _parse_rss(xml_text, "artificial")
+        for item in items:
+            assert not item["author"].startswith("/u/")
+
+    def test_parse_rss_respects_max_5(self):
+        from collector.sources.reddit import _parse_rss
+        xml_text = self._load_rss_fixture()
+        items = _parse_rss(xml_text, "artificial")
+        assert len(items) <= 5
+
+    def test_filter_rejects_help_request(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "Which AI tool should I use for my SaaS startup?", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "help_request"
+
+    def test_filter_rejects_recommendation_request(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "Any recommendations for an AI workflow automation tool?", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "help_request"
+
+    def test_filter_rejects_self_promo(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "I built an AI SaaS tool for document automation workflows", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "self_promotion"
+
+    def test_filter_rejects_rant_drama(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "AI companies are the worst scam of this decade, avoid them", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "rant_drama"
+
+    def test_filter_rejects_banned_content(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "crypto airdrop for AI tokens FREE giveaway", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "banned_content"
+
+    def test_filter_rejects_short_title(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "AI is cool", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "title_too_short"
+
+    def test_filter_rejects_not_relevant(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "My cat did something really funny today, check this out", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "not_relevant"
+
+    def test_filter_passes_relevant_post(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {
+            "title": "OpenAI releases new API features for enterprise automation workflows",
+            "url": "https://www.reddit.com/r/artificial/comments/abc123/test/",
+            "content_html": "<p>New features for SaaS integration with OpenAI API.</p>",
+        }
+        assert _filter_item(item, keywords, rules) is None
+
+    def test_to_post_structure(self):
+        from collector.sources.reddit import _to_post
+        keywords = _default_keywords()
+        item = {
+            "title": "Anthropic launches new Claude developer platform with improved API tooling",
+            "url": "https://www.reddit.com/r/artificial/comments/mno345/anthropic_launches_platform/",
+            "content_html": "<p>Anthropic has launched improvements to their API.</p>",
+            "updated": "2026-12-24T08:00:00+00:00",
+            "author": "TechJournalist",
+            "subreddit": "artificial",
+            "feed_rank": 5,
+        }
+        post = _to_post(item, keywords)
+        assert post["platform"] == "reddit"
+        assert post["author_tier"] == "B"
+        assert post["author_handle"] == "u/TechJournalist"
+        assert post["engagement"]["primary"] == 1
+        assert post["extra"]["feed_rank"] == 5
+        assert post["extra"]["subreddit"] == "artificial"
+
+    def test_engagement_scoring_by_rank(self):
+        from collector.sources.reddit import _to_post
+        keywords = _default_keywords()
+        for rank in range(1, 6):
+            item = {
+                "title": "Test post about AI and SaaS tools",
+                "url": f"https://www.reddit.com/r/test/comments/{rank}/",
+                "content_html": "",
+                "updated": "",
+                "author": "user",
+                "subreddit": "test",
+                "feed_rank": rank,
+            }
+            post = _to_post(item, keywords)
+            assert post["engagement"]["primary"] == 6 - rank
+
+    def test_collect_with_fixture(self):
+        from collector.sources.reddit import collect, _parse_rss
+        keywords = _default_keywords()
+        rules = _default_rules()
+        xml_text = self._load_rss_fixture()
+
+        with patch("collector.sources.reddit._fetch_rss") as mock_fetch:
+            mock_fetch.return_value = _parse_rss(xml_text, "artificial")
+            posts, report = collect(rules, keywords, [{"name": "artificial"}])
+
+        assert report["fetched"] == 5
+        assert report["kept"] >= 1
+        assert report["kept"] <= 5
+        for post in posts:
+            assert post["platform"] == "reddit"
+            assert post["author_tier"] == "B"
+
+    def test_collect_handles_403(self):
+        from collector.sources.reddit import collect, _RedditBlocked
+
+        keywords = _default_keywords()
+        rules = _default_rules()
+
+        with patch("collector.sources.reddit._fetch_rss") as mock_fetch:
+            mock_fetch.side_effect = _RedditBlocked(403)
+            posts, report = collect(rules, keywords, [{"name": "artificial"}])
+
+        assert posts == []
+        assert "HTTP 403" in report["errors"][0]
+
+    def test_collect_handles_429(self):
+        from collector.sources.reddit import collect, _RedditBlocked
+
+        keywords = _default_keywords()
+        rules = _default_rules()
+
+        with patch("collector.sources.reddit._fetch_rss") as mock_fetch:
+            mock_fetch.side_effect = _RedditBlocked(429)
+            posts, report = collect(rules, keywords, [{"name": "artificial"}])
+
+        assert posts == []
+        assert "HTTP 429" in report["errors"][0]
+
+    def test_collect_no_subreddits(self):
+        from collector.sources.reddit import collect
+        keywords = _default_keywords()
+        rules = _default_rules()
+        posts, report = collect(rules, keywords, [])
+        assert posts == []
+        assert "No subreddits configured" in report["errors"][0]
+
+    def test_load_subreddits_fallback(self):
+        from collector.sources.reddit import load_subreddits
+        rules = _default_rules()
+        with patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("TIER_SUBREDDITS_CSV_URL", None)
+            subs = load_subreddits(rules)
+        assert len(subs) > 0
+        assert all("name" in s for s in subs)
+
+    def test_filter_rejects_should_i_use(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "OpenAI vs Anthropic: should I use Claude or ChatGPT for SaaS automation?", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "help_request"
+
+    def test_filter_rejects_alternatives_to(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "Best alternatives to ChatGPT for AI-powered SaaS development tools", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "help_request"
+
+    def test_filter_rejects_my_startup(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "How I used AI agents to scale my startup's SaaS automation pipeline", "url": "", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "self_promotion"
+
+    def test_filter_rejects_blocked_domain(self):
+        from collector.sources.reddit import _filter_item
+        keywords = _default_keywords()
+        rules = _default_rules().get("reddit", {})
+        item = {"title": "New AI tool for SaaS automation launches today", "url": "https://producthunt.com/posts/test", "content_html": ""}
+        assert _filter_item(item, keywords, rules) == "blocked_domain"
+
+    def test_canonical_url_old_reddit(self):
+        from collector.common import canonicalize_url
+        url = "https://old.reddit.com/r/artificial/comments/abc123/test/"
+        canonical = canonicalize_url(url)
+        assert "old.reddit.com" not in canonical
+        assert "www.reddit.com" in canonical
+
+
+class TestRedditIntegration:
+    """Test Reddit integration in main.py."""
+
+    def test_main_imports_reddit(self):
+        from collector.sources import reddit
+        assert hasattr(reddit, "collect")
+        assert hasattr(reddit, "load_subreddits")
+
+    def test_reddit_in_rules_yaml(self):
+        rules = _default_rules()
+        assert "reddit" in rules
+        assert "subreddits" in rules["reddit"]
+        assert len(rules["reddit"]["subreddits"]) > 0
+
+    def test_reddit_patterns_in_keywords(self):
+        keywords = _default_keywords()
+        assert "reddit_help_patterns" in keywords
+        assert "reddit_selfpromo_patterns" in keywords
+        assert "reddit_drama_patterns" in keywords
+        assert len(keywords["reddit_help_patterns"]) > 0
+
+
 if __name__ == "__main__":
     import pytest
     pytest.main([__file__, "-v"])

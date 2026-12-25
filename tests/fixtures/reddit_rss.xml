@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>top scoring links : artificial</title>
+  <entry>
+    <author><name>/u/AIResearcher</name></author>
+    <title>OpenAI releases new API features for enterprise automation workflows</title>
+    <link href="https://www.reddit.com/r/artificial/comments/abc123/openai_releases_new_api_features/" />
+    <updated>2026-12-24T12:00:00+00:00</updated>
+    <content type="html">&lt;p&gt;OpenAI just announced a new suite of enterprise API features including better tool use, structured outputs, and workflow automation. This could change how SaaS companies integrate AI.&lt;/p&gt;</content>
+    <category term="artificial" label="r/artificial" />
+  </entry>
+  <entry>
+    <author><name>/u/MLEngineer</name></author>
+    <title>Which LLM should I use for my startup?</title>
+    <link href="https://www.reddit.com/r/artificial/comments/def456/which_llm/" />
+    <updated>2026-12-24T11:00:00+00:00</updated>
+    <content type="html">&lt;p&gt;Looking for recommendations on which LLM API to use.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>/u/SpamBot</name></author>
+    <title>crypto airdrop for AI tokens FREE</title>
+    <link href="https://www.reddit.com/r/artificial/comments/ghi789/crypto_airdrop/" />
+    <updated>2026-12-24T10:00:00+00:00</updated>
+    <content type="html">&lt;p&gt;Get free crypto tokens!&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>/u/IndieDev</name></author>
+    <title>I built an AI SaaS tool for document automation</title>
+    <link href="https://www.reddit.com/r/artificial/comments/jkl012/i_built_ai_tool/" />
+    <updated>2026-12-24T09:00:00+00:00</updated>
+    <content type="html">&lt;p&gt;Check out my new tool for automating documents with AI.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>/u/TechJournalist</name></author>
+    <title>Anthropic launches new Claude developer platform with improved API tooling</title>
+    <link href="https://www.reddit.com/r/artificial/comments/mno345/anthropic_launches_platform/" />
+    <updated>2026-12-24T08:00:00+00:00</updated>
+    <content type="html">&lt;p&gt;Anthropic has launched a new developer platform with improvements to their API, including better tool use and enterprise features.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>/u/RantUser</name></author>
+    <title>AI companies are the worst scam of this decade</title>
+    <link href="https://www.reddit.com/r/artificial/comments/pqr678/worst_scam/" />
+    <updated>2026-12-24T07:00:00+00:00</updated>
+    <content type="html">&lt;p&gt;Just a rant about how AI companies over-promise.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>/u/ShortTitle</name></author>
+    <title>AI is cool</title>
+    <link href="https://www.reddit.com/r/artificial/comments/stu901/ai_cool/" />
+    <updated>2026-12-24T06:00:00+00:00</updated>
+    <content type="html">&lt;p&gt;Short post.&lt;/p&gt;</content>
+  </entry>
+</feed>

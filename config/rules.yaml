@@ -51,6 +51,18 @@ devto:
   tier: "B"
   primary_metric: "reactions"
 
+reddit:
+  subreddits:
+    - "artificial"
+    - "MachineLearning"
+    - "singularity"
+    - "LocalLLaMA"
+    - "ChatGPT"
+    - "ClaudeAI"
+    - "SaaS"
+  tier: "B"
+  primary_metric: "feed_rank"
+
 window_days:
   default: 14
   youtube: 30

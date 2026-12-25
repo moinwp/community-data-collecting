@@ -7,7 +7,7 @@ from datetime import datetime, timezone, timedelta
 
 from collector.common import load_keywords, load_rules
 from collector.tiers import load_tier_a_people, load_tier_a_youtube
-from collector.sources import hackernews, youtube, bluesky, devto
+from collector.sources import hackernews, youtube, bluesky, devto, reddit
 
 logging.basicConfig(
     level=logging.INFO,
@@ -85,6 +85,20 @@ def run():
     except Exception as e:
         logger.error("Dev.to source failed completely: %s", e)
         source_reports["devto"] = {"fetched": 0, "kept": 0, "rejected": {}, "errors": [str(e)]}
+
+    # Reddit
+    try:
+        logger.info("Collecting Reddit...")
+        reddit_subs = reddit.load_subreddits(rules)
+        rd_posts, rd_report = reddit.collect(rules, keywords, reddit_subs)
+        all_posts.extend(rd_posts)
+        source_reports["reddit"] = rd_report
+        if not rd_report.get("errors") or rd_report["kept"] > 0:
+            any_succeeded = True
+        logger.info("Reddit: %d kept / %d fetched", rd_report["kept"], rd_report["fetched"])
+    except Exception as e:
+        logger.error("Reddit source failed completely: %s", e)
+        source_reports["reddit"] = {"fetched": 0, "kept": 0, "rejected": {}, "errors": [str(e)]}
 
     # Deduplicate by uid
     seen = set()
