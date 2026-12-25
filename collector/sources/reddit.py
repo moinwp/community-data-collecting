@@ -77,7 +77,7 @@ def _fetch_rss(subreddit):
     url = f"https://www.reddit.com/r/{subreddit}/top/.rss?t=day"
     resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=15)
 
-    if resp.status_code in (403, 429):
+    if resp.status_code in (403, 404, 429):
         raise _RedditBlocked(resp.status_code)
     resp.raise_for_status()
 

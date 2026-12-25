@@ -1169,6 +1169,19 @@ class TestRedditRSS:
         assert posts == []
         assert "HTTP 403" in report["errors"][0]
 
+    def test_collect_handles_404(self):
+        from collector.sources.reddit import collect, _RedditBlocked
+
+        keywords = _default_keywords()
+        rules = _default_rules()
+
+        with patch("collector.sources.reddit._fetch_rss") as mock_fetch:
+            mock_fetch.side_effect = _RedditBlocked(404)
+            posts, report = collect(rules, keywords, [{"name": "artificial"}])
+
+        assert posts == []
+        assert "HTTP 404" in report["errors"][0]
+
     def test_collect_handles_429(self):
         from collector.sources.reddit import collect, _RedditBlocked
 
