@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T05:54:33.153608Z",
-  "run_id": "gh-51905639963",
+  "generated_at": "2026-12-26T17:41:28.632324Z",
+  "run_id": "gh-51984097711",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 12,
-    "hackernews": 7,
+    "youtube": 11,
+    "hackernews": 5,
     "bluesky": 4,
     "devto": 9
   },
@@ -28,11 +28,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T12:01:45Z",
       "engagement": {
-        "primary": 168988,
+        "primary": 169323,
         "comments": 142,
-        "likes": 4324,
+        "likes": 4323,
         "shares": null,
-        "views": 168988
+        "views": 169323
       },
       "language": "en",
       "matched_keywords": [
@@ -58,8 +58,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T19:17:45Z",
       "engagement": {
-        "primary": 1907,
-        "comments": 690,
+        "primary": 1990,
+        "comments": 713,
         "likes": null,
         "shares": null,
         "views": null
@@ -88,8 +88,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-25T16:21:01Z",
       "engagement": {
-        "primary": 58,
-        "comments": 41,
+        "primary": 59,
+        "comments": 43,
         "likes": null,
         "shares": null,
         "views": null
@@ -134,66 +134,6 @@
       }
     },
     {
-      "uid": "34c62299a331fcb89d2fd720e71c76c4960db146",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50983734",
-      "canonical_url": "https://news.ycombinator.com/item?id=50983734",
-      "linked_url": "https://x.com/hanoverr56/status/2134663585133412667",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "snippet": "",
-      "author_name": "g42gregory",
-      "author_handle": "g42gregory",
-      "author_url": "https://news.ycombinator.com/user?id=g42gregory",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-21T00:50:08Z",
-      "engagement": {
-        "primary": 588,
-        "comments": 280,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "Anthropic",
-        "developer"
-      ],
-      "extra": {
-        "story_type": "story"
-      }
-    },
-    {
-      "uid": "077e8f63764adfa0dcd9f85fb8777b872c932ed2",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50967147",
-      "canonical_url": "https://news.ycombinator.com/item?id=50967147",
-      "linked_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "snippet": "",
-      "author_name": "preethamrangu",
-      "author_handle": "preethamrangu",
-      "author_url": "https://news.ycombinator.com/user?id=preethamrangu",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-19T16:58:16Z",
-      "engagement": {
-        "primary": 117,
-        "comments": 34,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "agent",
-        "tool"
-      ],
-      "extra": {
-        "story_type": "story"
-      }
-    },
-    {
       "uid": "2e90cf3f5ee4e45c8ad2457db81e4dd871145e93",
       "platform": "hackernews",
       "post_url": "https://news.ycombinator.com/item?id=51055600",
@@ -208,8 +148,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-26T00:25:10Z",
       "engagement": {
-        "primary": 92,
-        "comments": 86,
+        "primary": 111,
+        "comments": 113,
         "likes": null,
         "shares": null,
         "views": null
@@ -238,8 +178,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1409,
-        "comments": 560,
+        "primary": 1410,
+        "comments": 562,
         "likes": null,
         "shares": null,
         "views": null
@@ -267,11 +207,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 147226,
+        "primary": 147367,
         "comments": 396,
-        "likes": 2320,
+        "likes": 2322,
         "shares": null,
-        "views": 147226
+        "views": 147367
       },
       "language": "en",
       "matched_keywords": [
@@ -296,11 +236,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 404860,
-        "comments": 605,
-        "likes": 7503,
+        "primary": 404968,
+        "comments": 607,
+        "likes": 7505,
         "shares": null,
-        "views": 404860
+        "views": 404968
       },
       "language": "en",
       "matched_keywords": [
@@ -325,11 +265,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 343672,
+        "primary": 343906,
         "comments": 379,
-        "likes": 6249,
+        "likes": 6250,
         "shares": null,
-        "views": 343672
+        "views": 343906
       },
       "language": "en",
       "matched_keywords": [
@@ -337,35 +277,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/BsfkD3cw1fU/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "76bb9a7c79b819b73429d308f9d59d86aa03e923",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=shv234jzvXY",
-      "canonical_url": "https://www.youtube.com/watch?v=shv234jzvXY",
-      "linked_url": null,
-      "title": "AI News: We Got A Flood of New AI This Week!",
-      "snippet": "Discover More: Socials: Resources From Today's Video: Let’s work together!",
-      "author_name": "Matt Wolfe",
-      "author_handle": "@mreflow",
-      "author_url": "https://www.youtube.com/@mreflow",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-18T19:09:21Z",
-      "engagement": {
-        "primary": 163160,
-        "comments": 163,
-        "likes": 2452,
-        "shares": null,
-        "views": 163160
-      },
-      "language": "en",
-      "matched_keywords": [
-        "Retool"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/shv234jzvXY/mqdefault.jpg"
       }
     },
     {
@@ -383,11 +294,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 119864,
+        "primary": 120203,
         "comments": 226,
-        "likes": 1990,
+        "likes": 1991,
         "shares": null,
-        "views": 119864
+        "views": 120203
       },
       "language": "en",
       "matched_keywords": [
@@ -412,11 +323,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 60071,
+        "primary": 60251,
         "comments": 103,
-        "likes": 986,
+        "likes": 987,
         "shares": null,
-        "views": 60071
+        "views": 60251
       },
       "language": "en",
       "matched_keywords": [
@@ -442,11 +353,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 153701,
-        "comments": 114,
-        "likes": 2398,
+        "primary": 156343,
+        "comments": 125,
+        "likes": 2437,
         "shares": null,
-        "views": 153701
+        "views": 156343
       },
       "language": "en",
       "matched_keywords": [
@@ -472,11 +383,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 66422,
-        "comments": 73,
-        "likes": 1756,
+        "primary": 70727,
+        "comments": 82,
+        "likes": 1878,
         "shares": null,
-        "views": 66422
+        "views": 70727
       },
       "language": "en",
       "matched_keywords": [
@@ -502,11 +413,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 413522,
-        "comments": 900,
-        "likes": 6830,
+        "primary": 415817,
+        "comments": 903,
+        "likes": 6869,
         "shares": null,
-        "views": 413522
+        "views": 415817
       },
       "language": "en",
       "matched_keywords": [
@@ -531,11 +442,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 31205,
-        "comments": 126,
-        "likes": 498,
+        "primary": 32450,
+        "comments": 127,
+        "likes": 515,
         "shares": null,
-        "views": 31205
+        "views": 32450
       },
       "language": "en",
       "matched_keywords": [
@@ -560,11 +471,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 65866,
-        "comments": 79,
-        "likes": 1084,
+        "primary": 66018,
+        "comments": 80,
+        "likes": 1085,
         "shares": null,
-        "views": 65866
+        "views": 66018
       },
       "language": "en",
       "matched_keywords": [
@@ -617,9 +528,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T22:22:50.468Z",
       "engagement": {
-        "primary": 239,
+        "primary": 240,
         "comments": 23,
-        "likes": 239,
+        "likes": 240,
         "shares": 15,
         "views": null
       },
@@ -671,9 +582,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-25T15:51:10.031Z",
       "engagement": {
-        "primary": 62,
+        "primary": 65,
         "comments": 6,
-        "likes": 62,
+        "likes": 65,
         "shares": 6,
         "views": null
       },
@@ -699,7 +610,7 @@
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
         "primary": 145,
-        "comments": 307,
+        "comments": 361,
         "likes": 145,
         "shares": null,
         "views": null
@@ -753,9 +664,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
-        "primary": 73,
-        "comments": 20,
-        "likes": 73,
+        "primary": 74,
+        "comments": 21,
+        "likes": 74,
         "shares": null,
         "views": null
       },
@@ -780,9 +691,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 79,
-        "comments": 135,
-        "likes": 79,
+        "primary": 84,
+        "comments": 141,
+        "likes": 84,
         "shares": null,
         "views": null
       },
@@ -808,9 +719,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 91,
-        "comments": 55,
-        "likes": 91,
+        "primary": 95,
+        "comments": 59,
+        "likes": 95,
         "shares": null,
         "views": null
       },
@@ -837,7 +748,7 @@
       "posted_at": "2026-12-22T17:30:00Z",
       "engagement": {
         "primary": 44,
-        "comments": 47,
+        "comments": 48,
         "likes": 44,
         "shares": null,
         "views": null
@@ -865,7 +776,7 @@
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
         "primary": 75,
-        "comments": 119,
+        "comments": 131,
         "likes": 75,
         "shares": null,
         "views": null
