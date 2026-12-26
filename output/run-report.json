@@ -1,56 +1,56 @@
 {
-  "run_id": "gh-51905639963",
-  "started_at": "2026-12-26T05:54:03.757423Z",
-  "finished_at": "2026-12-26T05:54:33.153608Z",
-  "duration_seconds": 29.4,
-  "total_posts": 32,
+  "run_id": "gh-51984097711",
+  "started_at": "2026-12-26T17:40:51.329463Z",
+  "finished_at": "2026-12-26T17:41:28.632324Z",
+  "duration_seconds": 37.3,
+  "total_posts": 29,
   "sources": {
     "hackernews": {
-      "fetched": 500,
-      "kept": 7,
+      "fetched": 480,
+      "kept": 5,
       "rejected": {
-        "not_relevant": 69,
+        "not_relevant": 60,
         "banned_content": 3,
-        "low_comments": 13,
-        "low_points": 408
+        "low_comments": 10,
+        "low_points": 402
       },
       "errors": []
     },
     "youtube": {
       "fetched": 346,
-      "kept": 16,
+      "kept": 13,
       "rejected": {
-        "low_like_ratio": 81,
-        "too_short": 93,
+        "low_like_ratio": 80,
+        "too_short": 95,
         "low_views_tier_a": 7,
-        "not_relevant": 41,
+        "not_relevant": 43,
         "banned_content": 9,
-        "low_views_tier_c": 72,
-        "low_views_tier_b": 9,
-        "clickbait_title": 15
+        "low_views_tier_c": 81,
+        "low_views_tier_b": 7,
+        "clickbait_title": 8
       },
       "errors": [],
       "quota_used": 639
     },
     "bluesky": {
       "fetched": 199,
-      "kept": 13,
+      "kept": 14,
       "rejected": {
-        "too_old": 177,
+        "too_old": 176,
         "not_relevant": 9
       },
       "errors": []
     },
     "devto": {
-      "fetched": 224,
+      "fetched": 225,
       "kept": 9,
       "rejected": {
-        "not_relevant": 26,
+        "not_relevant": 24,
         "short_article": 6,
         "banned_content": 1,
-        "low_reactions": 128,
+        "low_reactions": 129,
         "low_comments": 2,
-        "missing_required_tag": 52
+        "missing_required_tag": 54
       },
       "errors": []
     },
@@ -59,7 +59,7 @@
       "kept": 0,
       "rejected": {},
       "errors": [
-        "Reddit returned HTTP 404, skipped"
+        "disabled"
       ]
     }
   },
