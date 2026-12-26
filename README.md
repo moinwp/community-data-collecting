@@ -2,8 +2,8 @@
 
 Collects public posts about AI SaaS from free APIs and writes `output/posts.json` for the WordPress plugin to import.
 
-**Sources:** Hacker News, YouTube, Bluesky, Dev.to  
-**Not sources:** X/Twitter, Reddit, LinkedIn (manual only in WordPress), Product Hunt (competitor — blocked)
+**Sources:** Hacker News, YouTube, Bluesky, Dev.to, Sheet Picks (editor-approved posts from any platform)  
+**Not auto-collected:** X/Twitter, Reddit, LinkedIn (added manually via Sheet Picks or Quick Add), Product Hunt (competitor — blocked)
 
 Runs on GitHub Actions every 12 hours. Zero cost.
 
@@ -44,6 +44,8 @@ Go to your repo's **Settings > Secrets and variables > Actions**.
 |------|----------|-------|
 | `TIER_PEOPLE_CSV_URL` | Optional (without it, everyone is Tier B/C) | Published CSV URL for the People tab |
 | `TIER_YOUTUBE_CSV_URL` | Optional (without it, no Tier A YouTube channels) | Published CSV URL for the YouTube tab |
+| `TIER_SUBREDDITS_CSV_URL` | Optional (Reddit is disabled; for future use) | Published CSV URL for the Subreddits tab |
+| `PULSE_APPROVED_CSV_URL` | Optional (without it, no editor picks) | Published CSV URL for the Approved Picks sheet (columns: id, platform, site_name, title, snippet, author_name, author_handle, author_url, post_url, posted_at, score, matched_tools, approved_at) |
 
 ### 4. Enable GitHub Actions
 
@@ -97,6 +99,8 @@ collector/
     youtube.py                  — YouTube (Data API v3)
     bluesky.py                  — Bluesky (AT Protocol)
     devto.py                    — Dev.to (public API)
+    reddit.py                   — Reddit RSS (disabled; blocked by Reddit)
+    sheet_picks.py              — Editor-approved picks from Google Sheet
 config/
   rules.yaml                   — all thresholds
   keywords.yaml                — keyword lists
@@ -112,7 +116,7 @@ tests/                          — test suite
 ## Important notes
 
 - This repo must be **public** so WordPress can read `posts.json` without a token
-- The collector never calls X/Twitter, Reddit, or LinkedIn APIs
+- The collector never calls X/Twitter, Reddit, or LinkedIn APIs (editor picks for those platforms come from the Approved Picks sheet)
 - Product Hunt is blocked everywhere (competitor)
 - If a source fails, the others still run
 - If all sources fail, the previous `posts.json` is kept untouched

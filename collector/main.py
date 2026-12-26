@@ -7,7 +7,7 @@ from datetime import datetime, timezone, timedelta
 
 from collector.common import load_keywords, load_rules
 from collector.tiers import load_tier_a_people, load_tier_a_youtube
-from collector.sources import hackernews, youtube, bluesky, devto, reddit
+from collector.sources import hackernews, youtube, bluesky, devto, reddit, sheet_picks
 
 logging.basicConfig(
     level=logging.INFO,
@@ -35,6 +35,19 @@ def run():
     all_posts = []
     source_reports = {}
     any_succeeded = False
+
+    # Sheet picks (collected first so they win URL dedup against other sources)
+    try:
+        logger.info("Collecting sheet_picks...")
+        sp_posts, sp_report = sheet_picks.collect(rules, keywords, tier_a_people, tier_a_youtube)
+        all_posts.extend(sp_posts)
+        source_reports["sheet_picks"] = sp_report
+        if sp_report["kept"] > 0:
+            any_succeeded = True
+        logger.info("Sheet picks: %d kept / %d fetched", sp_report["kept"], sp_report["fetched"])
+    except Exception as e:
+        logger.error("Sheet picks source failed completely: %s", e)
+        source_reports["sheet_picks"] = {"fetched": 0, "kept": 0, "rejected": {}, "errors": [str(e)]}
 
     # Hacker News
     try:
@@ -192,6 +205,9 @@ def _apply_window(posts, default_days, youtube_days):
     now = datetime.now(timezone.utc)
     result = []
     for post in posts:
+        if post.get("extra", {}).get("editor_pick"):
+            result.append(post)
+            continue
         days = youtube_days if post["platform"] == "youtube" else default_days
         cutoff = now - timedelta(days=days)
 

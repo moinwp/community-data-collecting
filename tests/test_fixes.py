@@ -4,6 +4,8 @@ import sys
 import time
 from unittest.mock import patch, MagicMock
 
+import requests
+
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 FIXTURES = os.path.join(os.path.dirname(__file__), "fixtures")
@@ -1268,6 +1270,202 @@ class TestRedditIntegration:
         assert "reddit_selfpromo_patterns" in keywords
         assert "reddit_drama_patterns" in keywords
         assert len(keywords["reddit_help_patterns"]) > 0
+
+
+class TestSheetPicks:
+    """Tests for the sheet_picks source."""
+
+    def _fixture_csv(self):
+        with open(os.path.join(FIXTURES, "sheet_picks.csv")) as f:
+            return f.read()
+
+    def test_missing_variable_skips_quietly(self):
+        from collector.sources.sheet_picks import collect
+        keywords = _default_keywords()
+        rules = _default_rules()
+        with patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("PULSE_APPROVED_CSV_URL", None)
+            posts, report = collect(rules, keywords)
+        assert posts == []
+        assert "not configured" in report["errors"][0]
+
+    def test_bad_csv_fetch_skips_quietly(self):
+        from collector.sources.sheet_picks import collect
+        keywords = _default_keywords()
+        rules = _default_rules()
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/bad"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_get.side_effect = requests.exceptions.ConnectionError("fail")
+                posts, report = collect(rules, keywords)
+        assert posts == []
+        assert "fetch failed" in report["errors"][0]
+
+    def test_old_approvals_skipped(self):
+        from collector.sources.sheet_picks import collect
+        csv_text = self._fixture_csv()
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/csv"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_resp = MagicMock()
+                mock_resp.status_code = 200
+                mock_resp.text = csv_text
+                mock_resp.raise_for_status = MagicMock()
+                mock_get.return_value = mock_resp
+                posts, report = collect(rules=_default_rules(), keywords=_default_keywords())
+        titles = [p["title"] for p in posts]
+        assert "Old approved post from last month" not in titles
+        assert report["rejected"].get("old_approval", 0) >= 1
+
+    def test_missing_url_and_title_skipped(self):
+        from collector.sources.sheet_picks import collect
+        csv_text = self._fixture_csv()
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/csv"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_resp = MagicMock()
+                mock_resp.status_code = 200
+                mock_resp.text = csv_text
+                mock_resp.raise_for_status = MagicMock()
+                mock_get.return_value = mock_resp
+                posts, report = collect(rules=_default_rules(), keywords=_default_keywords())
+        assert report["rejected"].get("no_title", 0) >= 1
+        assert report["rejected"].get("no_url", 0) >= 1
+
+    def test_blocked_domain_filtered(self):
+        from collector.sources.sheet_picks import collect
+        csv_text = self._fixture_csv()
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/csv"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_resp = MagicMock()
+                mock_resp.status_code = 200
+                mock_resp.text = csv_text
+                mock_resp.raise_for_status = MagicMock()
+                mock_get.return_value = mock_resp
+                posts, report = collect(rules=_default_rules(), keywords=_default_keywords())
+        urls = [p["post_url"] for p in posts]
+        assert not any("producthunt.com" in u for u in urls)
+        assert report["rejected"].get("blocked_domain", 0) >= 1
+
+    def test_web_post_has_site_name(self):
+        from collector.sources.sheet_picks import collect
+        csv_text = self._fixture_csv()
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/csv"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_resp = MagicMock()
+                mock_resp.status_code = 200
+                mock_resp.text = csv_text
+                mock_resp.raise_for_status = MagicMock()
+                mock_get.return_value = mock_resp
+                posts, report = collect(rules=_default_rules(), keywords=_default_keywords())
+        web_posts = [p for p in posts if p["platform"] == "web"]
+        assert len(web_posts) >= 1
+        verge = [p for p in web_posts if "Copilot" in p["title"]]
+        assert len(verge) == 1
+        assert verge[0]["extra"]["site_name"] == "The Verge"
+
+    def test_editor_pick_fields(self):
+        from collector.sources.sheet_picks import collect
+        csv_text = self._fixture_csv()
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/csv"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_resp = MagicMock()
+                mock_resp.status_code = 200
+                mock_resp.text = csv_text
+                mock_resp.raise_for_status = MagicMock()
+                mock_get.return_value = mock_resp
+                posts, report = collect(rules=_default_rules(), keywords=_default_keywords())
+        for post in posts:
+            assert post["extra"]["editor_pick"] is True
+            assert post["extra"]["engagement_percentile"] == 0.8
+            assert "inbox_id" in post["extra"]
+            assert post["engagement"]["primary"] is None
+            assert post["engagement"]["likes"] is None
+
+    def test_matched_tools_split(self):
+        from collector.sources.sheet_picks import collect
+        csv_text = self._fixture_csv()
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/csv"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_resp = MagicMock()
+                mock_resp.status_code = 200
+                mock_resp.text = csv_text
+                mock_resp.raise_for_status = MagicMock()
+                mock_get.return_value = mock_resp
+                posts, report = collect(rules=_default_rules(), keywords=_default_keywords())
+        claude_post = [p for p in posts if "Claude Code" in p["title"]]
+        assert len(claude_post) == 1
+        assert claude_post[0]["extra"]["matched_tools"] == ["claude code", "claude"]
+
+    def test_duplicate_url_sheet_picks_wins(self):
+        from collector.common import make_post, canonicalize_url
+        from collector.sources.sheet_picks import collect as sp_collect
+
+        csv_text = self._fixture_csv()
+        dup_url = "https://www.reddit.com/r/ClaudeAI/comments/abc123/claude_code_multi_file/"
+        canonical = canonicalize_url(dup_url)
+
+        hn_post = make_post(
+            platform="hackernews",
+            post_url=dup_url,
+            canonical_url=canonical,
+            title="Claude Code update",
+            snippet="",
+            author_name="hn_user",
+            author_handle="",
+            author_url="",
+            author_tier="B",
+            author_kind="person",
+            posted_at="2026-12-20T10:00:00Z",
+            engagement={"primary": 100, "comments": 50, "likes": None, "shares": None, "views": None},
+        )
+
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/csv"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_resp = MagicMock()
+                mock_resp.status_code = 200
+                mock_resp.text = csv_text
+                mock_resp.raise_for_status = MagicMock()
+                mock_get.return_value = mock_resp
+                sp_posts, _ = sp_collect(rules=_default_rules(), keywords=_default_keywords())
+
+        all_posts = sp_posts + [hn_post]
+        seen = set()
+        unique = []
+        for p in all_posts:
+            if p["uid"] not in seen:
+                seen.add(p["uid"])
+                unique.append(p)
+
+        matches = [p for p in unique if p["canonical_url"] == canonical]
+        assert len(matches) == 1
+        assert matches[0]["extra"].get("editor_pick") is True
+
+    def test_platform_passthrough(self):
+        from collector.sources.sheet_picks import collect
+        csv_text = self._fixture_csv()
+        with patch.dict(os.environ, {"PULSE_APPROVED_CSV_URL": "https://example.com/csv"}):
+            with patch("collector.sources.sheet_picks.requests.get") as mock_get:
+                mock_resp = MagicMock()
+                mock_resp.status_code = 200
+                mock_resp.text = csv_text
+                mock_resp.raise_for_status = MagicMock()
+                mock_get.return_value = mock_resp
+                posts, _ = collect(rules=_default_rules(), keywords=_default_keywords())
+        platforms = {p["platform"] for p in posts}
+        assert "reddit" in platforms
+        assert "x" in platforms
+        assert "web" in platforms
+        assert "linkedin" in platforms
+
+    def test_no_engagement_thresholds(self):
+        from collector.sources.sheet_picks import _filter_row
+        keywords = _default_keywords()
+        from datetime import datetime, timezone
+        cutoff = datetime(2026, 12, 1, tzinfo=timezone.utc)
+        row = {
+            "post_url": "https://example.com/post",
+            "title": "Some post with zero engagement",
+            "approved_at": "2026-12-24T10:00:00Z",
+        }
+        assert _filter_row(row, keywords, cutoff) is None
 
 
 if __name__ == "__main__":
