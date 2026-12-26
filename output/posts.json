@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:27:51.671071Z",
-  "run_id": "gh-51836376074",
+  "generated_at": "2026-12-26T05:54:33.153608Z",
+  "run_id": "gh-51905639963",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 14,
-    "hackernews": 5,
+    "youtube": 12,
+    "hackernews": 7,
     "bluesky": 4,
     "devto": 9
   },
@@ -28,11 +28,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T12:01:45Z",
       "engagement": {
-        "primary": 167918,
+        "primary": 168988,
         "comments": 142,
-        "likes": 4325,
+        "likes": 4324,
         "shares": null,
-        "views": 167918
+        "views": 168988
       },
       "language": "en",
       "matched_keywords": [
@@ -41,36 +41,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/AQVaWrU4jwE/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "e2833721fd84b4a9060e649acd94107aa937f53d",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=irUeDzK2L3s",
-      "canonical_url": "https://www.youtube.com/watch?v=irUeDzK2L3s",
-      "linked_url": null,
-      "title": "Turn Product Photos into AI Marketing Videos for Shopify | Dreamina AI & HappyWan Tutorial",
-      "snippet": "Transform ordinary product photos into professional marketing videos for Shopify without expensive studio shoots or complicated production workflows.",
-      "author_name": "Mevesa",
-      "author_handle": "",
-      "author_url": "",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-23T16:38:43Z",
-      "engagement": {
-        "primary": 185849,
-        "comments": 182,
-        "likes": 4221,
-        "shares": null,
-        "views": 185849
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "tool"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/irUeDzK2L3s/mqdefault.jpg"
       }
     },
     {
@@ -88,8 +58,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T19:17:45Z",
       "engagement": {
-        "primary": 1873,
-        "comments": 659,
+        "primary": 1907,
+        "comments": 690,
         "likes": null,
         "shares": null,
         "views": null
@@ -98,6 +68,36 @@
       "matched_keywords": [
         "AI",
         "open-source"
+      ],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "5c39e6a6a8422310db2801092105753febaaf2f4",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=51050975",
+      "canonical_url": "https://news.ycombinator.com/item?id=51050975",
+      "linked_url": "https://jairajdevadiga.com/ai-is-an-anti-tool",
+      "title": "AI Is an Anti-Tool",
+      "snippet": "",
+      "author_name": "HotGarbage",
+      "author_handle": "HotGarbage",
+      "author_url": "https://news.ycombinator.com/user?id=HotGarbage",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-25T16:21:01Z",
+      "engagement": {
+        "primary": 58,
+        "comments": 41,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "tool"
       ],
       "extra": {
         "story_type": "story"
@@ -194,6 +194,36 @@
       }
     },
     {
+      "uid": "2e90cf3f5ee4e45c8ad2457db81e4dd871145e93",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=51055600",
+      "canonical_url": "https://news.ycombinator.com/item?id=51055600",
+      "linked_url": "https://ytimesy.com/blog/bash-only",
+      "title": "Bash is the only tool a coding agent needs",
+      "snippet": "",
+      "author_name": "hkpatel",
+      "author_handle": "hkpatel",
+      "author_url": "https://news.ycombinator.com/user?id=hkpatel",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-26T00:25:10Z",
+      "engagement": {
+        "primary": 92,
+        "comments": 86,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "agent",
+        "tool"
+      ],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
       "uid": "4df21df891e249af11148ee62adc858667c2a969",
       "platform": "hackernews",
       "post_url": "https://news.ycombinator.com/item?id=51002896",
@@ -209,7 +239,7 @@
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
         "primary": 1409,
-        "comments": 559,
+        "comments": 560,
         "likes": null,
         "shares": null,
         "views": null
@@ -237,11 +267,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 147132,
+        "primary": 147226,
         "comments": 396,
         "likes": 2320,
         "shares": null,
-        "views": 147132
+        "views": 147226
       },
       "language": "en",
       "matched_keywords": [
@@ -266,11 +296,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 404725,
+        "primary": 404860,
         "comments": 605,
         "likes": 7503,
         "shares": null,
-        "views": 404725
+        "views": 404860
       },
       "language": "en",
       "matched_keywords": [
@@ -295,11 +325,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 343471,
+        "primary": 343672,
         "comments": 379,
-        "likes": 6246,
+        "likes": 6249,
         "shares": null,
-        "views": 343471
+        "views": 343672
       },
       "language": "en",
       "matched_keywords": [
@@ -324,11 +354,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T19:09:21Z",
       "engagement": {
-        "primary": 162342,
-        "comments": 162,
-        "likes": 2441,
+        "primary": 163160,
+        "comments": 163,
+        "likes": 2452,
         "shares": null,
-        "views": 162342
+        "views": 163160
       },
       "language": "en",
       "matched_keywords": [
@@ -353,11 +383,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 119515,
+        "primary": 119864,
         "comments": 226,
-        "likes": 1983,
+        "likes": 1990,
         "shares": null,
-        "views": 119515
+        "views": 119864
       },
       "language": "en",
       "matched_keywords": [
@@ -365,35 +395,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/LMPo_oh-T1U/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "5491f0f0bd3b1f2b8676ddc6e691d723c829b954",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
-      "canonical_url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
-      "linked_url": null,
-      "title": "What the Hell Is Anthropic Doing?",
-      "snippet": "My Links 🔗",
-      "author_name": "Matthew Berman",
-      "author_handle": "@matthew_berman",
-      "author_url": "https://www.youtube.com/@matthew_berman",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-22T19:24:21Z",
-      "engagement": {
-        "primary": 291075,
-        "comments": 2527,
-        "likes": 8885,
-        "shares": null,
-        "views": 291075
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/eDYEtCdAZlA/mqdefault.jpg"
       }
     },
     {
@@ -411,11 +412,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 59971,
+        "primary": 60071,
         "comments": 103,
-        "likes": 985,
+        "likes": 986,
         "shares": null,
-        "views": 59971
+        "views": 60071
       },
       "language": "en",
       "matched_keywords": [
@@ -441,11 +442,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 150797,
+        "primary": 153701,
         "comments": 114,
-        "likes": 2357,
+        "likes": 2398,
         "shares": null,
-        "views": 150797
+        "views": 153701
       },
       "language": "en",
       "matched_keywords": [
@@ -471,11 +472,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 62100,
-        "comments": 68,
-        "likes": 1655,
+        "primary": 66422,
+        "comments": 73,
+        "likes": 1756,
         "shares": null,
-        "views": 62100
+        "views": 66422
       },
       "language": "en",
       "matched_keywords": [
@@ -501,11 +502,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 411181,
-        "comments": 898,
-        "likes": 6799,
+        "primary": 413522,
+        "comments": 900,
+        "likes": 6830,
         "shares": null,
-        "views": 411181
+        "views": 413522
       },
       "language": "en",
       "matched_keywords": [
@@ -530,11 +531,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 29862,
-        "comments": 124,
-        "likes": 488,
+        "primary": 31205,
+        "comments": 126,
+        "likes": 498,
         "shares": null,
-        "views": 29862
+        "views": 31205
       },
       "language": "en",
       "matched_keywords": [
@@ -559,11 +560,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 65746,
+        "primary": 65866,
         "comments": 79,
         "likes": 1084,
         "shares": null,
-        "views": 65746
+        "views": 65866
       },
       "language": "en",
       "matched_keywords": [
@@ -670,10 +671,10 @@
       "author_kind": "person",
       "posted_at": "2026-12-25T15:51:10.031Z",
       "engagement": {
-        "primary": 44,
-        "comments": 5,
-        "likes": 44,
-        "shares": 4,
+        "primary": 62,
+        "comments": 6,
+        "likes": 62,
+        "shares": 6,
         "views": null
       },
       "language": "en",
@@ -698,7 +699,7 @@
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
         "primary": 145,
-        "comments": 306,
+        "comments": 307,
         "likes": 145,
         "shares": null,
         "views": null
@@ -726,7 +727,7 @@
       "posted_at": "2026-12-20T00:19:07Z",
       "engagement": {
         "primary": 67,
-        "comments": 113,
+        "comments": 114,
         "likes": 67,
         "shares": null,
         "views": null
@@ -752,9 +753,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
-        "primary": 72,
-        "comments": 18,
-        "likes": 72,
+        "primary": 73,
+        "comments": 20,
+        "likes": 73,
         "shares": null,
         "views": null
       },
@@ -779,9 +780,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 78,
-        "comments": 129,
-        "likes": 78,
+        "primary": 79,
+        "comments": 135,
+        "likes": 79,
         "shares": null,
         "views": null
       },
@@ -807,9 +808,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 90,
+        "primary": 91,
         "comments": 55,
-        "likes": 90,
+        "likes": 91,
         "shares": null,
         "views": null
       },
@@ -835,9 +836,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T17:30:00Z",
       "engagement": {
-        "primary": 43,
+        "primary": 44,
         "comments": 47,
-        "likes": 43,
+        "likes": 44,
         "shares": null,
         "views": null
       },

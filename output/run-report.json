@@ -1,33 +1,33 @@
 {
-  "run_id": "gh-51836376074",
-  "started_at": "2026-12-25T19:27:23.577586Z",
-  "finished_at": "2026-12-25T19:27:51.671071Z",
-  "duration_seconds": 28.1,
+  "run_id": "gh-51905639963",
+  "started_at": "2026-12-26T05:54:03.757423Z",
+  "finished_at": "2026-12-26T05:54:33.153608Z",
+  "duration_seconds": 29.4,
   "total_posts": 32,
   "sources": {
     "hackernews": {
-      "fetched": 505,
-      "kept": 5,
+      "fetched": 500,
+      "kept": 7,
       "rejected": {
-        "not_relevant": 74,
+        "not_relevant": 69,
         "banned_content": 3,
-        "low_comments": 11,
-        "low_points": 412
+        "low_comments": 13,
+        "low_points": 408
       },
       "errors": []
     },
     "youtube": {
       "fetched": 346,
-      "kept": 18,
+      "kept": 16,
       "rejected": {
-        "low_like_ratio": 78,
-        "too_short": 92,
+        "low_like_ratio": 81,
+        "too_short": 93,
         "low_views_tier_a": 7,
-        "not_relevant": 36,
-        "banned_content": 8,
-        "low_views_tier_c": 77,
-        "clickbait_title": 12,
-        "low_views_tier_b": 13
+        "not_relevant": 41,
+        "banned_content": 9,
+        "low_views_tier_c": 72,
+        "low_views_tier_b": 9,
+        "clickbait_title": 15
       },
       "errors": [],
       "quota_used": 639
@@ -36,19 +36,19 @@
       "fetched": 199,
       "kept": 13,
       "rejected": {
-        "too_old": 175,
-        "not_relevant": 11
+        "too_old": 177,
+        "not_relevant": 9
       },
       "errors": []
     },
     "devto": {
-      "fetched": 220,
+      "fetched": 224,
       "kept": 9,
       "rejected": {
-        "not_relevant": 25,
+        "not_relevant": 26,
         "short_article": 6,
         "banned_content": 1,
-        "low_reactions": 125,
+        "low_reactions": 128,
         "low_comments": 2,
         "missing_required_tag": 52
       },
@@ -59,8 +59,7 @@
       "kept": 0,
       "rejected": {},
       "errors": [
-        "r/artificial: 404 Client Error: Not Found for url: https://www.reddit.com/r/artificial/top/.rss?t=day",
-        "Reddit returned HTTP 429, skipped"
+        "Reddit returned HTTP 404, skipped"
       ]
     }
   },
