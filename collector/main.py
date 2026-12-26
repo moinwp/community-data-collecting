@@ -87,18 +87,22 @@ def run():
         source_reports["devto"] = {"fetched": 0, "kept": 0, "rejected": {}, "errors": [str(e)]}
 
     # Reddit
-    try:
-        logger.info("Collecting Reddit...")
-        reddit_subs = reddit.load_subreddits(rules)
-        rd_posts, rd_report = reddit.collect(rules, keywords, reddit_subs)
-        all_posts.extend(rd_posts)
-        source_reports["reddit"] = rd_report
-        if not rd_report.get("errors") or rd_report["kept"] > 0:
-            any_succeeded = True
-        logger.info("Reddit: %d kept / %d fetched", rd_report["kept"], rd_report["fetched"])
-    except Exception as e:
-        logger.error("Reddit source failed completely: %s", e)
-        source_reports["reddit"] = {"fetched": 0, "kept": 0, "rejected": {}, "errors": [str(e)]}
+    if rules.get("reddit", {}).get("enabled", True):
+        try:
+            logger.info("Collecting Reddit...")
+            reddit_subs = reddit.load_subreddits(rules)
+            rd_posts, rd_report = reddit.collect(rules, keywords, reddit_subs)
+            all_posts.extend(rd_posts)
+            source_reports["reddit"] = rd_report
+            if not rd_report.get("errors") or rd_report["kept"] > 0:
+                any_succeeded = True
+            logger.info("Reddit: %d kept / %d fetched", rd_report["kept"], rd_report["fetched"])
+        except Exception as e:
+            logger.error("Reddit source failed completely: %s", e)
+            source_reports["reddit"] = {"fetched": 0, "kept": 0, "rejected": {}, "errors": [str(e)]}
+    else:
+        logger.info("Reddit source disabled in rules.yaml, skipping")
+        source_reports["reddit"] = {"fetched": 0, "kept": 0, "rejected": {}, "errors": ["disabled"]}
 
     # Deduplicate by uid
     seen = set()

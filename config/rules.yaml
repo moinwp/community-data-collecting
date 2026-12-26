@@ -52,6 +52,7 @@ devto:
   primary_metric: "reactions"
 
 reddit:
+  enabled: false
   subreddits:
     - "artificial"
     - "MachineLearning"
