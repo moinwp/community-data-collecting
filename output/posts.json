@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T17:41:28.632324Z",
-  "run_id": "gh-51984097711",
+  "generated_at": "2026-12-27T05:46:14.113056Z",
+  "run_id": "gh-52064568342",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
     "youtube": 11,
-    "hackernews": 5,
+    "hackernews": 6,
     "bluesky": 4,
     "devto": 9
   },
@@ -28,11 +28,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T12:01:45Z",
       "engagement": {
-        "primary": 169323,
+        "primary": 169585,
         "comments": 142,
-        "likes": 4323,
+        "likes": 4321,
         "shares": null,
-        "views": 169323
+        "views": 169585
       },
       "language": "en",
       "matched_keywords": [
@@ -58,8 +58,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T19:17:45Z",
       "engagement": {
-        "primary": 1990,
-        "comments": 713,
+        "primary": 1999,
+        "comments": 731,
         "likes": null,
         "shares": null,
         "views": null
@@ -88,8 +88,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-25T16:21:01Z",
       "engagement": {
-        "primary": 59,
-        "comments": 43,
+        "primary": 60,
+        "comments": 45,
         "likes": null,
         "shares": null,
         "views": null
@@ -118,7 +118,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:52:37Z",
       "engagement": {
-        "primary": 944,
+        "primary": 945,
         "comments": 269,
         "likes": null,
         "shares": null,
@@ -128,6 +128,36 @@
       "matched_keywords": [
         "LLM",
         "open-source"
+      ],
+      "extra": {
+        "story_type": "story"
+      }
+    },
+    {
+      "uid": "34c62299a331fcb89d2fd720e71c76c4960db146",
+      "platform": "hackernews",
+      "post_url": "https://news.ycombinator.com/item?id=50983734",
+      "canonical_url": "https://news.ycombinator.com/item?id=50983734",
+      "linked_url": "https://x.com/hanoverr56/status/2134663585133412667",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "snippet": "",
+      "author_name": "g42gregory",
+      "author_handle": "g42gregory",
+      "author_url": "https://news.ycombinator.com/user?id=g42gregory",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-21T00:50:08Z",
+      "engagement": {
+        "primary": 588,
+        "comments": 280,
+        "likes": null,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Anthropic",
+        "developer"
       ],
       "extra": {
         "story_type": "story"
@@ -148,8 +178,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-26T00:25:10Z",
       "engagement": {
-        "primary": 111,
-        "comments": 113,
+        "primary": 114,
+        "comments": 116,
         "likes": null,
         "shares": null,
         "views": null
@@ -178,7 +208,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1410,
+        "primary": 1412,
         "comments": 562,
         "likes": null,
         "shares": null,
@@ -207,11 +237,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 147367,
+        "primary": 147526,
         "comments": 396,
-        "likes": 2322,
+        "likes": 2324,
         "shares": null,
-        "views": 147367
+        "views": 147526
       },
       "language": "en",
       "matched_keywords": [
@@ -236,11 +266,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 404968,
+        "primary": 405124,
         "comments": 607,
-        "likes": 7505,
+        "likes": 7507,
         "shares": null,
-        "views": 404968
+        "views": 405124
       },
       "language": "en",
       "matched_keywords": [
@@ -265,11 +295,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 343906,
+        "primary": 344229,
         "comments": 379,
-        "likes": 6250,
+        "likes": 6253,
         "shares": null,
-        "views": 343906
+        "views": 344229
       },
       "language": "en",
       "matched_keywords": [
@@ -294,11 +324,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 120203,
+        "primary": 120845,
         "comments": 226,
-        "likes": 1991,
+        "likes": 1993,
         "shares": null,
-        "views": 120203
+        "views": 120845
       },
       "language": "en",
       "matched_keywords": [
@@ -323,11 +353,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 60251,
+        "primary": 60537,
         "comments": 103,
-        "likes": 987,
+        "likes": 988,
         "shares": null,
-        "views": 60251
+        "views": 60537
       },
       "language": "en",
       "matched_keywords": [
@@ -353,11 +383,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 156343,
-        "comments": 125,
-        "likes": 2437,
+        "primary": 159447,
+        "comments": 129,
+        "likes": 2477,
         "shares": null,
-        "views": 156343
+        "views": 159447
       },
       "language": "en",
       "matched_keywords": [
@@ -383,11 +413,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 70727,
-        "comments": 82,
-        "likes": 1878,
+        "primary": 74982,
+        "comments": 84,
+        "likes": 1997,
         "shares": null,
-        "views": 70727
+        "views": 74982
       },
       "language": "en",
       "matched_keywords": [
@@ -413,11 +443,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 415817,
+        "primary": 418045,
         "comments": 903,
-        "likes": 6869,
+        "likes": 6903,
         "shares": null,
-        "views": 415817
+        "views": 418045
       },
       "language": "en",
       "matched_keywords": [
@@ -442,11 +472,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 32450,
-        "comments": 127,
-        "likes": 515,
+        "primary": 33585,
+        "comments": 131,
+        "likes": 527,
         "shares": null,
-        "views": 32450
+        "views": 33585
       },
       "language": "en",
       "matched_keywords": [
@@ -471,11 +501,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 66018,
+        "primary": 66100,
         "comments": 80,
-        "likes": 1085,
+        "likes": 1088,
         "shares": null,
-        "views": 66018
+        "views": 66100
       },
       "language": "en",
       "matched_keywords": [
@@ -582,10 +612,10 @@
       "author_kind": "person",
       "posted_at": "2026-12-25T15:51:10.031Z",
       "engagement": {
-        "primary": 65,
-        "comments": 6,
-        "likes": 65,
-        "shares": 6,
+        "primary": 66,
+        "comments": 8,
+        "likes": 66,
+        "shares": 7,
         "views": null
       },
       "language": "en",
@@ -610,7 +640,7 @@
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
         "primary": 145,
-        "comments": 361,
+        "comments": 391,
         "likes": 145,
         "shares": null,
         "views": null
@@ -638,7 +668,7 @@
       "posted_at": "2026-12-20T00:19:07Z",
       "engagement": {
         "primary": 67,
-        "comments": 114,
+        "comments": 115,
         "likes": 67,
         "shares": null,
         "views": null
@@ -691,9 +721,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 84,
-        "comments": 141,
-        "likes": 84,
+        "primary": 85,
+        "comments": 149,
+        "likes": 85,
         "shares": null,
         "views": null
       },
@@ -733,6 +763,34 @@
       "extra": {}
     },
     {
+      "uid": "804e333aa8fd92601e72c72d9159ce90b87df434",
+      "platform": "devto",
+      "post_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+      "canonical_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+      "linked_url": null,
+      "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
+      "snippet": "This is a submission for the Sentry Agent Tracing Challenge. I asked my agent a simple question:...",
+      "author_name": "Wageesha Tripathi",
+      "author_handle": "@wst2002rk",
+      "author_url": "https://dev.to/wst2002rk",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-18T10:18:55Z",
+      "engagement": {
+        "primary": 80,
+        "comments": 134,
+        "likes": 80,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "agent",
+        "tool"
+      ],
+      "extra": {}
+    },
+    {
       "uid": "6882d3a18f199759a98a9536d969768bda14ccc9",
       "platform": "devto",
       "post_url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
@@ -757,34 +815,6 @@
       "matched_keywords": [
         "AI",
         "product"
-      ],
-      "extra": {}
-    },
-    {
-      "uid": "804e333aa8fd92601e72c72d9159ce90b87df434",
-      "platform": "devto",
-      "post_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
-      "canonical_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
-      "linked_url": null,
-      "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
-      "snippet": "This is a submission for the Sentry Agent Tracing Challenge. I asked my agent a simple question:...",
-      "author_name": "Wageesha Tripathi",
-      "author_handle": "@wst2002rk",
-      "author_url": "https://dev.to/wst2002rk",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-18T10:18:55Z",
-      "engagement": {
-        "primary": 75,
-        "comments": 131,
-        "likes": 75,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "agent",
-        "tool"
       ],
       "extra": {}
     },
@@ -832,7 +862,7 @@
       "posted_at": "2026-12-21T13:49:52Z",
       "engagement": {
         "primary": 35,
-        "comments": 21,
+        "comments": 22,
         "likes": 35,
         "shares": null,
         "views": null
