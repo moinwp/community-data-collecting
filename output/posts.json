@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:34:17.179777Z",
-  "run_id": "gh-52240369654",
+  "generated_at": "2026-12-28T22:29:00.586784Z",
+  "run_id": "gh-52399208293",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 11,
-    "hackernews": 5,
+    "youtube": 9,
+    "hackernews": 4,
     "bluesky": 4,
     "devto": 9
   },
   "posts": [
     {
-      "uid": "354cd331f08ff2550156ebd6312991ea7b3e28ca",
+      "uid": "20041ded3ca652b2594f33d51671b9a6c287ff7b",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=j6XAxUoAGGM",
-      "canonical_url": "https://www.youtube.com/watch?v=j6XAxUoAGGM",
+      "post_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
+      "canonical_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
       "linked_url": null,
-      "title": "Build Your AI Agent in 12 Minutes & Connect with WhatsApp (No Coding) 🤖",
-      "snippet": "AOA This video is about how to buld your first ai agent.",
-      "author_name": "Learning and Earning with Anjum Iqbal ",
+      "title": "Oxylabs – Build Powerful AI Agents with Real-Time Web Data",
+      "snippet": "Discover how to build powerful AI agents with real-time web access using the Oxylabs Web API, combining Search and Scrape within a unified automated workflow.",
+      "author_name": "Eigi and AI",
       "author_handle": "",
       "author_url": "",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-26T14:45:26Z",
+      "posted_at": "2026-12-28T17:56:47Z",
       "engagement": {
-        "primary": 29673,
-        "comments": 219,
-        "likes": 673,
+        "primary": 27730,
+        "comments": 101,
+        "likes": 1442,
         "shares": null,
-        "views": 29673
+        "views": 27730
       },
       "language": "en",
       "matched_keywords": [
         "AI",
-        "deploy"
+        "workflow"
       ],
       "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/j6XAxUoAGGM/mqdefault.jpg"
+        "thumbnail_url": "https://i.ytimg.com/vi/OmNbhelhDpw/mqdefault.jpg"
       }
     },
     {
@@ -58,8 +58,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T19:17:45Z",
       "engagement": {
-        "primary": 2006,
-        "comments": 737,
+        "primary": 2013,
+        "comments": 738,
         "likes": null,
         "shares": null,
         "views": null
@@ -89,7 +89,7 @@
       "posted_at": "2026-12-25T16:21:01Z",
       "engagement": {
         "primary": 60,
-        "comments": 45,
+        "comments": 46,
         "likes": null,
         "shares": null,
         "views": null
@@ -98,36 +98,6 @@
       "matched_keywords": [
         "AI",
         "tool"
-      ],
-      "extra": {
-        "story_type": "story"
-      }
-    },
-    {
-      "uid": "11e0f63b105c3fa9365f42665a2ff23baada6241",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50996047",
-      "canonical_url": "https://news.ycombinator.com/item?id=50996047",
-      "linked_url": "https://commontraces.org/",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "snippet": "",
-      "author_name": "MonLiH",
-      "author_handle": "MonLiH",
-      "author_url": "https://news.ycombinator.com/user?id=MonLiH",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-21T19:52:37Z",
-      "engagement": {
-        "primary": 947,
-        "comments": 270,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "LLM",
-        "open-source"
       ],
       "extra": {
         "story_type": "story"
@@ -207,11 +177,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 147778,
+        "primary": 147957,
         "comments": 398,
-        "likes": 2328,
+        "likes": 2330,
         "shares": null,
-        "views": 147778
+        "views": 147957
       },
       "language": "en",
       "matched_keywords": [
@@ -236,11 +206,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 405432,
-        "comments": 607,
-        "likes": 7510,
+        "primary": 405661,
+        "comments": 606,
+        "likes": 7514,
         "shares": null,
-        "views": 405432
+        "views": 405661
       },
       "language": "en",
       "matched_keywords": [
@@ -265,11 +235,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 344607,
+        "primary": 345039,
         "comments": 378,
-        "likes": 6259,
+        "likes": 6269,
         "shares": null,
-        "views": 344607
+        "views": 345039
       },
       "language": "en",
       "matched_keywords": [
@@ -277,65 +247,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/BsfkD3cw1fU/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "defaec9ec5c378e38970ced218739a0dc335961e",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
-      "canonical_url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
-      "linked_url": null,
-      "title": "ChatGPT Just Changed How I Use My Computer",
-      "snippet": "Discover More: Socials: Resources From Today's Video: Let’s work together!",
-      "author_name": "Matt Wolfe",
-      "author_handle": "@mreflow",
-      "author_url": "https://www.youtube.com/@mreflow",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-16T19:58:28Z",
-      "engagement": {
-        "primary": 121636,
-        "comments": 228,
-        "likes": 2002,
-        "shares": null,
-        "views": 121636
-      },
-      "language": "en",
-      "matched_keywords": [
-        "ChatGPT"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/LMPo_oh-T1U/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "9f93020fb080bcc4b1f4d5b147e45485968fc403",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=cj1KIJu9-LI",
-      "canonical_url": "https://www.youtube.com/watch?v=cj1KIJu9-LI",
-      "linked_url": null,
-      "title": "I Put All My AI Agents into One App... I'm Never Going Back",
-      "snippet": "I built Windo, a private social feed where my AI agents post updates and comment on each other’s posts.",
-      "author_name": "Riley Brown",
-      "author_handle": "@rileybrownai",
-      "author_url": "https://www.youtube.com/@rileybrownai",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-07T19:58:42Z",
-      "engagement": {
-        "primary": 61029,
-        "comments": 103,
-        "likes": 989,
-        "shares": null,
-        "views": 61029
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "app"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/cj1KIJu9-LI/mqdefault.jpg"
       }
     },
     {
@@ -353,11 +264,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 164953,
-        "comments": 131,
-        "likes": 2542,
+        "primary": 167916,
+        "comments": 128,
+        "likes": 2584,
         "shares": null,
-        "views": 164953
+        "views": 167916
       },
       "language": "en",
       "matched_keywords": [
@@ -383,11 +294,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 82671,
-        "comments": 94,
-        "likes": 2198,
+        "primary": 86891,
+        "comments": 95,
+        "likes": 2317,
         "shares": null,
-        "views": 82671
+        "views": 86891
       },
       "language": "en",
       "matched_keywords": [
@@ -413,11 +324,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 422686,
-        "comments": 906,
-        "likes": 6962,
+        "primary": 424969,
+        "comments": 909,
+        "likes": 6993,
         "shares": null,
-        "views": 422686
+        "views": 424969
       },
       "language": "en",
       "matched_keywords": [
@@ -442,11 +353,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 35452,
-        "comments": 132,
-        "likes": 541,
+        "primary": 36504,
+        "comments": 133,
+        "likes": 553,
         "shares": null,
-        "views": 35452
+        "views": 36504
       },
       "language": "en",
       "matched_keywords": [
@@ -471,11 +382,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 66336,
-        "comments": 80,
-        "likes": 1091,
+        "primary": 66475,
+        "comments": 81,
+        "likes": 1092,
         "shares": null,
-        "views": 66336
+        "views": 66475
       },
       "language": "en",
       "matched_keywords": [
@@ -514,24 +425,24 @@
       "extra": {}
     },
     {
-      "uid": "64078678f93584c249e5ee7428fc5ba787b33ab4",
+      "uid": "679f90de32f738deb5084824bd2a46250772a919",
       "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
-      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
       "linked_url": null,
-      "title": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind…",
-      "snippet": "problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much over the year.",
+      "title": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes…",
+      "snippet": "up results & what human reviewers want to read The Frankenpaper where AI tries to address every possible concern is one such mismatch. joshuagans.substack.com/p/my-ongoing...",
       "author_name": "Ethan Mollick",
       "author_handle": "@emollick.bsky.social",
       "author_url": "https://bsky.app/profile/emollick.bsky.social",
       "author_tier": "A",
       "author_kind": "person",
-      "posted_at": "2026-12-21T22:22:50.468Z",
+      "posted_at": "2026-12-26T06:02:04.852Z",
       "engagement": {
-        "primary": 240,
-        "comments": 23,
-        "likes": 240,
-        "shares": 15,
+        "primary": 138,
+        "comments": 20,
+        "likes": 138,
+        "shares": 17,
         "views": null
       },
       "language": "en",
@@ -582,9 +493,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-25T15:51:10.031Z",
       "engagement": {
-        "primary": 67,
+        "primary": 69,
         "comments": 9,
-        "likes": 67,
+        "likes": 69,
         "shares": 8,
         "views": null
       },
@@ -610,7 +521,7 @@
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
         "primary": 145,
-        "comments": 402,
+        "comments": 404,
         "likes": 145,
         "shares": null,
         "views": null
@@ -664,9 +575,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
-        "primary": 81,
-        "comments": 33,
-        "likes": 81,
+        "primary": 84,
+        "comments": 37,
+        "likes": 84,
         "shares": null,
         "views": null
       },
@@ -692,7 +603,7 @@
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
         "primary": 89,
-        "comments": 175,
+        "comments": 189,
         "likes": 89,
         "shares": null,
         "views": null
@@ -719,9 +630,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 96,
+        "primary": 97,
         "comments": 62,
-        "likes": 96,
+        "likes": 97,
         "shares": null,
         "views": null
       },
@@ -748,7 +659,7 @@
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
         "primary": 80,
-        "comments": 134,
+        "comments": 137,
         "likes": 80,
         "shares": null,
         "views": null
@@ -776,7 +687,7 @@
       "posted_at": "2026-12-22T17:30:00Z",
       "engagement": {
         "primary": 46,
-        "comments": 52,
+        "comments": 53,
         "likes": 46,
         "shares": null,
         "views": null
@@ -803,9 +714,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T07:56:41Z",
       "engagement": {
-        "primary": 30,
+        "primary": 31,
         "comments": 113,
-        "likes": 30,
+        "likes": 31,
         "shares": null,
         "views": null
       },
