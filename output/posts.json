@@ -1,18 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T18:05:14.699182Z",
-  "run_id": "gh-52149517941",
+  "generated_at": "2026-12-28T06:34:17.179777Z",
+  "run_id": "gh-52240369654",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "hackernews": 6,
-    "youtube": 10,
+    "youtube": 11,
+    "hackernews": 5,
     "bluesky": 4,
     "devto": 9
   },
   "posts": [
+    {
+      "uid": "354cd331f08ff2550156ebd6312991ea7b3e28ca",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=j6XAxUoAGGM",
+      "canonical_url": "https://www.youtube.com/watch?v=j6XAxUoAGGM",
+      "linked_url": null,
+      "title": "Build Your AI Agent in 12 Minutes & Connect with WhatsApp (No Coding) 🤖",
+      "snippet": "AOA This video is about how to buld your first ai agent.",
+      "author_name": "Learning and Earning with Anjum Iqbal ",
+      "author_handle": "",
+      "author_url": "",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-26T14:45:26Z",
+      "engagement": {
+        "primary": 29673,
+        "comments": 219,
+        "likes": 673,
+        "shares": null,
+        "views": 29673
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "deploy"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/j6XAxUoAGGM/mqdefault.jpg"
+      }
+    },
     {
       "uid": "78582d350ba439ae95873a7e0d8028a10d5fb3f2",
       "platform": "hackernews",
@@ -28,8 +58,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T19:17:45Z",
       "engagement": {
-        "primary": 2003,
-        "comments": 736,
+        "primary": 2006,
+        "comments": 737,
         "likes": null,
         "shares": null,
         "views": null
@@ -88,7 +118,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T19:52:37Z",
       "engagement": {
-        "primary": 946,
+        "primary": 947,
         "comments": 270,
         "likes": null,
         "shares": null,
@@ -98,36 +128,6 @@
       "matched_keywords": [
         "LLM",
         "open-source"
-      ],
-      "extra": {
-        "story_type": "story"
-      }
-    },
-    {
-      "uid": "34c62299a331fcb89d2fd720e71c76c4960db146",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=50983734",
-      "canonical_url": "https://news.ycombinator.com/item?id=50983734",
-      "linked_url": "https://x.com/hanoverr56/status/2134663585133412667",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "snippet": "",
-      "author_name": "g42gregory",
-      "author_handle": "g42gregory",
-      "author_url": "https://news.ycombinator.com/user?id=g42gregory",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-21T00:50:08Z",
-      "engagement": {
-        "primary": 588,
-        "comments": 281,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "Anthropic",
-        "developer"
       ],
       "extra": {
         "story_type": "story"
@@ -149,7 +149,7 @@
       "posted_at": "2026-12-26T00:25:10Z",
       "engagement": {
         "primary": 116,
-        "comments": 117,
+        "comments": 118,
         "likes": null,
         "shares": null,
         "views": null
@@ -178,8 +178,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1416,
-        "comments": 562,
+        "primary": 1417,
+        "comments": 564,
         "likes": null,
         "shares": null,
         "views": null
@@ -207,11 +207,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 147646,
+        "primary": 147778,
         "comments": 398,
-        "likes": 2327,
+        "likes": 2328,
         "shares": null,
-        "views": 147646
+        "views": 147778
       },
       "language": "en",
       "matched_keywords": [
@@ -236,11 +236,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 405260,
+        "primary": 405432,
         "comments": 607,
-        "likes": 7512,
+        "likes": 7510,
         "shares": null,
-        "views": 405260
+        "views": 405432
       },
       "language": "en",
       "matched_keywords": [
@@ -265,11 +265,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 344393,
+        "primary": 344607,
         "comments": 378,
-        "likes": 6257,
+        "likes": 6259,
         "shares": null,
-        "views": 344393
+        "views": 344607
       },
       "language": "en",
       "matched_keywords": [
@@ -294,11 +294,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-16T19:58:28Z",
       "engagement": {
-        "primary": 121283,
+        "primary": 121636,
         "comments": 228,
-        "likes": 2001,
+        "likes": 2002,
         "shares": null,
-        "views": 121283
+        "views": 121636
       },
       "language": "en",
       "matched_keywords": [
@@ -323,11 +323,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T19:58:42Z",
       "engagement": {
-        "primary": 60795,
+        "primary": 61029,
         "comments": 103,
-        "likes": 988,
+        "likes": 989,
         "shares": null,
-        "views": 60795
+        "views": 61029
       },
       "language": "en",
       "matched_keywords": [
@@ -353,11 +353,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 162113,
-        "comments": 129,
-        "likes": 2505,
+        "primary": 164953,
+        "comments": 131,
+        "likes": 2542,
         "shares": null,
-        "views": 162113
+        "views": 164953
       },
       "language": "en",
       "matched_keywords": [
@@ -383,11 +383,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 78854,
-        "comments": 87,
-        "likes": 2113,
+        "primary": 82671,
+        "comments": 94,
+        "likes": 2198,
         "shares": null,
-        "views": 78854
+        "views": 82671
       },
       "language": "en",
       "matched_keywords": [
@@ -413,11 +413,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 420213,
-        "comments": 903,
-        "likes": 6928,
+        "primary": 422686,
+        "comments": 906,
+        "likes": 6962,
         "shares": null,
-        "views": 420213
+        "views": 422686
       },
       "language": "en",
       "matched_keywords": [
@@ -442,11 +442,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 34576,
+        "primary": 35452,
         "comments": 132,
-        "likes": 533,
+        "likes": 541,
         "shares": null,
-        "views": 34576
+        "views": 35452
       },
       "language": "en",
       "matched_keywords": [
@@ -471,11 +471,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 66210,
+        "primary": 66336,
         "comments": 80,
-        "likes": 1088,
+        "likes": 1091,
         "shares": null,
-        "views": 66210
+        "views": 66336
       },
       "language": "en",
       "matched_keywords": [
@@ -650,34 +650,6 @@
       "extra": {}
     },
     {
-      "uid": "d5720367db1a29bee353ba99bdec0ab41e9d8c66",
-      "platform": "devto",
-      "post_url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "canonical_url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "linked_url": null,
-      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "snippet": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
-      "author_name": "Sarvar Nadaf",
-      "author_handle": "@sarvar_04",
-      "author_url": "https://dev.to/sarvar_04",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-22T13:28:59Z",
-      "engagement": {
-        "primary": 87,
-        "comments": 156,
-        "likes": 87,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "API"
-      ],
-      "extra": {}
-    },
-    {
       "uid": "e5388e3f523a4ecb27405b02b6306e10af4c3932",
       "platform": "devto",
       "post_url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
@@ -692,15 +664,43 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
-        "primary": 76,
-        "comments": 22,
-        "likes": 76,
+        "primary": 81,
+        "comments": 33,
+        "likes": 81,
         "shares": null,
         "views": null
       },
       "language": "en",
       "matched_keywords": [
         "Copilot"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "d5720367db1a29bee353ba99bdec0ab41e9d8c66",
+      "platform": "devto",
+      "post_url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "canonical_url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "linked_url": null,
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "snippet": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+      "author_name": "Sarvar Nadaf",
+      "author_handle": "@sarvar_04",
+      "author_url": "https://dev.to/sarvar_04",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-22T13:28:59Z",
+      "engagement": {
+        "primary": 89,
+        "comments": 175,
+        "likes": 89,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "API"
       ],
       "extra": {}
     },
@@ -719,9 +719,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 95,
-        "comments": 59,
-        "likes": 95,
+        "primary": 96,
+        "comments": 62,
+        "likes": 96,
         "shares": null,
         "views": null
       },
@@ -775,9 +775,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T17:30:00Z",
       "engagement": {
-        "primary": 45,
-        "comments": 49,
-        "likes": 45,
+        "primary": 46,
+        "comments": 52,
+        "likes": 46,
         "shares": null,
         "views": null
       },
@@ -832,7 +832,7 @@
       "posted_at": "2026-12-21T13:49:52Z",
       "engagement": {
         "primary": 35,
-        "comments": 24,
+        "comments": 25,
         "likes": 35,
         "shares": null,
         "views": null
