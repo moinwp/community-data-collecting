@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:29:00.586784Z",
-  "run_id": "gh-52399208293",
+  "generated_at": "2026-12-29T07:08:31.328138Z",
+  "run_id": "gh-52470051579",
   "window_days": {
     "default": 14,
     "youtube": 30
@@ -9,38 +9,37 @@
   "counts": {
     "youtube": 9,
     "hackernews": 4,
-    "bluesky": 4,
+    "bluesky": 3,
     "devto": 9
   },
   "posts": [
     {
-      "uid": "20041ded3ca652b2594f33d51671b9a6c287ff7b",
+      "uid": "78e778a7a090d05d096ac042f4ab3877270ddbf1",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
-      "canonical_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
+      "post_url": "https://www.youtube.com/watch?v=e4fd9cG3N2Q",
+      "canonical_url": "https://www.youtube.com/watch?v=e4fd9cG3N2Q",
       "linked_url": null,
-      "title": "Oxylabs – Build Powerful AI Agents with Real-Time Web Data",
-      "snippet": "Discover how to build powerful AI agents with real-time web access using the Oxylabs Web API, combining Search and Scrape within a unified automated workflow.",
-      "author_name": "Eigi and AI",
+      "title": "AI Skills That ACTUALLY Stop The Slop",
+      "snippet": "// CODE SLOP // // STRUCTURAL SLOP // // HUMAN SLOP // // TRUST ME SLOP // // UI SLOP // // SLOTH ARTISTS // // NEWSLETTER // // BUSINESS INQUIRIES // For business: thecodingsloth@smoothmedia.co //…",
+      "author_name": "The Coding Sloth",
       "author_handle": "",
       "author_url": "",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-28T17:56:47Z",
+      "posted_at": "2026-12-05T00:33:12Z",
       "engagement": {
-        "primary": 27730,
-        "comments": 101,
-        "likes": 1442,
+        "primary": 162739,
+        "comments": 58,
+        "likes": 4026,
         "shares": null,
-        "views": 27730
+        "views": 162739
       },
       "language": "en",
       "matched_keywords": [
-        "AI",
-        "workflow"
+        "Cursor"
       ],
       "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/OmNbhelhDpw/mqdefault.jpg"
+        "thumbnail_url": "https://i.ytimg.com/vi/e4fd9cG3N2Q/mqdefault.jpg"
       }
     },
     {
@@ -58,8 +57,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T19:17:45Z",
       "engagement": {
-        "primary": 2013,
-        "comments": 738,
+        "primary": 2014,
+        "comments": 740,
         "likes": null,
         "shares": null,
         "views": null
@@ -148,7 +147,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:21:28Z",
       "engagement": {
-        "primary": 1417,
+        "primary": 1418,
         "comments": 564,
         "likes": null,
         "shares": null,
@@ -177,11 +176,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 147957,
+        "primary": 148044,
         "comments": 398,
         "likes": 2330,
         "shares": null,
-        "views": 147957
+        "views": 148044
       },
       "language": "en",
       "matched_keywords": [
@@ -206,11 +205,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 405661,
+        "primary": 405747,
         "comments": 606,
-        "likes": 7514,
+        "likes": 7516,
         "shares": null,
-        "views": 405661
+        "views": 405747
       },
       "language": "en",
       "matched_keywords": [
@@ -235,11 +234,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 345039,
-        "comments": 378,
-        "likes": 6269,
+        "primary": 345246,
+        "comments": 379,
+        "likes": 6273,
         "shares": null,
-        "views": 345039
+        "views": 345246
       },
       "language": "en",
       "matched_keywords": [
@@ -264,11 +263,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 167916,
+        "primary": 169740,
         "comments": 128,
-        "likes": 2584,
+        "likes": 2613,
         "shares": null,
-        "views": 167916
+        "views": 169740
       },
       "language": "en",
       "matched_keywords": [
@@ -294,11 +293,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 86891,
-        "comments": 95,
-        "likes": 2317,
+        "primary": 88670,
+        "comments": 96,
+        "likes": 2356,
         "shares": null,
-        "views": 86891
+        "views": 88670
       },
       "language": "en",
       "matched_keywords": [
@@ -324,11 +323,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 424969,
-        "comments": 909,
-        "likes": 6993,
+        "primary": 425650,
+        "comments": 910,
+        "likes": 6998,
         "shares": null,
-        "views": 424969
+        "views": 425650
       },
       "language": "en",
       "matched_keywords": [
@@ -353,11 +352,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 36504,
-        "comments": 133,
-        "likes": 553,
+        "primary": 36908,
+        "comments": 134,
+        "likes": 558,
         "shares": null,
-        "views": 36504
+        "views": 36908
       },
       "language": "en",
       "matched_keywords": [
@@ -382,11 +381,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 66475,
+        "primary": 66583,
         "comments": 81,
-        "likes": 1092,
+        "likes": 1093,
         "shares": null,
-        "views": 66475
+        "views": 66583
       },
       "language": "en",
       "matched_keywords": [
@@ -395,34 +394,6 @@
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/RgXOg5SzkWM/mqdefault.jpg"
       }
-    },
-    {
-      "uid": "faf10e45c48225cdb2a1c06c3b5e72d570b4a1ec",
-      "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
-      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
-      "linked_url": null,
-      "title": "People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long…",
-      "snippet": "piece about how I used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the ones around 3D models and games.",
-      "author_name": "Ethan Mollick",
-      "author_handle": "@emollick.bsky.social",
-      "author_url": "https://bsky.app/profile/emollick.bsky.social",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-22T05:59:40.978Z",
-      "engagement": {
-        "primary": 279,
-        "comments": 27,
-        "likes": 279,
-        "shares": 9,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "enterprise"
-      ],
-      "extra": {}
     },
     {
       "uid": "679f90de32f738deb5084824bd2a46250772a919",
@@ -452,29 +423,29 @@
       "extra": {}
     },
     {
-      "uid": "a267ba98c6b0c7dec9d358a418104f6b2f16ff1f",
+      "uid": "024ad4e4370b8c82d919d2775160b63355738592",
       "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
-      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
       "linked_url": null,
-      "title": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the…",
-      "snippet": "pelicans are great, but the new models are overshadowed by Anthropic's new usage policies simonwillison.net/2026/Dec/21/...",
-      "author_name": "Simon Willison",
-      "author_handle": "@simonwillison.net",
-      "author_url": "https://bsky.app/profile/simonwillison.net",
+      "title": "The METR report on AI safety at Anthropic has a central tension. On one hand, they found no new major safety incident…",
+      "snippet": "and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
       "author_tier": "A",
       "author_kind": "person",
-      "posted_at": "2026-12-21T23:50:37.414Z",
+      "posted_at": "2026-12-23T03:39:16.735Z",
       "engagement": {
-        "primary": 83,
-        "comments": 13,
-        "likes": 83,
-        "shares": 6,
+        "primary": 112,
+        "comments": 9,
+        "likes": 112,
+        "shares": 13,
         "views": null
       },
       "language": "en",
       "matched_keywords": [
-        "GPT"
+        "AI"
       ],
       "extra": {}
     },
@@ -521,7 +492,7 @@
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
         "primary": 145,
-        "comments": 404,
+        "comments": 406,
         "likes": 145,
         "shares": null,
         "views": null
@@ -576,7 +547,7 @@
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
         "primary": 84,
-        "comments": 37,
+        "comments": 41,
         "likes": 84,
         "shares": null,
         "views": null
@@ -602,9 +573,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 89,
-        "comments": 189,
-        "likes": 89,
+        "primary": 90,
+        "comments": 194,
+        "likes": 90,
         "shares": null,
         "views": null
       },
@@ -630,9 +601,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T07:34:50Z",
       "engagement": {
-        "primary": 97,
-        "comments": 62,
-        "likes": 97,
+        "primary": 98,
+        "comments": 63,
+        "likes": 98,
         "shares": null,
         "views": null
       },
@@ -659,7 +630,7 @@
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
         "primary": 80,
-        "comments": 137,
+        "comments": 139,
         "likes": 80,
         "shares": null,
         "views": null
@@ -687,7 +658,7 @@
       "posted_at": "2026-12-22T17:30:00Z",
       "engagement": {
         "primary": 46,
-        "comments": 53,
+        "comments": 54,
         "likes": 46,
         "shares": null,
         "views": null
@@ -715,7 +686,7 @@
       "posted_at": "2026-12-18T07:56:41Z",
       "engagement": {
         "primary": 31,
-        "comments": 113,
+        "comments": 115,
         "likes": 31,
         "shares": null,
         "views": null
