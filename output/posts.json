@@ -1,45 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:08:31.328138Z",
-  "run_id": "gh-52470051579",
+  "generated_at": "2026-12-29T19:58:33.148880Z",
+  "run_id": "gh-52601757323",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 9,
+    "youtube": 12,
     "hackernews": 4,
     "bluesky": 3,
-    "devto": 9
+    "devto": 10
   },
   "posts": [
     {
-      "uid": "78e778a7a090d05d096ac042f4ab3877270ddbf1",
+      "uid": "20041ded3ca652b2594f33d51671b9a6c287ff7b",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=e4fd9cG3N2Q",
-      "canonical_url": "https://www.youtube.com/watch?v=e4fd9cG3N2Q",
+      "post_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
+      "canonical_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
       "linked_url": null,
-      "title": "AI Skills That ACTUALLY Stop The Slop",
-      "snippet": "// CODE SLOP // // STRUCTURAL SLOP // // HUMAN SLOP // // TRUST ME SLOP // // UI SLOP // // SLOTH ARTISTS // // NEWSLETTER // // BUSINESS INQUIRIES // For business: thecodingsloth@smoothmedia.co //…",
-      "author_name": "The Coding Sloth",
+      "title": "Oxylabs – Build Powerful AI Agents with Real-Time Web Data",
+      "snippet": "Discover how to build powerful AI agents with real-time web access using the Oxylabs Web API, combining Search and Scrape within a unified automated workflow.",
+      "author_name": "Eigi and AI",
       "author_handle": "",
       "author_url": "",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-05T00:33:12Z",
+      "posted_at": "2026-12-28T17:56:47Z",
       "engagement": {
-        "primary": 162739,
-        "comments": 58,
-        "likes": 4026,
+        "primary": 155424,
+        "comments": 103,
+        "likes": 3490,
         "shares": null,
-        "views": 162739
+        "views": 155424
       },
       "language": "en",
       "matched_keywords": [
-        "Cursor"
+        "AI",
+        "workflow"
       ],
       "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/e4fd9cG3N2Q/mqdefault.jpg"
+        "thumbnail_url": "https://i.ytimg.com/vi/OmNbhelhDpw/mqdefault.jpg"
       }
     },
     {
@@ -58,7 +59,7 @@
       "posted_at": "2026-12-23T19:17:45Z",
       "engagement": {
         "primary": 2014,
-        "comments": 740,
+        "comments": 744,
         "likes": null,
         "shares": null,
         "views": null
@@ -133,32 +134,33 @@
       }
     },
     {
-      "uid": "4df21df891e249af11148ee62adc858667c2a969",
+      "uid": "0f45ef162cbd1a69c26627c56c38a52a3d42e4f5",
       "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=51002896",
-      "canonical_url": "https://news.ycombinator.com/item?id=51002896",
-      "linked_url": null,
-      "title": "Ask HN: Where did you move to from Claude Code",
+      "post_url": "https://news.ycombinator.com/item?id=51104266",
+      "canonical_url": "https://news.ycombinator.com/item?id=51104266",
+      "linked_url": "https://kantiai.com/",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
       "snippet": "",
-      "author_name": "fnoef",
-      "author_handle": "fnoef",
-      "author_url": "https://news.ycombinator.com/user?id=fnoef",
+      "author_name": "saretup",
+      "author_handle": "saretup",
+      "author_url": "https://news.ycombinator.com/user?id=saretup",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-22T07:21:28Z",
+      "posted_at": "2026-12-29T14:34:56Z",
       "engagement": {
-        "primary": 1418,
-        "comments": 564,
+        "primary": 178,
+        "comments": 69,
         "likes": null,
         "shares": null,
         "views": null
       },
       "language": "en",
       "matched_keywords": [
-        "Claude Code"
+        "model",
+        "open-source"
       ],
       "extra": {
-        "story_type": "story"
+        "story_type": "show_hn"
       }
     },
     {
@@ -176,11 +178,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 148044,
-        "comments": 398,
-        "likes": 2330,
+        "primary": 148150,
+        "comments": 399,
+        "likes": 2332,
         "shares": null,
-        "views": 148044
+        "views": 148150
       },
       "language": "en",
       "matched_keywords": [
@@ -205,11 +207,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 405747,
-        "comments": 606,
-        "likes": 7516,
+        "primary": 405889,
+        "comments": 607,
+        "likes": 7517,
         "shares": null,
-        "views": 405747
+        "views": 405889
       },
       "language": "en",
       "matched_keywords": [
@@ -234,11 +236,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 345246,
+        "primary": 345549,
         "comments": 379,
-        "likes": 6273,
+        "likes": 6275,
         "shares": null,
-        "views": 345246
+        "views": 345549
       },
       "language": "en",
       "matched_keywords": [
@@ -246,6 +248,64 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/BsfkD3cw1fU/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "5bdcd8b26b27ee384c5491f6e73a70d5f21d19e4",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "canonical_url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "linked_url": null,
+      "title": "What Anthropic Hid Inside Claude Desktop",
+      "snippet": "My Links 🔗",
+      "author_name": "Matthew Berman",
+      "author_handle": "@matthew_berman",
+      "author_url": "https://www.youtube.com/@matthew_berman",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-29T16:13:51Z",
+      "engagement": {
+        "primary": 45900,
+        "comments": 747,
+        "likes": 2132,
+        "shares": null,
+        "views": 45900
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/X0w_iz7OM_o/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "e5d57208c59b4938c5579f79fb003b1b03494225",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
+      "canonical_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
+      "linked_url": null,
+      "title": "I Combined Claude, ChatGPT & Gemini (Best Al Video Editing Setup EVER)",
+      "snippet": "I gave Codex, Claude Code, and Gemini the same footage and asked each of them to edit the intro you just watched.",
+      "author_name": "Riley Brown",
+      "author_handle": "@rileybrownai",
+      "author_url": "https://www.youtube.com/@rileybrownai",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-28T20:19:34Z",
+      "engagement": {
+        "primary": 32803,
+        "comments": 64,
+        "likes": 594,
+        "shares": null,
+        "views": 32803
+      },
+      "language": "en",
+      "matched_keywords": [
+        "ChatGPT"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/r-36rTcO_h4/mqdefault.jpg"
       }
     },
     {
@@ -263,11 +323,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T22:35:32Z",
       "engagement": {
-        "primary": 169740,
+        "primary": 171971,
         "comments": 128,
-        "likes": 2613,
+        "likes": 2643,
         "shares": null,
-        "views": 169740
+        "views": 171971
       },
       "language": "en",
       "matched_keywords": [
@@ -293,11 +353,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 88670,
-        "comments": 96,
-        "likes": 2356,
+        "primary": 91142,
+        "comments": 98,
+        "likes": 2405,
         "shares": null,
-        "views": 88670
+        "views": 91142
       },
       "language": "en",
       "matched_keywords": [
@@ -306,6 +366,36 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/UWYktifEeEc/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "09855ede31350f56d0d5b0032a9c02c8a454683f",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+      "canonical_url": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+      "linked_url": null,
+      "title": "Anthropic just got CAUGHT red handed...",
+      "snippet": "The latest AI News.",
+      "author_name": "Wes Roth",
+      "author_handle": "@wesroth",
+      "author_url": "https://www.youtube.com/@wesroth",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-29T10:57:05Z",
+      "engagement": {
+        "primary": 84339,
+        "comments": 565,
+        "likes": 1483,
+        "shares": null,
+        "views": 84339
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "open source"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/yOYZ9heWHWs/mqdefault.jpg"
       }
     },
     {
@@ -323,11 +413,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 425650,
-        "comments": 910,
-        "likes": 6998,
+        "primary": 426793,
+        "comments": 916,
+        "likes": 7016,
         "shares": null,
-        "views": 425650
+        "views": 426793
       },
       "language": "en",
       "matched_keywords": [
@@ -352,11 +442,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T20:25:21Z",
       "engagement": {
-        "primary": 36908,
-        "comments": 134,
-        "likes": 558,
+        "primary": 37633,
+        "comments": 135,
+        "likes": 566,
         "shares": null,
-        "views": 36908
+        "views": 37633
       },
       "language": "en",
       "matched_keywords": [
@@ -381,11 +471,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 66583,
+        "primary": 66707,
         "comments": 81,
-        "likes": 1093,
+        "likes": 1094,
         "shares": null,
-        "views": 66583
+        "views": 66707
       },
       "language": "en",
       "matched_keywords": [
@@ -394,6 +484,33 @@
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/RgXOg5SzkWM/mqdefault.jpg"
       }
+    },
+    {
+      "uid": "5b4d004b33f4bf98a2b3571ed3a56f5e4274d3f4",
+      "platform": "bluesky",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5szj2ztyk2y",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5szj2ztyk2y",
+      "linked_url": null,
+      "title": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla need to…",
+      "snippet": "be to throw a car into space? In 2023, I asked GPT-4 & it said 10.7 meters. Now, I asked Opus 5.6 and it created this movie entirely in code. AI has completed its true purpose.",
+      "author_name": "Ethan Mollick",
+      "author_handle": "@emollick.bsky.social",
+      "author_url": "https://bsky.app/profile/emollick.bsky.social",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-29T15:58:55.486Z",
+      "engagement": {
+        "primary": 147,
+        "comments": 10,
+        "likes": 147,
+        "shares": 16,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {}
     },
     {
       "uid": "679f90de32f738deb5084824bd2a46250772a919",
@@ -423,33 +540,6 @@
       "extra": {}
     },
     {
-      "uid": "024ad4e4370b8c82d919d2775160b63355738592",
-      "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
-      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
-      "linked_url": null,
-      "title": "The METR report on AI safety at Anthropic has a central tension. On one hand, they found no new major safety incident…",
-      "snippet": "and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
-      "author_name": "Ethan Mollick",
-      "author_handle": "@emollick.bsky.social",
-      "author_url": "https://bsky.app/profile/emollick.bsky.social",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-23T03:39:16.735Z",
-      "engagement": {
-        "primary": 112,
-        "comments": 9,
-        "likes": 112,
-        "shares": 13,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI"
-      ],
-      "extra": {}
-    },
-    {
       "uid": "bfc7caacfdbd389c9cca5626b7c64414a8936e92",
       "platform": "bluesky",
       "post_url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
@@ -464,9 +554,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-25T15:51:10.031Z",
       "engagement": {
-        "primary": 69,
+        "primary": 70,
         "comments": 9,
-        "likes": 69,
+        "likes": 70,
         "shares": 8,
         "views": null
       },
@@ -501,6 +591,34 @@
       "matched_keywords": [
         "AI",
         "product"
+      ],
+      "extra": {}
+    },
+    {
+      "uid": "3185dc92e6af9af601c70011d16002c3956b496a",
+      "platform": "devto",
+      "post_url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "canonical_url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "linked_url": null,
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "snippet": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
+      "author_name": "Lauren Lee👩🏼‍💻",
+      "author_handle": "@lolocoding",
+      "author_url": "https://dev.to/lolocoding",
+      "author_tier": "B",
+      "author_kind": "person",
+      "posted_at": "2026-12-28T10:07:35Z",
+      "engagement": {
+        "primary": 31,
+        "comments": 25,
+        "likes": 31,
+        "shares": null,
+        "views": null
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "developer"
       ],
       "extra": {}
     },
@@ -546,9 +664,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
-        "primary": 84,
+        "primary": 85,
         "comments": 41,
-        "likes": 84,
+        "likes": 85,
         "shares": null,
         "views": null
       },
@@ -573,9 +691,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
-        "primary": 90,
-        "comments": 194,
-        "likes": 90,
+        "primary": 91,
+        "comments": 236,
+        "likes": 91,
         "shares": null,
         "views": null
       },
@@ -630,7 +748,7 @@
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
         "primary": 80,
-        "comments": 139,
+        "comments": 143,
         "likes": 80,
         "shares": null,
         "views": null
