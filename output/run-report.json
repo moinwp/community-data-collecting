@@ -1,9 +1,9 @@
 {
-  "run_id": "gh-52601757323",
-  "started_at": "2026-12-29T19:57:58.728261Z",
-  "finished_at": "2026-12-29T19:58:33.148880Z",
-  "duration_seconds": 34.4,
-  "total_posts": 29,
+  "run_id": "gh-52694771482",
+  "started_at": "2026-12-30T06:27:44.342424Z",
+  "finished_at": "2026-12-30T06:28:23.388981Z",
+  "duration_seconds": 39.0,
+  "total_posts": 30,
   "sources": {
     "sheet_picks": {
       "fetched": 0,
@@ -14,51 +14,50 @@
       ]
     },
     "hackernews": {
-      "fetched": 497,
+      "fetched": 505,
       "kept": 4,
       "rejected": {
-        "not_relevant": 67,
+        "not_relevant": 68,
         "banned_content": 2,
-        "low_comments": 12,
-        "low_points": 412
+        "low_comments": 11,
+        "low_points": 420
       },
       "errors": []
     },
     "youtube": {
       "fetched": 345,
-      "kept": 15,
+      "kept": 14,
       "rejected": {
-        "low_like_ratio": 72,
-        "too_short": 99,
+        "low_like_ratio": 70,
+        "too_short": 101,
         "low_views_tier_a": 5,
-        "not_relevant": 36,
+        "not_relevant": 37,
         "banned_content": 5,
-        "low_views_tier_c": 88,
-        "clickbait_title": 15,
-        "low_views_tier_b": 7,
-        "low_comments": 1
+        "low_views_tier_c": 90,
+        "clickbait_title": 16,
+        "low_views_tier_b": 6
       },
       "errors": [],
       "quota_used": 639
     },
     "bluesky": {
       "fetched": 199,
-      "kept": 9,
+      "kept": 11,
       "rejected": {
         "too_old": 183,
-        "not_relevant": 7
+        "not_relevant": 5
       },
       "errors": []
     },
     "devto": {
-      "fetched": 222,
+      "fetched": 220,
       "kept": 10,
       "rejected": {
-        "not_relevant": 24,
-        "short_article": 7,
-        "low_reactions": 126,
+        "not_relevant": 26,
+        "short_article": 8,
+        "low_reactions": 118,
         "low_comments": 1,
-        "missing_required_tag": 54
+        "missing_required_tag": 57
       },
       "errors": []
     },
