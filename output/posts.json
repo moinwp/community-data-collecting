@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T06:28:23.388981Z",
-  "run_id": "gh-52694771482",
+  "generated_at": "2026-12-30T19:32:17.864073Z",
+  "run_id": "gh-52824104460",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
     "youtube": 12,
-    "hackernews": 4,
+    "hackernews": 3,
     "bluesky": 4,
     "devto": 10
   },
@@ -28,11 +28,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T17:56:47Z",
       "engagement": {
-        "primary": 155522,
-        "comments": 103,
-        "likes": 3489,
+        "primary": 155743,
+        "comments": 112,
+        "likes": 3464,
         "shares": null,
-        "views": 155522
+        "views": 155743
       },
       "language": "en",
       "matched_keywords": [
@@ -41,36 +41,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/OmNbhelhDpw/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "78582d350ba439ae95873a7e0d8028a10d5fb3f2",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=51027595",
-      "canonical_url": "https://news.ycombinator.com/item?id=51027595",
-      "linked_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "snippet": "",
-      "author_name": "jorispeeters",
-      "author_handle": "jorispeeters",
-      "author_url": "https://news.ycombinator.com/user?id=jorispeeters",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-23T19:17:45Z",
-      "engagement": {
-        "primary": 2014,
-        "comments": 745,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "open-source"
-      ],
-      "extra": {
-        "story_type": "story"
       }
     },
     {
@@ -148,8 +118,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T14:34:56Z",
       "engagement": {
-        "primary": 217,
-        "comments": 79,
+        "primary": 244,
+        "comments": 88,
         "likes": null,
         "shares": null,
         "views": null
@@ -178,11 +148,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 148270,
+        "primary": 148379,
         "comments": 399,
-        "likes": 2332,
+        "likes": 2333,
         "shares": null,
-        "views": 148270
+        "views": 148379
       },
       "language": "en",
       "matched_keywords": [
@@ -207,11 +177,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 405981,
-        "comments": 607,
-        "likes": 7516,
+        "primary": 406073,
+        "comments": 600,
+        "likes": 7518,
         "shares": null,
-        "views": 405981
+        "views": 406073
       },
       "language": "en",
       "matched_keywords": [
@@ -236,11 +206,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 345958,
-        "comments": 380,
-        "likes": 6277,
+        "primary": 346399,
+        "comments": 382,
+        "likes": 6282,
         "shares": null,
-        "views": 345958
+        "views": 346399
       },
       "language": "en",
       "matched_keywords": [
@@ -265,11 +235,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T16:13:51Z",
       "engagement": {
-        "primary": 221429,
-        "comments": 1369,
-        "likes": 4342,
+        "primary": 282114,
+        "comments": 1532,
+        "likes": 5318,
         "shares": null,
-        "views": 221429
+        "views": 282114
       },
       "language": "en",
       "matched_keywords": [
@@ -294,11 +264,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T20:19:34Z",
       "engagement": {
-        "primary": 38692,
-        "comments": 78,
-        "likes": 682,
+        "primary": 43344,
+        "comments": 81,
+        "likes": 759,
         "shares": null,
-        "views": 38692
+        "views": 43344
       },
       "language": "en",
       "matched_keywords": [
@@ -306,36 +276,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/r-36rTcO_h4/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "03ab3304871d31f1cebcea5ef18a51e6e5adc483",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
-      "canonical_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
-      "linked_url": null,
-      "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
-      "snippet": "In this solo masterclass, I cover the core parts of using AI agents, from your first brief to a loop that improves your setup overnight.",
-      "author_name": "Greg Isenberg",
-      "author_handle": "@gregisenberg",
-      "author_url": "https://www.youtube.com/@gregisenberg",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-23T21:00:07Z",
-      "engagement": {
-        "primary": 93137,
-        "comments": 100,
-        "likes": 2443,
-        "shares": null,
-        "views": 93137
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "startup"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/UWYktifEeEc/mqdefault.jpg"
       }
     },
     {
@@ -353,11 +293,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T23:00:14Z",
       "engagement": {
-        "primary": 81370,
-        "comments": 104,
-        "likes": 1763,
+        "primary": 98490,
+        "comments": 123,
+        "likes": 2179,
         "shares": null,
-        "views": 81370
+        "views": 98490
       },
       "language": "en",
       "matched_keywords": [
@@ -366,6 +306,36 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/ITJs0RaRNEc/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "03ab3304871d31f1cebcea5ef18a51e6e5adc483",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+      "canonical_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+      "linked_url": null,
+      "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
+      "snippet": "In this solo masterclass, I cover the core parts of using AI agents, from your first brief to a loop that improves your setup overnight.",
+      "author_name": "Greg Isenberg",
+      "author_handle": "@gregisenberg",
+      "author_url": "https://www.youtube.com/@gregisenberg",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-23T21:00:07Z",
+      "engagement": {
+        "primary": 95248,
+        "comments": 102,
+        "likes": 2488,
+        "shares": null,
+        "views": 95248
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI",
+        "startup"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/UWYktifEeEc/mqdefault.jpg"
       }
     },
     {
@@ -383,11 +353,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T10:57:05Z",
       "engagement": {
-        "primary": 108596,
-        "comments": 664,
-        "likes": 1763,
+        "primary": 116432,
+        "comments": 687,
+        "likes": 1846,
         "shares": null,
-        "views": 108596
+        "views": 116432
       },
       "language": "en",
       "matched_keywords": [
@@ -413,11 +383,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T02:07:31Z",
       "engagement": {
-        "primary": 26169,
-        "comments": 215,
-        "likes": 492,
+        "primary": 61375,
+        "comments": 367,
+        "likes": 928,
         "shares": null,
-        "views": 26169
+        "views": 61375
       },
       "language": "en",
       "matched_keywords": [
@@ -442,11 +412,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-21T14:12:43Z",
       "engagement": {
-        "primary": 427658,
-        "comments": 919,
-        "likes": 7028,
+        "primary": 428585,
+        "comments": 920,
+        "likes": 7037,
         "shares": null,
-        "views": 427658
+        "views": 428585
       },
       "language": "en",
       "matched_keywords": [
@@ -471,11 +441,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 66861,
-        "comments": 81,
-        "likes": 1095,
+        "primary": 67028,
+        "comments": 82,
+        "likes": 1096,
         "shares": null,
-        "views": 66861
+        "views": 67028
       },
       "language": "en",
       "matched_keywords": [
@@ -500,9 +470,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T15:58:55.486Z",
       "engagement": {
-        "primary": 211,
-        "comments": 17,
-        "likes": 211,
+        "primary": 233,
+        "comments": 20,
+        "likes": 233,
         "shares": 23,
         "views": null
       },
@@ -554,10 +524,10 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T01:30:43.472Z",
       "engagement": {
-        "primary": 154,
-        "comments": 8,
-        "likes": 154,
-        "shares": 7,
+        "primary": 262,
+        "comments": 22,
+        "likes": 262,
+        "shares": 9,
         "views": null
       },
       "language": "en",
@@ -608,9 +578,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
-        "primary": 145,
+        "primary": 146,
         "comments": 406,
-        "likes": 145,
+        "likes": 146,
         "shares": null,
         "views": null
       },
@@ -636,9 +606,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T10:07:35Z",
       "engagement": {
-        "primary": 38,
-        "comments": 29,
-        "likes": 38,
+        "primary": 45,
+        "comments": 37,
+        "likes": 45,
         "shares": null,
         "views": null
       },
@@ -691,9 +661,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
-        "primary": 85,
-        "comments": 41,
-        "likes": 85,
+        "primary": 86,
+        "comments": 42,
+        "likes": 86,
         "shares": null,
         "views": null
       },
@@ -719,7 +689,7 @@
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
         "primary": 91,
-        "comments": 241,
+        "comments": 246,
         "likes": 91,
         "shares": null,
         "views": null
@@ -774,9 +744,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
-        "primary": 80,
-        "comments": 144,
-        "likes": 80,
+        "primary": 91,
+        "comments": 160,
+        "likes": 91,
         "shares": null,
         "views": null
       },
