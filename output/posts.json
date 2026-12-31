@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T06:22:55.706388Z",
-  "run_id": "gh-52915259577",
+  "generated_at": "2026-12-31T19:51:44.950008Z",
+  "run_id": "gh-53028457633",
   "window_days": {
     "default": 14,
     "youtube": 30
@@ -28,11 +28,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T17:56:47Z",
       "engagement": {
-        "primary": 155844,
+        "primary": 155912,
         "comments": 113,
-        "likes": 3462,
+        "likes": 3458,
         "shares": null,
-        "views": 155844
+        "views": 155912
       },
       "language": "en",
       "matched_keywords": [
@@ -118,8 +118,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T14:34:56Z",
       "engagement": {
-        "primary": 248,
-        "comments": 88,
+        "primary": 252,
+        "comments": 91,
         "likes": null,
         "shares": null,
         "views": null
@@ -148,11 +148,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 148461,
+        "primary": 148525,
         "comments": 399,
-        "likes": 2333,
+        "likes": 2336,
         "shares": null,
-        "views": 148461
+        "views": 148525
       },
       "language": "en",
       "matched_keywords": [
@@ -160,35 +160,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/S402tNrNeg4/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "3daf081ee6dc28ce39973e5ec47aa36d72971e12",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-      "canonical_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-      "linked_url": null,
-      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "snippet": "📝 Qwen 4 35B is available here: Sources: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker…",
-      "author_name": "Two Minute Papers",
-      "author_handle": "@twominutepapers",
-      "author_url": "https://www.youtube.com/@twominutepapers",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-08T14:23:44Z",
-      "engagement": {
-        "primary": 406169,
-        "comments": 600,
-        "likes": 7523,
-        "shares": null,
-        "views": 406169
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/9cAkSBXcPUk/mqdefault.jpg"
       }
     },
     {
@@ -206,11 +177,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 346781,
+        "primary": 347089,
         "comments": 384,
-        "likes": 6285,
+        "likes": 6291,
         "shares": null,
-        "views": 346781
+        "views": 347089
       },
       "language": "en",
       "matched_keywords": [
@@ -218,6 +189,35 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/BsfkD3cw1fU/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "a815763063e68075faac4df84da3fea064f015a1",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "canonical_url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "linked_url": null,
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "snippet": "My earlier interviews with the creators: 📝 The AlphaFold Kinome paper is available here: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder…",
+      "author_name": "Two Minute Papers",
+      "author_handle": "@twominutepapers",
+      "author_url": "https://www.youtube.com/@twominutepapers",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-14T08:23:10Z",
+      "engagement": {
+        "primary": 219518,
+        "comments": 218,
+        "likes": 4603,
+        "shares": null,
+        "views": 219518
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/pcAHBLaR3jY/mqdefault.jpg"
       }
     },
     {
@@ -235,11 +235,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T16:13:51Z",
       "engagement": {
-        "primary": 307868,
-        "comments": 1599,
-        "likes": 5649,
+        "primary": 320317,
+        "comments": 1648,
+        "likes": 5898,
         "shares": null,
-        "views": 307868
+        "views": 320317
       },
       "language": "en",
       "matched_keywords": [
@@ -255,7 +255,7 @@
       "post_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
       "canonical_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
       "linked_url": null,
-      "title": "How Pros Are Editing Videos With AI in 2027",
+      "title": "I Combined Claude, ChatGPT & Gemini (Best AI Video Editing Setup EVER)",
       "snippet": "I gave Codex, Claude Code, and Gemini the same footage and asked each of them to edit the intro you just watched.",
       "author_name": "Riley Brown",
       "author_handle": "@rileybrownai",
@@ -264,15 +264,15 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T20:19:34Z",
       "engagement": {
-        "primary": 46558,
-        "comments": 87,
-        "likes": 795,
+        "primary": 48790,
+        "comments": 89,
+        "likes": 841,
         "shares": null,
-        "views": 46558
+        "views": 48790
       },
       "language": "en",
       "matched_keywords": [
-        "Claude Code"
+        "ChatGPT"
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/r-36rTcO_h4/mqdefault.jpg"
@@ -293,11 +293,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T22:36:46Z",
       "engagement": {
-        "primary": 15410,
-        "comments": 62,
-        "likes": 441,
+        "primary": 28053,
+        "comments": 95,
+        "likes": 794,
         "shares": null,
-        "views": 15410
+        "views": 28053
       },
       "language": "en",
       "matched_keywords": [
@@ -322,11 +322,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T23:00:14Z",
       "engagement": {
-        "primary": 109557,
-        "comments": 129,
-        "likes": 2383,
+        "primary": 116798,
+        "comments": 137,
+        "likes": 2539,
         "shares": null,
-        "views": 109557
+        "views": 116798
       },
       "language": "en",
       "matched_keywords": [
@@ -338,25 +338,25 @@
       }
     },
     {
-      "uid": "03ab3304871d31f1cebcea5ef18a51e6e5adc483",
+      "uid": "7d3105df355d22472fca85cf7aff9b9a76f9b2da",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
-      "canonical_url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+      "post_url": "https://www.youtube.com/watch?v=HXrD7kddf9A",
+      "canonical_url": "https://www.youtube.com/watch?v=HXrD7kddf9A",
       "linked_url": null,
-      "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
-      "snippet": "In this solo masterclass, I cover the core parts of using AI agents, from your first brief to a loop that improves your setup overnight.",
+      "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+      "snippet": "Ras Mic comes back on the pod to talk through where we see opportunity in 2027.",
       "author_name": "Greg Isenberg",
       "author_handle": "@gregisenberg",
       "author_url": "https://www.youtube.com/@gregisenberg",
       "author_tier": "A",
       "author_kind": "person",
-      "posted_at": "2026-12-23T21:00:07Z",
+      "posted_at": "2026-12-30T23:00:21Z",
       "engagement": {
-        "primary": 96744,
-        "comments": 102,
-        "likes": 2502,
+        "primary": 46759,
+        "comments": 67,
+        "likes": 1064,
         "shares": null,
-        "views": 96744
+        "views": 46759
       },
       "language": "en",
       "matched_keywords": [
@@ -364,7 +364,7 @@
         "startup"
       ],
       "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/UWYktifEeEc/mqdefault.jpg"
+        "thumbnail_url": "https://i.ytimg.com/vi/HXrD7kddf9A/mqdefault.jpg"
       }
     },
     {
@@ -382,11 +382,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T10:57:05Z",
       "engagement": {
-        "primary": 119979,
-        "comments": 700,
-        "likes": 1876,
+        "primary": 121685,
+        "comments": 709,
+        "likes": 1895,
         "shares": null,
-        "views": 119979
+        "views": 121685
       },
       "language": "en",
       "matched_keywords": [
@@ -412,11 +412,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 67138,
+        "primary": 67226,
         "comments": 82,
-        "likes": 1096,
+        "likes": 1099,
         "shares": null,
-        "views": 67138
+        "views": 67226
       },
       "language": "en",
       "matched_keywords": [
@@ -495,9 +495,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T01:30:43.472Z",
       "engagement": {
-        "primary": 283,
-        "comments": 24,
-        "likes": 283,
+        "primary": 300,
+        "comments": 27,
+        "likes": 300,
         "shares": 9,
         "views": null
       },
@@ -522,9 +522,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T19:58:25.592Z",
       "engagement": {
-        "primary": 125,
-        "comments": 14,
-        "likes": 125,
+        "primary": 144,
+        "comments": 22,
+        "likes": 144,
         "shares": 5,
         "views": null
       },
@@ -577,9 +577,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T10:07:35Z",
       "engagement": {
-        "primary": 46,
-        "comments": 40,
-        "likes": 46,
+        "primary": 53,
+        "comments": 69,
+        "likes": 53,
         "shares": null,
         "views": null
       },
@@ -633,7 +633,7 @@
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
         "primary": 86,
-        "comments": 43,
+        "comments": 44,
         "likes": 86,
         "shares": null,
         "views": null
