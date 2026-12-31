@@ -1,9 +1,9 @@
 {
-  "run_id": "gh-52824104460",
-  "started_at": "2026-12-30T19:31:38.555535Z",
-  "finished_at": "2026-12-30T19:32:17.864073Z",
-  "duration_seconds": 39.3,
-  "total_posts": 29,
+  "run_id": "gh-52915259577",
+  "started_at": "2026-12-31T06:22:29.938095Z",
+  "finished_at": "2026-12-31T06:22:55.706388Z",
+  "duration_seconds": 25.8,
+  "total_posts": 28,
   "sources": {
     "sheet_picks": {
       "fetched": 0,
@@ -14,50 +14,50 @@
       ]
     },
     "hackernews": {
-      "fetched": 488,
+      "fetched": 467,
       "kept": 3,
       "rejected": {
-        "not_relevant": 61,
+        "not_relevant": 63,
         "banned_content": 2,
         "low_comments": 6,
-        "low_points": 416
+        "low_points": 393
       },
       "errors": []
     },
     "youtube": {
       "fetched": 344,
-      "kept": 14,
+      "kept": 13,
       "rejected": {
         "low_like_ratio": 70,
-        "too_short": 100,
+        "too_short": 101,
         "low_views_tier_a": 6,
-        "not_relevant": 43,
+        "not_relevant": 39,
+        "low_comments": 1,
         "banned_content": 7,
-        "low_views_tier_c": 79,
-        "clickbait_title": 17,
-        "low_views_tier_b": 5
+        "low_views_tier_c": 81,
+        "low_views_tier_b": 7,
+        "clickbait_title": 14
       },
       "errors": [],
       "quota_used": 639
     },
     "bluesky": {
       "fetched": 199,
-      "kept": 10,
+      "kept": 11,
       "rejected": {
-        "too_old": 184,
+        "too_old": 183,
         "not_relevant": 5
       },
       "errors": []
     },
     "devto": {
-      "fetched": 220,
+      "fetched": 218,
       "kept": 10,
       "rejected": {
         "not_relevant": 28,
         "short_article": 8,
-        "low_reactions": 116,
-        "low_comments": 1,
-        "missing_required_tag": 57
+        "low_reactions": 114,
+        "missing_required_tag": 58
       },
       "errors": []
     },

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:32:17.864073Z",
-  "run_id": "gh-52824104460",
+  "generated_at": "2026-12-31T06:22:55.706388Z",
+  "run_id": "gh-52915259577",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 12,
+    "youtube": 11,
     "hackernews": 3,
     "bluesky": 4,
     "devto": 10
@@ -28,11 +28,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T17:56:47Z",
       "engagement": {
-        "primary": 155743,
-        "comments": 112,
-        "likes": 3464,
+        "primary": 155844,
+        "comments": 113,
+        "likes": 3462,
         "shares": null,
-        "views": 155743
+        "views": 155844
       },
       "language": "en",
       "matched_keywords": [
@@ -118,7 +118,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T14:34:56Z",
       "engagement": {
-        "primary": 244,
+        "primary": 248,
         "comments": 88,
         "likes": null,
         "shares": null,
@@ -148,11 +148,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 148379,
+        "primary": 148461,
         "comments": 399,
         "likes": 2333,
         "shares": null,
-        "views": 148379
+        "views": 148461
       },
       "language": "en",
       "matched_keywords": [
@@ -177,11 +177,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-08T14:23:44Z",
       "engagement": {
-        "primary": 406073,
+        "primary": 406169,
         "comments": 600,
-        "likes": 7518,
+        "likes": 7523,
         "shares": null,
-        "views": 406073
+        "views": 406169
       },
       "language": "en",
       "matched_keywords": [
@@ -206,11 +206,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 346399,
-        "comments": 382,
-        "likes": 6282,
+        "primary": 346781,
+        "comments": 384,
+        "likes": 6285,
         "shares": null,
-        "views": 346399
+        "views": 346781
       },
       "language": "en",
       "matched_keywords": [
@@ -235,11 +235,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T16:13:51Z",
       "engagement": {
-        "primary": 282114,
-        "comments": 1532,
-        "likes": 5318,
+        "primary": 307868,
+        "comments": 1599,
+        "likes": 5649,
         "shares": null,
-        "views": 282114
+        "views": 307868
       },
       "language": "en",
       "matched_keywords": [
@@ -255,7 +255,7 @@
       "post_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
       "canonical_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
       "linked_url": null,
-      "title": "I Combined Claude, ChatGPT & Gemini (Best Al Video Editing Setup EVER)",
+      "title": "How Pros Are Editing Videos With AI in 2027",
       "snippet": "I gave Codex, Claude Code, and Gemini the same footage and asked each of them to edit the intro you just watched.",
       "author_name": "Riley Brown",
       "author_handle": "@rileybrownai",
@@ -264,18 +264,47 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T20:19:34Z",
       "engagement": {
-        "primary": 43344,
-        "comments": 81,
-        "likes": 759,
+        "primary": 46558,
+        "comments": 87,
+        "likes": 795,
         "shares": null,
-        "views": 43344
+        "views": 46558
       },
       "language": "en",
       "matched_keywords": [
-        "ChatGPT"
+        "Claude Code"
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/r-36rTcO_h4/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "bd7a06f42fb99b7287c335004bfdea4e305c6b30",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=e-OkRl8pPBY",
+      "canonical_url": "https://www.youtube.com/watch?v=e-OkRl8pPBY",
+      "linked_url": null,
+      "title": "How to Get Ahead of AI in 2027 (10 Things to Know)",
+      "snippet": "I was in the middle of filming this video when I pulled out my phone and asked Codex to edit three clips from it.",
+      "author_name": "Riley Brown",
+      "author_handle": "@rileybrownai",
+      "author_url": "https://www.youtube.com/@rileybrownai",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-30T22:36:46Z",
+      "engagement": {
+        "primary": 15410,
+        "comments": 62,
+        "likes": 441,
+        "shares": null,
+        "views": 15410
+      },
+      "language": "en",
+      "matched_keywords": [
+        "AI"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/e-OkRl8pPBY/mqdefault.jpg"
       }
     },
     {
@@ -293,11 +322,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T23:00:14Z",
       "engagement": {
-        "primary": 98490,
-        "comments": 123,
-        "likes": 2179,
+        "primary": 109557,
+        "comments": 129,
+        "likes": 2383,
         "shares": null,
-        "views": 98490
+        "views": 109557
       },
       "language": "en",
       "matched_keywords": [
@@ -323,11 +352,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-23T21:00:07Z",
       "engagement": {
-        "primary": 95248,
+        "primary": 96744,
         "comments": 102,
-        "likes": 2488,
+        "likes": 2502,
         "shares": null,
-        "views": 95248
+        "views": 96744
       },
       "language": "en",
       "matched_keywords": [
@@ -353,11 +382,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T10:57:05Z",
       "engagement": {
-        "primary": 116432,
-        "comments": 687,
-        "likes": 1846,
+        "primary": 119979,
+        "comments": 700,
+        "likes": 1876,
         "shares": null,
-        "views": 116432
+        "views": 119979
       },
       "language": "en",
       "matched_keywords": [
@@ -366,64 +395,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/yOYZ9heWHWs/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "cecd74289c37a7c2692aebfb2ced9b76bc86f6e0",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
-      "canonical_url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
-      "linked_url": null,
-      "title": "did someone just STEAL Gemini 4...?",
-      "snippet": "Did someone just steal Gemini 4 for Christmas?",
-      "author_name": "Wes Roth",
-      "author_handle": "@wesroth",
-      "author_url": "https://www.youtube.com/@wesroth",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-30T02:07:31Z",
-      "engagement": {
-        "primary": 61375,
-        "comments": 367,
-        "likes": 928,
-        "shares": null,
-        "views": 61375
-      },
-      "language": "en",
-      "matched_keywords": [
-        "Gemini"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/nawYK1_mJ4g/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "cf418f10f2c02070717ae250a7ef08873a54e931",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
-      "canonical_url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
-      "linked_url": null,
-      "title": "The future of game development",
-      "snippet": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager.",
-      "author_name": "OpenAI",
-      "author_handle": "@openai",
-      "author_url": "https://www.youtube.com/@openai",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-21T14:12:43Z",
-      "engagement": {
-        "primary": 428585,
-        "comments": 920,
-        "likes": 7037,
-        "shares": null,
-        "views": 428585
-      },
-      "language": "en",
-      "matched_keywords": [
-        "GPT"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/Fe1KhJWR-UI/mqdefault.jpg"
       }
     },
     {
@@ -441,11 +412,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 67028,
+        "primary": 67138,
         "comments": 82,
         "likes": 1096,
         "shares": null,
-        "views": 67028
+        "views": 67138
       },
       "language": "en",
       "matched_keywords": [
@@ -470,9 +441,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T15:58:55.486Z",
       "engagement": {
-        "primary": 233,
-        "comments": 20,
-        "likes": 233,
+        "primary": 237,
+        "comments": 21,
+        "likes": 237,
         "shares": 23,
         "views": null
       },
@@ -497,9 +468,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-26T06:02:04.852Z",
       "engagement": {
-        "primary": 138,
+        "primary": 139,
         "comments": 20,
-        "likes": 138,
+        "likes": 139,
         "shares": 17,
         "views": null
       },
@@ -524,9 +495,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T01:30:43.472Z",
       "engagement": {
-        "primary": 262,
-        "comments": 22,
-        "likes": 262,
+        "primary": 283,
+        "comments": 24,
+        "likes": 283,
         "shares": 9,
         "views": null
       },
@@ -537,29 +508,29 @@
       "extra": {}
     },
     {
-      "uid": "bfc7caacfdbd389c9cca5626b7c64414a8936e92",
+      "uid": "7487efe3725f4bf56df37ce6dfd5bf17c2bbd4eb",
       "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
-      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
+      "post_url": "https://bsky.app/profile/simonwillison.net/post/3n5vxeavfns2z",
+      "canonical_url": "https://bsky.app/profile/simonwillison.net/post/3n5vxeavfns2z",
       "linked_url": null,
-      "title": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to…",
-      "snippet": "an audience of lollipopping harbor seals static.simonwillison.net/static/2026/...",
+      "title": "I've seen both ChatGPT and Claude say things like \"what surprised me most was...\" and I absolutely hate it",
+      "snippet": "",
       "author_name": "Simon Willison",
       "author_handle": "@simonwillison.net",
       "author_url": "https://bsky.app/profile/simonwillison.net",
       "author_tier": "A",
       "author_kind": "person",
-      "posted_at": "2026-12-25T15:51:10.031Z",
+      "posted_at": "2026-12-30T19:58:25.592Z",
       "engagement": {
-        "primary": 70,
-        "comments": 9,
-        "likes": 70,
-        "shares": 8,
+        "primary": 125,
+        "comments": 14,
+        "likes": 125,
+        "shares": 5,
         "views": null
       },
       "language": "en",
       "matched_keywords": [
-        "Claude"
+        "ChatGPT"
       ],
       "extra": {}
     },
@@ -606,9 +577,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T10:07:35Z",
       "engagement": {
-        "primary": 45,
-        "comments": 37,
-        "likes": 45,
+        "primary": 46,
+        "comments": 40,
+        "likes": 46,
         "shares": null,
         "views": null
       },
@@ -662,7 +633,7 @@
       "posted_at": "2026-12-24T00:32:37Z",
       "engagement": {
         "primary": 86,
-        "comments": 42,
+        "comments": 43,
         "likes": 86,
         "shares": null,
         "views": null
@@ -745,7 +716,7 @@
       "posted_at": "2026-12-18T10:18:55Z",
       "engagement": {
         "primary": 91,
-        "comments": 160,
+        "comments": 162,
         "likes": 91,
         "shares": null,
         "views": null
@@ -800,9 +771,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-18T07:56:41Z",
       "engagement": {
-        "primary": 31,
-        "comments": 115,
-        "likes": 31,
+        "primary": 35,
+        "comments": 117,
+        "likes": 35,
         "shares": null,
         "views": null
       },
