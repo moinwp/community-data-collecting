@@ -1,9 +1,9 @@
 {
-  "run_id": "gh-53103494169",
-  "started_at": "2027-01-01T06:55:24.786680Z",
-  "finished_at": "2027-01-01T06:55:57.355323Z",
-  "duration_seconds": 32.6,
-  "total_posts": 28,
+  "run_id": "gh-53190776386",
+  "started_at": "2027-01-01T19:52:21.663603Z",
+  "finished_at": "2027-01-01T19:52:54.815774Z",
+  "duration_seconds": 33.2,
+  "total_posts": 27,
   "sources": {
     "sheet_picks": {
       "fetched": 0,
@@ -14,50 +14,50 @@
       ]
     },
     "hackernews": {
-      "fetched": 490,
-      "kept": 3,
+      "fetched": 481,
+      "kept": 2,
       "rejected": {
-        "not_relevant": 64,
-        "low_comments": 8,
-        "low_points": 414,
+        "not_relevant": 63,
+        "low_comments": 12,
+        "low_points": 403,
         "banned_content": 1
       },
       "errors": []
     },
     "youtube": {
-      "fetched": 343,
-      "kept": 13,
+      "fetched": 342,
+      "kept": 14,
       "rejected": {
-        "low_like_ratio": 69,
-        "too_short": 103,
-        "low_comments": 1,
-        "low_views_tier_a": 6,
-        "not_relevant": 38,
-        "banned_content": 9,
-        "low_views_tier_c": 77,
+        "low_like_ratio": 71,
+        "too_short": 105,
+        "low_comments": 2,
+        "low_views_tier_a": 5,
+        "not_relevant": 37,
+        "banned_content": 10,
+        "low_views_tier_c": 76,
         "clickbait_title": 16,
-        "low_views_tier_b": 8
+        "low_views_tier_b": 4
       },
       "errors": [],
       "quota_used": 639
     },
     "bluesky": {
       "fetched": 198,
-      "kept": 12,
+      "kept": 11,
       "rejected": {
-        "too_old": 181,
-        "not_relevant": 5
+        "too_old": 184,
+        "not_relevant": 3
       },
       "errors": []
     },
     "devto": {
       "fetched": 217,
-      "kept": 10,
+      "kept": 9,
       "rejected": {
         "not_relevant": 27,
-        "short_article": 9,
-        "low_reactions": 112,
-        "missing_required_tag": 59
+        "short_article": 8,
+        "low_reactions": 113,
+        "missing_required_tag": 60
       },
       "errors": []
     },

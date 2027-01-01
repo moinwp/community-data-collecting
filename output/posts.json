@@ -1,76 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T06:55:57.355323Z",
-  "run_id": "gh-53103494169",
+  "generated_at": "2027-01-01T19:52:54.815774Z",
+  "run_id": "gh-53190776386",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
-    "youtube": 11,
-    "hackernews": 3,
+    "youtube": 12,
+    "hackernews": 2,
     "bluesky": 4,
-    "devto": 10
+    "devto": 9
   },
   "posts": [
     {
-      "uid": "8c8d561e314b0af17a3b890df5bdfafc9906f154",
+      "uid": "20041ded3ca652b2594f33d51671b9a6c287ff7b",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=XgRF7UGGvmI",
-      "canonical_url": "https://www.youtube.com/watch?v=XgRF7UGGvmI",
+      "post_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
+      "canonical_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
       "linked_url": null,
-      "title": "I Built My Own Private AI Workspace for My Entire Team",
-      "snippet": "I installed MonkeyAI, an open-source AI workspace for teams, on my own Linux server.",
-      "author_name": "Marinky ",
+      "title": "Oxylabs – Build Powerful AI Agents with Real-Time Web Data",
+      "snippet": "Discover how to build powerful AI agents with real-time web access using the Oxylabs Web API, combining Search and Scrape within a unified automated workflow.",
+      "author_name": "Eigi and AI",
       "author_handle": "",
       "author_url": "",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-28T15:05:37Z",
+      "posted_at": "2026-12-28T17:56:47Z",
       "engagement": {
-        "primary": 27442,
-        "comments": 92,
-        "likes": 1179,
+        "primary": 156007,
+        "comments": 114,
+        "likes": 3456,
         "shares": null,
-        "views": 27442
+        "views": 156007
       },
       "language": "en",
       "matched_keywords": [
         "AI",
-        "startup"
+        "workflow"
       ],
       "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/XgRF7UGGvmI/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "5c39e6a6a8422310db2801092105753febaaf2f4",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=51050975",
-      "canonical_url": "https://news.ycombinator.com/item?id=51050975",
-      "linked_url": "https://jairajdevadiga.com/ai-is-an-anti-tool",
-      "title": "AI Is an Anti-Tool",
-      "snippet": "",
-      "author_name": "HotGarbage",
-      "author_handle": "HotGarbage",
-      "author_url": "https://news.ycombinator.com/user?id=HotGarbage",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-25T16:21:01Z",
-      "engagement": {
-        "primary": 60,
-        "comments": 46,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "AI",
-        "tool"
-      ],
-      "extra": {
-        "story_type": "story"
+        "thumbnail_url": "https://i.ytimg.com/vi/OmNbhelhDpw/mqdefault.jpg"
       }
     },
     {
@@ -118,7 +88,7 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T14:34:56Z",
       "engagement": {
-        "primary": 254,
+        "primary": 255,
         "comments": 91,
         "likes": null,
         "shares": null,
@@ -148,11 +118,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 148660,
+        "primary": 148770,
         "comments": 399,
         "likes": 2337,
         "shares": null,
-        "views": 148660
+        "views": 148770
       },
       "language": "en",
       "matched_keywords": [
@@ -177,11 +147,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 347522,
+        "primary": 347901,
         "comments": 384,
-        "likes": 6293,
+        "likes": 6294,
         "shares": null,
-        "views": 347522
+        "views": 347901
       },
       "language": "en",
       "matched_keywords": [
@@ -206,11 +176,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-14T08:23:10Z",
       "engagement": {
-        "primary": 219607,
+        "primary": 219706,
         "comments": 218,
-        "likes": 4606,
+        "likes": 4609,
         "shares": null,
-        "views": 219607
+        "views": 219706
       },
       "language": "en",
       "matched_keywords": [
@@ -218,6 +188,35 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/pcAHBLaR3jY/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "13969e48045b2b0ae57c54014014c87834390051",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+      "canonical_url": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+      "linked_url": null,
+      "title": "AI News: Anthropic Really Messed This Up",
+      "snippet": "Here's the AI News you probably missed Discover More: Socials: Resources From Today's Video: Let’s work together!",
+      "author_name": "Matt Wolfe",
+      "author_handle": "@mreflow",
+      "author_url": "https://www.youtube.com/@mreflow",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2027-01-01T16:00:25Z",
+      "engagement": {
+        "primary": 28226,
+        "comments": 120,
+        "likes": 1110,
+        "shares": null,
+        "views": 28226
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Retool"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/djqWBt0TY1A/mqdefault.jpg"
       }
     },
     {
@@ -235,11 +234,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T16:13:51Z",
       "engagement": {
-        "primary": 328235,
-        "comments": 1667,
-        "likes": 5956,
+        "primary": 333122,
+        "comments": 1683,
+        "likes": 6041,
         "shares": null,
-        "views": 328235
+        "views": 333122
       },
       "language": "en",
       "matched_keywords": [
@@ -255,7 +254,7 @@
       "post_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
       "canonical_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
       "linked_url": null,
-      "title": "I Combined Claude, ChatGPT & Gemini (Best AI Video Editing Setup EVER)",
+      "title": "The Best AI Video Editing Setup EVER (Full T3 Code Workflow)",
       "snippet": "I gave Codex, Claude Code, and Gemini the same footage and asked each of them to edit the intro you just watched.",
       "author_name": "Riley Brown",
       "author_handle": "@rileybrownai",
@@ -264,15 +263,15 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T20:19:34Z",
       "engagement": {
-        "primary": 50769,
-        "comments": 91,
-        "likes": 860,
+        "primary": 52633,
+        "comments": 92,
+        "likes": 896,
         "shares": null,
-        "views": 50769
+        "views": 52633
       },
       "language": "en",
       "matched_keywords": [
-        "ChatGPT"
+        "Claude Code"
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/r-36rTcO_h4/mqdefault.jpg"
@@ -284,7 +283,7 @@
       "post_url": "https://www.youtube.com/watch?v=e-OkRl8pPBY",
       "canonical_url": "https://www.youtube.com/watch?v=e-OkRl8pPBY",
       "linked_url": null,
-      "title": "How to Get Ahead of AI in 2027 (10 Things to Know)",
+      "title": "How to Get Ahead of AI in 2027 (10 Hard Truths)",
       "snippet": "I was in the middle of filming this video when I pulled out my phone and asked Codex to edit three clips from it.",
       "author_name": "Riley Brown",
       "author_handle": "@rileybrownai",
@@ -293,11 +292,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T22:36:46Z",
       "engagement": {
-        "primary": 39692,
-        "comments": 104,
-        "likes": 957,
+        "primary": 49633,
+        "comments": 133,
+        "likes": 1158,
         "shares": null,
-        "views": 39692
+        "views": 49633
       },
       "language": "en",
       "matched_keywords": [
@@ -322,11 +321,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T23:00:14Z",
       "engagement": {
-        "primary": 122221,
-        "comments": 139,
-        "likes": 2602,
+        "primary": 126735,
+        "comments": 144,
+        "likes": 2670,
         "shares": null,
-        "views": 122221
+        "views": 126735
       },
       "language": "en",
       "matched_keywords": [
@@ -352,11 +351,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T23:00:21Z",
       "engagement": {
-        "primary": 65087,
-        "comments": 78,
-        "likes": 1284,
+        "primary": 79097,
+        "comments": 86,
+        "likes": 1505,
         "shares": null,
-        "views": 65087
+        "views": 79097
       },
       "language": "en",
       "matched_keywords": [
@@ -382,11 +381,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T10:57:05Z",
       "engagement": {
-        "primary": 123468,
-        "comments": 711,
-        "likes": 1905,
+        "primary": 124773,
+        "comments": 715,
+        "likes": 1913,
         "shares": null,
-        "views": 123468
+        "views": 124773
       },
       "language": "en",
       "matched_keywords": [
@@ -412,11 +411,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 67341,
+        "primary": 67425,
         "comments": 82,
         "likes": 1099,
         "shares": null,
-        "views": 67341
+        "views": 67425
       },
       "language": "en",
       "matched_keywords": [
@@ -468,9 +467,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-26T06:02:04.852Z",
       "engagement": {
-        "primary": 140,
+        "primary": 141,
         "comments": 20,
-        "likes": 140,
+        "likes": 141,
         "shares": 17,
         "views": null
       },
@@ -495,9 +494,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T01:30:43.472Z",
       "engagement": {
-        "primary": 310,
+        "primary": 313,
         "comments": 27,
-        "likes": 310,
+        "likes": 313,
         "shares": 10,
         "views": null
       },
@@ -550,7 +549,7 @@
       "posted_at": "2026-12-19T18:19:54Z",
       "engagement": {
         "primary": 146,
-        "comments": 406,
+        "comments": 407,
         "likes": 146,
         "shares": null,
         "views": null
@@ -577,9 +576,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T10:07:35Z",
       "engagement": {
-        "primary": 53,
-        "comments": 75,
-        "likes": 53,
+        "primary": 56,
+        "comments": 83,
+        "likes": 56,
         "shares": null,
         "views": null
       },
@@ -660,7 +659,7 @@
       "posted_at": "2026-12-22T13:28:59Z",
       "engagement": {
         "primary": 91,
-        "comments": 246,
+        "comments": 248,
         "likes": 91,
         "shares": null,
         "views": null
@@ -701,30 +700,30 @@
       "extra": {}
     },
     {
-      "uid": "804e333aa8fd92601e72c72d9159ce90b87df434",
+      "uid": "80671c4bd100089e025dce3e0f8966b162b7cc7b",
       "platform": "devto",
-      "post_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
-      "canonical_url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+      "post_url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "canonical_url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
       "linked_url": null,
-      "title": "The tool said \"evidence incomplete\". My agent answered anyway.",
-      "snippet": "This is a submission for the Sentry Agent Tracing Challenge. I asked my agent a simple question:...",
-      "author_name": "Wageesha Tripathi",
-      "author_handle": "@wst2002rk",
-      "author_url": "https://dev.to/wst2002rk",
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "snippet": "Every green dashboard is a polite lie until you check whether the river moved. ☕ A quick note...",
+      "author_name": "CatNight A",
+      "author_handle": "@acatnigh",
+      "author_url": "https://dev.to/acatnigh",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-18T10:18:55Z",
+      "posted_at": "2027-01-01T10:39:00Z",
       "engagement": {
-        "primary": 91,
-        "comments": 162,
-        "likes": 91,
+        "primary": 56,
+        "comments": 20,
+        "likes": 56,
         "shares": null,
         "views": null
       },
       "language": "en",
       "matched_keywords": [
-        "agent",
-        "tool"
+        "AI",
+        "dashboard"
       ],
       "extra": {}
     },
@@ -753,34 +752,6 @@
       "matched_keywords": [
         "AI",
         "product"
-      ],
-      "extra": {}
-    },
-    {
-      "uid": "3d5d94d2a490cad812e35203c915f6a08b8d084d",
-      "platform": "devto",
-      "post_url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
-      "canonical_url": "https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom",
-      "linked_url": null,
-      "title": "My agent's PR passed every test. A human still found the bug.",
-      "snippet": "For the last month I've been contributing to open source with a coding agent doing most of the...",
-      "author_name": "Duck",
-      "author_handle": "@kidkender",
-      "author_url": "https://dev.to/kidkender",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-18T07:56:41Z",
-      "engagement": {
-        "primary": 35,
-        "comments": 117,
-        "likes": 35,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "agent",
-        "open source"
       ],
       "extra": {}
     },
