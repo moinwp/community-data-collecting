@@ -1,76 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:52:54.815774Z",
-  "run_id": "gh-53190776386",
+  "generated_at": "2027-01-02T06:16:30.189618Z",
+  "run_id": "gh-53258912292",
   "window_days": {
     "default": 14,
     "youtube": 30
   },
   "counts": {
     "youtube": 12,
-    "hackernews": 2,
+    "hackernews": 1,
     "bluesky": 4,
     "devto": 9
   },
   "posts": [
     {
-      "uid": "20041ded3ca652b2594f33d51671b9a6c287ff7b",
+      "uid": "8c8d561e314b0af17a3b890df5bdfafc9906f154",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
-      "canonical_url": "https://www.youtube.com/watch?v=OmNbhelhDpw",
+      "post_url": "https://www.youtube.com/watch?v=XgRF7UGGvmI",
+      "canonical_url": "https://www.youtube.com/watch?v=XgRF7UGGvmI",
       "linked_url": null,
-      "title": "Oxylabs – Build Powerful AI Agents with Real-Time Web Data",
-      "snippet": "Discover how to build powerful AI agents with real-time web access using the Oxylabs Web API, combining Search and Scrape within a unified automated workflow.",
-      "author_name": "Eigi and AI",
+      "title": "I Built My Own Private AI Workspace for My Entire Team",
+      "snippet": "I installed MonkeyAI, an open-source AI workspace for teams, on my own Linux server.",
+      "author_name": "Marinky ",
       "author_handle": "",
       "author_url": "",
       "author_tier": "B",
       "author_kind": "person",
-      "posted_at": "2026-12-28T17:56:47Z",
+      "posted_at": "2026-12-28T15:05:37Z",
       "engagement": {
-        "primary": 156007,
-        "comments": 114,
-        "likes": 3456,
+        "primary": 31213,
+        "comments": 93,
+        "likes": 1187,
         "shares": null,
-        "views": 156007
+        "views": 31213
       },
       "language": "en",
       "matched_keywords": [
         "AI",
-        "workflow"
+        "startup"
       ],
       "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/OmNbhelhDpw/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "2e90cf3f5ee4e45c8ad2457db81e4dd871145e93",
-      "platform": "hackernews",
-      "post_url": "https://news.ycombinator.com/item?id=51055600",
-      "canonical_url": "https://news.ycombinator.com/item?id=51055600",
-      "linked_url": "https://ytimesy.com/blog/bash-only",
-      "title": "Bash is the only tool a coding agent needs",
-      "snippet": "",
-      "author_name": "hkpatel",
-      "author_handle": "hkpatel",
-      "author_url": "https://news.ycombinator.com/user?id=hkpatel",
-      "author_tier": "B",
-      "author_kind": "person",
-      "posted_at": "2026-12-26T00:25:10Z",
-      "engagement": {
-        "primary": 116,
-        "comments": 118,
-        "likes": null,
-        "shares": null,
-        "views": null
-      },
-      "language": "en",
-      "matched_keywords": [
-        "agent",
-        "tool"
-      ],
-      "extra": {
-        "story_type": "story"
+        "thumbnail_url": "https://i.ytimg.com/vi/XgRF7UGGvmI/mqdefault.jpg"
       }
     },
     {
@@ -88,8 +58,8 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T14:34:56Z",
       "engagement": {
-        "primary": 255,
-        "comments": 91,
+        "primary": 257,
+        "comments": 92,
         "likes": null,
         "shares": null,
         "views": null
@@ -118,11 +88,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-07T15:40:40Z",
       "engagement": {
-        "primary": 148770,
+        "primary": 148889,
         "comments": 399,
-        "likes": 2337,
+        "likes": 2339,
         "shares": null,
-        "views": 148770
+        "views": 148889
       },
       "language": "en",
       "matched_keywords": [
@@ -147,11 +117,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-10T09:22:15Z",
       "engagement": {
-        "primary": 347901,
-        "comments": 384,
-        "likes": 6294,
+        "primary": 348154,
+        "comments": 385,
+        "likes": 6298,
         "shares": null,
-        "views": 347901
+        "views": 348154
       },
       "language": "en",
       "matched_keywords": [
@@ -162,32 +132,32 @@
       }
     },
     {
-      "uid": "a815763063e68075faac4df84da3fea064f015a1",
+      "uid": "1a58c86108cfd65ca45db93cb21515a5f75384b8",
       "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "canonical_url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "post_url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "canonical_url": "https://www.youtube.com/watch?v=wcggb08BiX4",
       "linked_url": null,
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "snippet": "My earlier interviews with the creators: 📝 The AlphaFold Kinome paper is available here: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder…",
+      "title": "What Anthropic Just Slipped Onto Your Computer",
+      "snippet": "Sources: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur…",
       "author_name": "Two Minute Papers",
       "author_handle": "@twominutepapers",
       "author_url": "https://www.youtube.com/@twominutepapers",
       "author_tier": "A",
       "author_kind": "person",
-      "posted_at": "2026-12-14T08:23:10Z",
+      "posted_at": "2026-12-31T10:15:08Z",
       "engagement": {
-        "primary": 219706,
-        "comments": 218,
-        "likes": 4609,
+        "primary": 240654,
+        "comments": 1049,
+        "likes": 5283,
         "shares": null,
-        "views": 219706
+        "views": 240654
       },
       "language": "en",
       "matched_keywords": [
-        "AI"
+        "Claude"
       ],
       "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/pcAHBLaR3jY/mqdefault.jpg"
+        "thumbnail_url": "https://i.ytimg.com/vi/wcggb08BiX4/mqdefault.jpg"
       }
     },
     {
@@ -205,11 +175,11 @@
       "author_kind": "person",
       "posted_at": "2027-01-01T16:00:25Z",
       "engagement": {
-        "primary": 28226,
-        "comments": 120,
-        "likes": 1110,
+        "primary": 82322,
+        "comments": 218,
+        "likes": 2028,
         "shares": null,
-        "views": 28226
+        "views": 82322
       },
       "language": "en",
       "matched_keywords": [
@@ -234,11 +204,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T16:13:51Z",
       "engagement": {
-        "primary": 333122,
-        "comments": 1683,
-        "likes": 6041,
+        "primary": 335977,
+        "comments": 1681,
+        "likes": 6076,
         "shares": null,
-        "views": 333122
+        "views": 335977
       },
       "language": "en",
       "matched_keywords": [
@@ -246,35 +216,6 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/X0w_iz7OM_o/mqdefault.jpg"
-      }
-    },
-    {
-      "uid": "e5d57208c59b4938c5579f79fb003b1b03494225",
-      "platform": "youtube",
-      "post_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
-      "canonical_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
-      "linked_url": null,
-      "title": "The Best AI Video Editing Setup EVER (Full T3 Code Workflow)",
-      "snippet": "I gave Codex, Claude Code, and Gemini the same footage and asked each of them to edit the intro you just watched.",
-      "author_name": "Riley Brown",
-      "author_handle": "@rileybrownai",
-      "author_url": "https://www.youtube.com/@rileybrownai",
-      "author_tier": "A",
-      "author_kind": "person",
-      "posted_at": "2026-12-28T20:19:34Z",
-      "engagement": {
-        "primary": 52633,
-        "comments": 92,
-        "likes": 896,
-        "shares": null,
-        "views": 52633
-      },
-      "language": "en",
-      "matched_keywords": [
-        "Claude Code"
-      ],
-      "extra": {
-        "thumbnail_url": "https://i.ytimg.com/vi/r-36rTcO_h4/mqdefault.jpg"
       }
     },
     {
@@ -292,11 +233,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T22:36:46Z",
       "engagement": {
-        "primary": 49633,
-        "comments": 133,
-        "likes": 1158,
+        "primary": 56942,
+        "comments": 144,
+        "likes": 1273,
         "shares": null,
-        "views": 49633
+        "views": 56942
       },
       "language": "en",
       "matched_keywords": [
@@ -304,6 +245,35 @@
       ],
       "extra": {
         "thumbnail_url": "https://i.ytimg.com/vi/e-OkRl8pPBY/mqdefault.jpg"
+      }
+    },
+    {
+      "uid": "e5d57208c59b4938c5579f79fb003b1b03494225",
+      "platform": "youtube",
+      "post_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
+      "canonical_url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
+      "linked_url": null,
+      "title": "The Best AI Video Editing Setup EVER (Full T3 Code Workflow)",
+      "snippet": "I gave Codex, Claude Code, and Gemini the same footage and asked each of them to edit the intro you just watched.",
+      "author_name": "Riley Brown",
+      "author_handle": "@rileybrownai",
+      "author_url": "https://www.youtube.com/@rileybrownai",
+      "author_tier": "A",
+      "author_kind": "person",
+      "posted_at": "2026-12-28T20:19:34Z",
+      "engagement": {
+        "primary": 54060,
+        "comments": 95,
+        "likes": 929,
+        "shares": null,
+        "views": 54060
+      },
+      "language": "en",
+      "matched_keywords": [
+        "Claude Code"
+      ],
+      "extra": {
+        "thumbnail_url": "https://i.ytimg.com/vi/r-36rTcO_h4/mqdefault.jpg"
       }
     },
     {
@@ -321,11 +291,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T23:00:14Z",
       "engagement": {
-        "primary": 126735,
-        "comments": 144,
-        "likes": 2670,
+        "primary": 130814,
+        "comments": 150,
+        "likes": 2729,
         "shares": null,
-        "views": 126735
+        "views": 130814
       },
       "language": "en",
       "matched_keywords": [
@@ -351,11 +321,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T23:00:21Z",
       "engagement": {
-        "primary": 79097,
-        "comments": 86,
-        "likes": 1505,
+        "primary": 90075,
+        "comments": 97,
+        "likes": 1666,
         "shares": null,
-        "views": 79097
+        "views": 90075
       },
       "language": "en",
       "matched_keywords": [
@@ -381,11 +351,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-29T10:57:05Z",
       "engagement": {
-        "primary": 124773,
-        "comments": 715,
-        "likes": 1913,
+        "primary": 126155,
+        "comments": 714,
+        "likes": 1922,
         "shares": null,
-        "views": 124773
+        "views": 126155
       },
       "language": "en",
       "matched_keywords": [
@@ -411,11 +381,11 @@
       "author_kind": "person",
       "posted_at": "2026-12-11T14:43:36Z",
       "engagement": {
-        "primary": 67425,
+        "primary": 67508,
         "comments": 82,
-        "likes": 1099,
+        "likes": 1100,
         "shares": null,
-        "views": 67425
+        "views": 67508
       },
       "language": "en",
       "matched_keywords": [
@@ -453,24 +423,24 @@
       "extra": {}
     },
     {
-      "uid": "679f90de32f738deb5084824bd2a46250772a919",
+      "uid": "dc2778b719d562b038760785627ffa64176eb507",
       "platform": "bluesky",
-      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
-      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226",
+      "post_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ttnvfiw22y",
+      "canonical_url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ttnvfiw22y",
       "linked_url": null,
-      "title": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes…",
-      "snippet": "up results & what human reviewers want to read The Frankenpaper where AI tries to address every possible concern is one such mismatch. joshuagans.substack.com/p/my-ongoing...",
+      "title": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of…",
+      "snippet": "AI and these 15 predictions from the CEO of Microsoft AI.",
       "author_name": "Ethan Mollick",
       "author_handle": "@emollick.bsky.social",
       "author_url": "https://bsky.app/profile/emollick.bsky.social",
       "author_tier": "A",
       "author_kind": "person",
-      "posted_at": "2026-12-26T06:02:04.852Z",
+      "posted_at": "2026-12-29T23:46:54.641Z",
       "engagement": {
-        "primary": 141,
-        "comments": 20,
-        "likes": 141,
-        "shares": 17,
+        "primary": 94,
+        "comments": 11,
+        "likes": 94,
+        "shares": 9,
         "views": null
       },
       "language": "en",
@@ -521,9 +491,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-30T19:58:25.592Z",
       "engagement": {
-        "primary": 149,
-        "comments": 23,
-        "likes": 149,
+        "primary": 151,
+        "comments": 24,
+        "likes": 151,
         "shares": 5,
         "views": null
       },
@@ -576,9 +546,9 @@
       "author_kind": "person",
       "posted_at": "2026-12-28T10:07:35Z",
       "engagement": {
-        "primary": 56,
-        "comments": 83,
-        "likes": 56,
+        "primary": 58,
+        "comments": 86,
+        "likes": 58,
         "shares": null,
         "views": null
       },
@@ -714,9 +684,9 @@
       "author_kind": "person",
       "posted_at": "2027-01-01T10:39:00Z",
       "engagement": {
-        "primary": 56,
-        "comments": 20,
-        "likes": 56,
+        "primary": 59,
+        "comments": 30,
+        "likes": 59,
         "shares": null,
         "views": null
       },
